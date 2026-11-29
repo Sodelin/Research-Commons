@@ -9,10 +9,10 @@ Work on one modulus piece q∈[U,V], V≤2U, and switched cofactor α<k≤N/U. F
 The discarded incidence for a fixed d,e in the enclosing box is at most
 `floor(2U/λ) floor(N/(Ue)) ≤ 2N/(λe)`.
 The two arithmetic weights cost O((log N)²). Only squarefree e matters. Set g=gcd(d,e), v=e/g, so that g|rad(d), (v,d)=1, λ=d²v, and 1/(λe)=1/(d²gv²). Dropping coprimality restrictions for the upper bound, the coefficient tail is at most
-[
-sum_{v\ge1}v^{-2}sum_{d>\sqrt{D/v}} d^{-2}\sigma_{-1}(d),
-qquad \sigma_{-1}(d)=\sum_{g\mid d}1/g.
-]
+$
+\sum_{v\ge1}v^{-2}\sum_{d>\sqrt{D/v}} d^{-2}\sigma_{-1}(d),
+\qquad \sigma_{-1}(d)=\sum_{g\mid d}1/g.
+$
 Here and below the mathematics in the displayed expression uses ordinary real inequalities, not a rounding convention for the original strict cutoff. For X≥1, expand d=gh in the inner tail. The resulting sum over g≤X costs O(X⁻¹Σ_g g⁻²), and g>X costs O(Σ_(g>X)g⁻³). Hence it is O(1/X); for X<1 the full series is bounded. Sum v≤D using D⁻¹/²Σ v⁻³/², and v>D using Σ v⁻². The result is O(D⁻¹/²). This coefficient majorant has the right tail exponent already at e=1; no claim that the actual signed progression saturates it. The discarded weighted actual sum is O(N(log N)²/√D), uniformly in the target, interval and prefix.
 
 There are only O(D) retained pairs, since d≤√D, g|rad(d) and v≤D/d². Indeed Σ_d τ(d)/d² converges (it is ζ(2)²). The argument uses no distribution of the original k or q.
