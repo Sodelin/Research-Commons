@@ -16,9 +16,13 @@ This bundle separates prior work, new Lean replays, hand proofs, and open questi
 
 For each research question, register (1) the exact observation, admissible domain and target; (2) named source theorem and pinned provider; (3) proof of the transport or exact residual; (4) a near miss that should fail; (5) hand / executed / kernel-checked scope; (6) a next question that would change the mathematical route. Here, a first-mismatch theorem does not instantiate arbitrary-phase aliasing. Likewise the unbounded alias witness cannot be assumed to remain in a finite phase interval; recovering the bounded phase needed a different use of the dyadic block lemma.
 
+## Matching-height distribution follow-on
+
+[Exact limiting law](HEIGHT-LIMIT.md): median 1, a tail of order 1/x, and distinct dyadic subsequential tail constants. Hand proof from the upstream Lean height theorem, not an end-to-end Lean distribution claim.
+
 ## Open work for this bundle
 
 1. Compare fixed/adaptive queries, using the checked finite-B optimum as a benchmark, other candidate sets, and other automatic sequences without assuming the same optimal depth.
-2. Matching heights: characterize the distribution or tail quantiles. Mean and second moment do not determine a typical height. Formalize the tensor lift and exact rational series with the pinned recurrence.
+2. Matching heights: formalize the derived distribution and sharper arbitrary-cutoff rates. The exact law already shows why moments alone do not describe a typical start. Formalize the tensor lift and exact rational series with the pinned recurrence.
 3. Reconcile progression and juggling items with exact public artifact pins; independently review the proposed 0011/1100 progression generalization before raising its status.
 4. Before any novelty or submission claim, compare exact statement versions and confirm a public receipt for any submission.
