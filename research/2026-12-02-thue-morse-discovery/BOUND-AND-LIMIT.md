@@ -2,7 +2,9 @@
 
 Let t(x) be the parity of the binary digit sum of a nonnegative integer. A bit query at an integer offset i≥0 returns t(x+i) for the unknown phase x.
 
-**Finite exact optimum (hand proof).** If 0≤x<B, with B≥1, the worst-case number of deterministic adaptive bit queries needed to identify x is exactly m=ceil(log2 B). For B=1 use no queries. The lower bound follows because a binary tree of depth d has at most 2^d leaves, so it cannot identify B phases if 2^d<B.
+**Finite exact optimum.** If 0≤x<B, with B≥1, the worst-case number of deterministic adaptive bit queries needed to identify x is exactly m=ceil(log2 B). For B=1 use no queries. The lower bound follows because a binary tree of depth d has at most 2^d leaves, so it cannot identify B phases if 2^d<B.
+
+The lower and upper directions are kernel-checked in [OptimalTree.lean](OptimalTree.lean) as existence of a correct tree of depth at most k iff B≤2^k. Here is a short hand proof of the upper bound.
 
 For the upper bound, first ask for p=t(x). For j=m−1,m−2,…,1, assume the higher bits have been determined and put u=floor(x/2^(j+1)). Write x=(2u+b)2^j+r where b is the next unknown bit and 0≤r<2^j. Put Q=u if u is even and Q=u+1 otherwise. Query y=t(x+(2(Q−u)+1)2^j). This offset is 2^j or 3·2^j. By the dyadic block identity, p=t(u) xor b xor t(r). Depending on b, the high block index in the shifted query is 2Q+1 or 2Q+2. Both have digit parity 1 xor t(Q): t(2Q+1)=1 xor t(Q) and t(2Q+2)=t(Q+1)=1 xor t(Q) since Q is even. Thus b=p xor y xor t(u) xor 1 xor t(Q). After the high bits are recovered, p determines the low bit. There are exactly m queries on every path for B≥2; no finite test is needed as an assumption.
 

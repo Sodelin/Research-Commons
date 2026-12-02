@@ -20,11 +20,15 @@ SHA-256 of the exact replay inputs:
 From this directory with the pinned Lean compiler and current directory on `LEAN_PATH`:
 ```sh
 export LEAN_PATH="$PWD"
-for f in SamuelAlexanderResearch/ThueMorseBits ThueMorsePhaseAliasing Scattered Adaptive OptimalStep OptimalDecode; do
+for f in SamuelAlexanderResearch/ThueMorseBits ThueMorsePhaseAliasing Scattered Adaptive OptimalStep OptimalDecode OptimalTree; do
     lean -o "$f.olean" "$f.lean" || exit 1
 done
 python optimal_query_small.py
 python adaptive_optimal_all_B.py
 node check-second-moment.cjs
 ```
-The successful Windows run used the PowerShell equivalent. The key bounded theorem `ResearchCommons.Discovery.OptimalDecoded.recover_spec` proves `recover (fun i => t (x+i)) k = (x,k)` for `x<2^k`. The logical oracle-call count is part of that implementation, not a wall-clock measurement. The finite-B counting lower bound is still hand-proved. The unbounded adaptive no-certification result checks exact state-trace replay, not a resource bound for finite domains. See [Lean replay output](LEAN-REPLAY.txt) for axioms; there is no `sorryAx` in the printed claims. Matching-height / progression provenance is linked in the atlas but those modules were not rebuilt during this replay.
+The successful Windows run used the PowerShell equivalent. The key bounded theorem `ResearchCommons.Discovery.OptimalDecoded.recover_spec` proves `recover (fun i => t (x+i)) k = (x,k)` for `x<2^k`. The logical oracle-call count is part of that implementation, not a wall-clock measurement. The initial root replay did not include the finite-B counting lower bound. The subsequent fresh Builder replay checked both directions in OptimalTree.lean, as described below. The unbounded adaptive no-certification result checks exact state-trace replay, not a resource bound for finite domains. See [Lean replay output](LEAN-REPLAY.txt) for axioms; there is no `sorryAx` in the printed claims. Matching-height / progression provenance is linked in the atlas but those modules were not rebuilt during this replay.
+
+## Finite-tree closure addendum
+
+Builder independently restaged the exact files in a fresh directory, rebuilt all seven positive modules with the same pinned Windows Lean compiler (exit 0) and ran the wrong-provider negative (Lean type error, exit 1). Root had already separately replayed the first six positives; the root repeat including the seventh hit a Windows shell launcher error before Lean, so the seventh replay status is the Builder's clean run, not a second root execution. Exact `OptimalTree.lean` SHA-256 `7dc9d6b0639376efa22ee7367908a2ac1c5826b7c00d33aa9613ca4801c6e82e`. The theorem `finite_optimal_iff` checks: a deterministic binary offset-query tree of depth at most k identifies every natural phase x<B iff B≤2^k. The upper bound converts the recursive decoder to an explicit tree; the lower bound counts the leaf labels. Printed axioms propext, Classical.choice, Quot.sound. No novelty/priority claim.
