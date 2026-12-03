@@ -1,0 +1,8 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),H=s=>require("node:crypto").createHash("sha256").update(s).digest("hex"),J=x=>H(JSON.stringify(x));
+const [manifest,dir,outdir,...unexpected]=process.argv.slice(2);if(!manifest||!dir||!outdir||unexpected.length)throw Error("usage: node assemble-terminal-logs.cjs REPLAY-BOUNDARIES.json terminal-data output-existing-directory");
+const m=JSON.parse(fs.readFileSync(manifest,"utf8"));if(m.cases!==2940||m.resetOrdinal!==1282||m.actualSuffix.exit!==0)throw Error("bounds");
+const rows=[];for(const part of m.parts){const {file,from,to,bytesSHA,rawSHA}=part;if(file!=="ROWS-"+String(from).padStart(4,"0")+"-"+String(to).padStart(4,"0")+".json"||from!==rows.length||from>=to||to>m.cases)throw Error("part");const s=fs.readFileSync(path.join(dir,file),"utf8").trim(),p=JSON.parse(s);if(H(s)!==bytesSHA||p.from!==from||p.to!==to||p.rows.length!==to-from||J(p.rows)!==rawSHA)throw Error("part digest");rows.push(...p.rows);}if(rows.length!==m.cases||J(rows)!==m.joinedSHA||J(rows.slice(0,m.resetOrdinal))!==m.interruptedPrefix.end.rowDigest||J(rows.slice(m.resetOrdinal))!==m.actualSuffix.end.rowDigest)throw Error("joined");
+const emit=(name,A,L,B)=>fs.writeFileSync(path.join(outdir,name),[A,...L.map(row=>({row})),B].map(x=>JSON.stringify(x)).join("\n")+"\n",{flag:"wx"});
+emit("prefix-reconstructed.jsonl",m.interruptedPrefix.begin,rows.slice(0,m.resetOrdinal),m.interruptedPrefix.end);emit("suffix-native.jsonl",m.actualSuffix.begin,rows.slice(m.resetOrdinal),m.actualSuffix.end);
+console.log(JSON.stringify({rows:rows.length,parts:m.parts.length,sha:J(rows)}));

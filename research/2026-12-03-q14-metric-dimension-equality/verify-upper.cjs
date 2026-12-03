@@ -1,0 +1,1 @@
+const M=[15344,982,12381,5315,6538,8705,6831,16207,6453],X=new Set();for(let v=0;v<16384;v++){let key=M.map(w=>{let z=v^w,c=0;while(z){z&=z-1;c++;}return c}).join(",");if(X.has(key))throw Error("duplicate");X.add(key)}console.log(JSON.stringify({covers:X.size,nineRows:M}))
