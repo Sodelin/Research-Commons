@@ -1,0 +1,16 @@
+# Local model of the dense separated shifts
+
+Audited companion to [the sparse-set bound](README.md), from the parallel fixed-target pointwise-sieve audit. Same hypotheses, ordinary hand proof; no tuple asymptotic, Lean replay or Goldbach implication by itself. Let I,J be any physical clipped allocation intervals and w(h)=|I∩(J−h)|. On any interval of shifts with 0<ηY≤|h|≤CY for fixed η>0, uniformly in the row p and interval endpoints,
+```
+Σ_(h in H, 6|h) w(h) [S_{p,4}(h)−6 S_p²] = o(Y²).
+```
+At ℓ=2,3 the good classes are singletons, so the local ratio V_ℓ(h) from the sparse note is ℓ for 6|h. This accounts for the 6: the center per admissible t is 6 S_p, and such t occur once in every six. For ℓ≥5 the translated local factors have mean one exactly, the elementary specialization of [Kowalski, Lemma 5.6](https://arxiv.org/pdf/0805.4682). Its fixed-family limit does not directly give uniformity for the varying A=35p here. The relevant separate tail device parallels [Pintz's singular-series averaging](https://arxiv.org/abs/1004.1084).
+
+Take z=c log Y with c fixed so small the primorial W of primes 5≤ℓ≤z is at most Y^(1/4). Truncated factors have product of mean one in h/6 modulo W. They are nonnegative so the remainder of any incomplete period contributes O(W) in normalized prefix discrepancy. Since w has supremum and total variation O(Y), partial summation gives O(WY) before restoring the row singular factors. For omitted prime ℓ>z, the long product differs from 1 by at most a constant times Σ_{ℓ>z,ℓ|h(N−Ah)(N+Ah)} 1/ℓ + O(1/z): away from collisions V=1+O(ℓ^-2), on a collision it is 1+O(1/ℓ), and their product is bounded using the polynomial size of the nonzero discriminant. For ℓ|A there is only one forbidden residue, so any collision still lies in ℓ|h. For z<ℓ≤Y there are at most three bad residue classes of h, and interval count gives Σ_ℓ (O(Y/ℓ)+O(1))/ℓ≪Y/z+log Y. For ℓ>Y each h has O(1) distinct prime divisors of that size and contributes O(1/Y). The truncated product has pointwise bound (log z)^O(1), and S_p≪loglog N. Weighted tail after restoring S_p² is o(Y²). The error uniformity is on scale Y², not relative to an overlap of near-zero length. Signed combinations follow by linearity.
+
+Subtract the local model in the actual separated covariance. Write U_{p,h} for actual weighted product sum, V_{p,h}^{arith} for actual sum of the two weights, retaining signed physical indicators and both coordinates on the admissible class; let w_p(h) be the corresponding signed continuous overlap. The terms outside the admissible class from powers of 3 are negligible per the prior audit. Rounding lattice lengths and replacing S(35N) by S_p has lower-order cost. The signed sum of interest is thus, up to o(Y³), the p-log-weighted sum over admissible separated h of
+```
+[U_{p,h} − S_{p,4}(h) w_p(h)]
+  − 6 S_p [V_{p,h}^{arith} − 2 S_p w_p(h)].
+```
+The local model balances; neither sieve nor this average controls the remaining signed prime error. A distinct next test is to expand the reflected von Mangoldt weights while retaining the shared prime p in the congruences t_i≡N(35p)^−1 mod d_i and estimate their coupled inverse-residue dispersion. Keep the actual overlap and cutoff, and do not replace the fixed-target bound by an average over N.
