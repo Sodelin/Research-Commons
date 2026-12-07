@@ -8,6 +8,8 @@ Canonical data/attribution: Sodelin/Research-Commons docs/claims.json, maintaine
 
 ## Start here: current results and the CLI
 
+[Question-first entry point](../FIND-AN-ANSWER.md) (118 selected October cards) · [Reuse before work](../REUSE-BEFORE-WORK.md) · [Claim Trace proof/solver example](../../research/2026-12-07-claim-trace/README.md). Compare the original question and exact statement before starting a new verification; use the wider CLI when the curated view is too narrow.
+
 Use the [theorem intake CLI](THEOREM-INTAKE.md) for source-pinned theorem, proof-note and open-obligation records, their existing Lean evidence, and export/rejoin of ProofBridge checker batches.
 
 For exact certificate replay and separately scoped Lean checks, see the [ProofBridge discovery register](https://github.com/Sodelin/Research-Commons/blob/c205f5fdfcfd6eda3f345bbe59cc04c9e378e9a0/research/2026-11-25-proofbridge-linear/DISCOVERY.md). The pinned entries distinguish a checked finite component from a closed conjecture and include exact CLI query instructions. Use a refreshed full-result cache to search the new source bodies.
