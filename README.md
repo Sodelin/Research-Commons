@@ -1,5 +1,13 @@
 # Research Commons
 
+## Find an answer first
+
+- [Start Here](START-HERE.md) · [Find an Answer](docs/FIND-AN-ANSWER.md): source-attributed results, exact boundaries and evidence. Find an Answer is a selected October snapshot, not the full corpus.
+- [Discovery reader and CLI](docs/discovery/README.md) · [proof source map](docs/discovery/PROOF-SOURCE-MAP.md): search outside the selected register or reopen a pinned proof.
+- [Claim Trace v0.1](research/2026-12-07-claim-trace/README.md): public research prototype with a fictional Z3/Lean replay, not a validated automated extractor.
+
+The dated programme entries below are history and do not supersede current assignments.
+
 [Proof sources, batch intake and Lean inventory](docs/discovery/PROOF-SOURCE-MAP.md) is the entry point for existing catalogs, formal evidence and the current import workflow.
 
 ## Programme and publication navigation — 27 October 2026
