@@ -1,5 +1,11 @@
 # Start here
 
+## Choose a route
+
+**Already have a question?** Start with [Find an Answer](docs/FIND-AN-ANSWER.md) (118 selected October cards), then check [typed relationships](docs/RESEARCH-CONNECTIONS.md), [reuse before work](docs/REUSE-BEFORE-WORK.md) and the [Discovery reader](docs/discovery/README.md) for wider proof sources. Verify the exact scope and proof receipt before citing a result.
+
+**Want a reproducible methods example?** [Claim Trace v0.1](research/2026-12-07-claim-trace/README.md) is the public reviewable prototype. It shows what follows from the stated model, not whether a study or statute was translated correctly.
+
 [Proof sources, batch intake and Lean inventory](docs/discovery/PROOF-SOURCE-MAP.md) is the entry point for existing catalogs, formal evidence and the current import workflow.
 
 ## Number theory — 23 November 2026
