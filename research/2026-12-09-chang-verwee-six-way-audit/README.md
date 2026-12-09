@@ -2,6 +2,16 @@
 
 December 9, 2026. Six independent AI research passes and a separate root proof/check in ChatGPT under the Research Commons steward’s direction. This is a public audit and a collection of scoped results, not an external referee report, Lean certificate, or assertion of priority. Primary statement: [Chang–Verwee v2 §§9.1–9.3](https://arxiv.org/html/2610.10026v2#S9). Terminal words always mean **complete canonical blocks**, not arbitrary equal-width digit chunks.
 
+## Method name and reuse check
+
+Call the recurring pattern **coding–sampling transfer** in this project. This is a descriptive name, not a claim of inventing the method. It is the project’s shorthand for the auxiliary-space and sampling principle developed by [Chang–Verwee, §§6.5 and 9.1](https://arxiv.org/html/2610.10026v2#S6.SS5), together with the quantitative checks needed in individual applications. In the quadratic case the more precise name is **cylinder-to-interval transfer**. A cylinder is simply the set of integers having a specified ending.
+
+1. **Code exactly.** Identify the target with a region in the new coordinates and say what information the change keeps. Retain shared residues, carry states, and any relation between joint coordinates.
+2. **Count the right sample.** Supply its distribution or discrepancy in those coordinates. Integers, primes, and squares need not give the same measure. A primed version does not follow from the unweighted version.
+3. **Check the boundary and the scale.** Prove that boundaries do not affect the count, or bound that error. For a shrinking target, the absolute counting error must be small compared with that target’s own expected count, uniformly in the range claimed.
+
+[Problem 1](https://arxiv.org/html/2610.10026v2#S9.SS2) is the clearest explicitly posed test: it asks for a growing range, not for this named method. The quadratic slice earns the transfer because its cylinder becomes one interval and a known uniform prime estimate is strong enough. Higher-degree windows generally need their own quantitative boundary argument. The same checklist explains why P2 squares and joint systems can give different results, and why the P3 signed-digit route is an analytic counterpart rather than another instance of exact interval detection. Keep it as a named proof pattern; a standalone theorem should state a new reusable hypothesis-and-conclusion package, not simply rename the existing sampling principle.
+
 ## 1. What the paper actually asks
 
 | Question | Status in this audit |
