@@ -34,3 +34,7 @@ December 9, 2026. Hand proofs and exact finite checks; no new Lean receipts. The
 
 19. **Overview.** The real divisor rule now provides an all-scale exact threshold, but little of the expensive interval disappears. The other lanes give explicit limits and exact summary choices rather than enlarging finite searches.
 20. **Next.** Try a substantially smaller divisor cutoff together with a provable lower estimate on the selected mixed overlap, not another tiny terminal cutoff improvement. Test outside-field results on independently stated versions before making novelty claims.
+
+## P3 closed worst first digit length
+
+The cumulative coverage formula simplifies further. For j≥2 the largest first digit length is exactly j+ceil((2Q−εb−1)/b), b=B−1. There is an ordinary forbidden low tail (J>0), so the 2Q−εb gap forces W≥2Q−εb. At that width the special interval already covers whatever remains of its own gap: distances to its neighbors are (Q+1,Q−b·(j mod2)) for ε=+1 or (Q+b·(j mod2),Q−1) for ε=−1, and the upper endpoint shrink is at most b+1. All are covered at the forced width since Q≥B². For j=1 the exact answer is 1+ceil((Q+κ−1)/b), κ=1 for ε=+1 and κ=b for ε=−1: the special gap then forces W≥Q+κ. This identifies the largest first **length**, not the residue having the largest first integer.
