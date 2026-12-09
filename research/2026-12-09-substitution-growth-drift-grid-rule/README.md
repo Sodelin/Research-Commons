@@ -22,3 +22,7 @@ time and space at fixed p,c, alphabet and residue modulus, with N=Θ(p^k) and co
 ## What the matrix knows and what it forgets
 
 The count matrix works in arbitrary finite alphabet dimension and acts on length/count observables; characteristic-polynomial recurrences and initial data give their rule, and repeated modes can introduce polynomial factors. The *observable* can suppress a mode (here D₀=0 makes the drift vanish). The matrix alone does not recover symbol placement: XXY and XYX have identical child counts but different Y positions. The overlap recursion uses the actual ordered child lists, not just the growth identity. For a different system first ask what the observable is, compute its recurrence, then test the grid or any other additional structure before concluding an algorithmic gain.
+
+## Independent-family execution check
+
+I instantiated the overlap decoder at (6,−3) with terminal lengths 3 and 18, using repeated labels in the second word. Direct checks matched 210 residue totals across depths 0–6 and q=1,2,3,5,8,11. Two different contraction cutoffs gave identical exact totals at depths 8, 10 and 12. At depth 12 the containing lengths total 34,831,174,581 sites, with 2,489,277,000 mismatches in each of the three residues mod 3, using 1,298 top overlap events and 2,689 cached overlap states at the first cutoff. The large case was not literally materialized; a tie of these three finite totals is not a limit theorem.
