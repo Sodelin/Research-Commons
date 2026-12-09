@@ -47,3 +47,7 @@ Let T₀,T₁,T₂=1,2,4 and T_(j+3)=T_(j+2)+T_(j+1)+T_j, with canonical binary 
 5T_j=T_{j+2}+T_j+T_{j-1}+T_{j-5}+T_{j-6}.
 \]
 This follows from \(x^8-4x^6+x^5+x+1=(x^3-x^2-x-1)(x^5+x^4-2x^3+x^2-1)\). The block is 101100011 shifted by j−6. If occupied positions are at least nine apart, the nine-position blocks are disjoint. At gap ≥10, no carry crosses; at gap exactly nine, the sole seam 111 at j+2,j+3,j+4 becomes one at j+5, by recurrence. Neighboring 1s are then separated (the next possible above is j+8 and the next below is j); distinct seams do not interfere. The resulting word is canonical. Exact greedy controls covered 59 singletons, 1,275 pairs, and 12,341 triples. This is a sparse-family rule, not unrestricted ×5 or an assertion about primes. [Background on Tribonacci normalization](https://www.irif.fr/~steiner/minimal.pdf).
+
+## Follow-up after this round
+
+The [standalone unsigned repunit proof](https://github.com/Sodelin/Research-Commons/blob/e50b4dab8a2c476034bf6ab01cac1396a1ac7241/research/2026-12-09-repunit-prime-terminal-endings/README.md) was completed after the separate audit, including composite B and fixed reduced prime progressions. Section 4 above records the status at the time of the six-way round. The [Lean source proposal](https://github.com/Sodelin/Research-Commons/blob/e0e20bf23604981fca9069870b746e4b5b28645c/research/2026-12-09-chang-verwee-cubic-six-way/RelativeUnitGuard.lean) is also public and remains explicitly **uncompiled**.
