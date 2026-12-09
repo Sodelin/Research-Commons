@@ -1,0 +1,18 @@
+# Which checks follow from the initial signature?
+
+Dec. 9, 2026. Companion to the [multinacci ID decoder](../2026-12-09-multinacci-decoding-from-order-and-misses/README.md) and the [reducible lattice decoder](../2026-12-09-e3-cube-root-lattice-decoder/README.md). This is an implication audit: what follows from given metadata, not a claim that every query is free.
+
+- **Known ordered multinacci ID and known order.** Unrank by binomial block boundaries to get the state coordinates. Length, endpoint letters, the exact disagreement progression, and any single letter or disagreement flag are direct queries. A current disagreement range count uses two floor operations; adding any congruence first uses the gcd compatibility check and CRT. No literal row or dictionary is needed. This does not apply when all we have is a prime-filtered observation of an unknown state.
+- **Known grammar blocks in the reducible family.** A block's type, depth and terminal coding imply its length; adding its position gives endpoints and the allowable relative offset grid. Coordinates outside overlap contribute zero. The same known block at the same phase is identical without comparison. Summing child counts gives marginals. Distinct grammar descriptions are not in general a certificate of unequal words.
+- **Checks with the same source are not independent.** Endpoints derived from start and length do not supply a second measurement. An offset passing the divisibility test is eligible for comparison; it does not establish agreement. Equal separate residue tables do not determine what occurs in aligned pairs.
+- **What still needs work.** For unseen block pairs at nontrivial relative offsets, compute or load the joint table entries. After setup, repeated queries on entries already tabulated are lookups and arithmetic; building that table is real computation. Nothing here makes primality periodic or replaces independent prime evidence.
+
+## Counterexample with matching frames and exact residue marginals
+
+Use σ(A)=AAB, σ(B)=A⁸ and E(A)=01, E(B)=(23)^4. Let U=E(σ^k(A)), V=E(σ^k(B)), and set X=UUVU and Y=UVUU. Compare (X,X) with (X,Y). Every row has the same total length, same counts per label, same first and last blocks U, and the same counts per label in every individual residue class modulo q=2^(k+1) (and any divisor of q). Indeed |U| and |V| are divisible by q, so swapping their order translates their contribution by multiples of q. Matching end frames can be made arbitrarily long by repeating common aligned blocks.
+
+Nevertheless (X,X) has zero disagreements and (X,Y) has the disagreements of UV vs VU. These are nonzero at every k: if nonempty words commute, they are powers of a common word (by canceling the shorter prefix and inducting on length), hence have proportional label counts. Here the count vectors of labels 0 and 2 in U,V remain linearly independent, since those original counts give independent vectors and the substitution count matrix has determinant −8. Therefore matching all the listed metadata cannot certify equality or a joint mismatch total.
+
+Exact literal controls used depths 0–6 and checked both end frames, all four label-by-residue cells at each residue, and the mismatch count. At depth 6 the frame on each side has length 10,880, full length is 54,656, and all one-row residue counts agree modulo 128, but the joint totals are 0 versus 11,872.
+
+**Practical preflight:** reject impossible geometry; reuse exact equal descriptions and previously tabulated overlaps; compute ordered joint information only on the unresolved pieces. A collision like the one above is the correct test for whether an additional easy check genuinely supplies new information.
