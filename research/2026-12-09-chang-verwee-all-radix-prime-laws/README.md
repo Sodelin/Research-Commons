@@ -46,3 +46,7 @@ for(let j=1;j<=3;j++){const Q=q**(j+1),n=q**j;
 for(let u=1;u<Math.min(Q,5000);u++)if(u%q){const den=Q/gcd(Q,u);if(n%den===0)throw Error("top divides lower grid");checks++;}}}
 return checks;
 ```
+
+## Quantitative follow-on
+
+The [separate growing-word and critical-profile note](https://github.com/Sodelin/Research-Commons/blob/6446cd775179afc8adc160b36d07ceab9ccc04be/research/2026-12-09-chang-verwee-critical-sampling/README.md) establishes precisely where a terminal word whose length grows can retain the fixed-word rate, and where the progression-dependent rate differs. This original proof remains scoped to fixed words and progressions.
