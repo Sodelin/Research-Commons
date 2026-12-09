@@ -1,0 +1,34 @@
+# Multinacci decoding from order and misses
+
+Dec. 9, 2026. Motivating question: can the ordering or the failures of checks identify a state without constructing its word? The exact balanced-pair alphabet and forward transitions appear in [Kebis, Luca, Ouaknine, Scoones and Worrell, §7.1](https://arxiv.org/pdf/2405.05279#page=15). The following are decoder derivations from that structure and the [ruler-word formulation](../2026-12-09-multinacci-three-index-disagreement-table/README.md), not a novelty claim. No Lean replay or prime distribution claim.
+
+Fix order d≥2, σ(a)=1(a+1) for a<d and σ(d)=1. The state (i,r,j), 1≤i≤r<j≤d, compares Qj to its reversal, where Q is the ruler palindrome Z_r with its first Z_(i−1) removed. Use zero-based mismatch positions. Write H_t for the total mismatch count in the two equal-length substituted words after t steps.
+
+## Six independent lanes
+
+1. **1A · Rank.** Its ID is C(j,3)+C(r,2)+i−1. The j-block has C(j,2) entries and the r-block within it has r entries, by Pascal's identity.
+2. **1B · Unrank.** Find the largest j with C(j,3)≤ID, subtract C(j,3), then find the largest r with C(r,2)≤the remainder. The remaining offset is i−1. Two binary searches use O(log d) comparisons; no dictionary or literal word is needed.
+3. **1C · Query a letter.** Let L=2^r−2^(i−1)+1. In Qj the last letter is j; at zero-based p<L−1, the letter is 1+v₂(p+2^(i−1)). The reversed row uses L−1−p instead of p. This follows by induction from Z_s=Z_(s−1) s Z_(s−1). Large position integers still have up to O(d) bits.
+
+4. **2A · What the current misses identify.** The full list is a progression of stride 2^(i−1) and G=2^(r−i+1) terms. Stride and number of terms recover i,r; they give exactly d−r possibilities for j. For example, at order 4 the states 12|21, 13|31 and 14|41 all have the same two current miss positions.
+5. **2B · A single chosen future count.** Count at depth D=d−r. Then H_D=(G−1)2^(i+d−j). Before wrapping, all indices advance together; first wrap takes w=d−j+1 steps. The children have tops ≤r+d−j+1, hence need ≥j−r further steps to wrap. Since D−w=j−r−1, their individual counts are unchanged at D. Distinct j produce distinct H_D.
+6. **2C · Earlier cannot always work.** If d−r≥2 and (i,r)≠(1,1), D−1 is the earliest uniform depth for a single count after the current pattern is known: only j=r+1 is still unwrapped then; at any earlier depth both j=r+1 and r+2 are still unwrapped. No wrapped count can equal G unless (i,r,j)=(1,1,d). For (i,r)=(1,1), this exceptional state ties j=2 at D−1, so the earliest count is D. If D=1 the current positions already fix j.
+
+7. **3A · Prime-only counterexample.** Order 3, absolute start 3: 12|21 and 13|31 have the same prime miss list {3}. After one substitution the lists differ (empty vs {5}).
+8. **3B · Finite-horizon obstruction.** Given any finite set of states and depths, choose distinct primes q_t larger than all positive miss offsets t in their union. By CRT the congruences P≡−t mod q_t give a reduced residue class. Dirichlet gives a prime P larger than the q_t. Every positive offset is now composite at absolute start P. Initial lists all equal {P}; subsequent lists are all empty, since both rows start with 1 after substitution. This is not a claim about infinite data at a fixed start.
+9. **3C · What survives sparse filtering.** Two observed prime misses at one state give only an upper bound on i−1 via the valuation of their difference. Compare any future modular identification result against the finite-horizon obstruction.
+
+10. **4A · Count-only alternative.** With no current position list, use the initial count G, first strict rise at T, and the new count H_T. Except for (1,1,d), T=d−j+1 and H_T=(G−1)2^(i+T−1). At the first wrap the multiplicities sum to G−1 and each child has 2^(i+T−1) misses.
+11. **4B · Decode and handle the exception.** Since G−1 is odd, recover i=v₂(H_T)−T+1, j=d−T+1, and r=i+log₂G−1. The sole non-growing wrap is (1,1,d), which resets to (1,1,2): it first grows at T=d when d≥3. In order 2 there is just one state and no rise. G and T without H_T are insufficient: e.g. (1,2,4) and (2,3,4) both have (G,T)=(4,1) but new counts 6 and 12.
+12. **4C · Search for the first rise.** Each state's one-step mismatch count is at least its own weight, so total counts never drop. If supplied exact count queries at arbitrary depths, the first rise can be found by binary search through depths 1..d. This counts queries, not the cost of supplying them.
+
+13. **5A · Sources.** The prior mismatch alphabet and transitions are explicit in the cited §7.1; the rank decoder and the first-rise inverse are deductions here, not claims that this alphabet was newly discovered.
+14. **5B · Length alternative.** The current length L recovers i−1=v₂(L−1) and r=log₂(L−1+2^(i−1)). The first time total length fails to double gives j: before depth d−j no symbol has reached d; at depth d−j the single maximum letter's unique chain reaches d, causing the next step's length to fall short by one.
+15. **5C · Validation.** Exact compressed transitions tested rank/unrank and first-rise decoding on all 3,060 states across orders 2–16. Separate literal ruler generation checked 8,583 contained forward-letter queries; an independent check of the direct and reversed cropped ruler formulas covered 360,482 queries.
+
+16. **6A · Transfer test.** In a finite nonnegative transition matrix M with column of starting weights h, first rises are controlled by δ=Mh−h. If δ≥0, the first rise occurs one step beyond the shortest distance to a positive entry of δ; its increment is the weighted sum over shortest paths. This is useful only if the count/time/value signatures distinguish the states.
+17. **6B · Failure test.** Coding distinct letters by identical images can erase disagreements permanently; distinct states can also have the same entire count history (even one with strict rises). Thus finite closure alone is not identification. If δ is not nonnegative, a first-rise argument needs separate justification; for S states the first S count queries still distinguish every pair distinguishable by its full count history, by Cayley–Hamilton.
+18. **6C · Next transfer target.** Compute observable signatures for another *finite, proved* balanced-pair family and ask if adding one inexpensive observable separates any colliding states. No finite-closure assumption for reducible (4,−2).
+
+19. **Overview.** Known ID → letters on demand. Unknown ID + full current misses → i,r; one additional count → j. Prime-only misses have a genuine information obstruction.
+20. **Next extension.** Test whether the cheapest available summaries (length, aggregate miss count, or modular counts) can replace word construction in an independent substitution family, without treating this as a prime-frequency theorem.
