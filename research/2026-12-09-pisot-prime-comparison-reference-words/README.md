@@ -1,0 +1,17 @@
+# An explicit reference family for the Pisot prime-position comparison
+
+Nolan Downard / Research Commons, December 9, 2026. Hand corollary conditional on Best–Peres's [tagged mismatch estimate](https://hexagonmath.org/pdf/2612.00557v1#page=3); no claim to prove or independently verify the general Pisot conjecture.
+
+The [aligned-index transfer](../2026-12-09-pisot-substitution-consequences-aligned-prime-comparison/README.md) needs a reference word whose prime-position counts are independently known. Here is one for every fixed Chang–Verwee P2 parameter \(a\ge2\).
+
+Take \(\sigma(A)=A^a B,\ \sigma(B)=A^2\). Expand \(A\) to the ordered list of singleton terminal labels \(0,\ldots,a-1\), and \(B\) to the two length-two block labels \((0,a),(1,a)\). These are output symbols, not binary digit strings. For every \(N\ge1\), the expanded \(\sigma^{N-1}(A)\) is exactly the ordered list of canonical first terminal blocks for \(0\le n<H_{N+1}\). At \(N=1\) this lists the \(a\) singletons. At \(N=2\) there are \(a\) singleton-top groups, each giving the entire previous list, followed by two lone double blocks. For \(N\ge3\), partition numerals by their highest complete block. A singleton top block leaves \(N-1\) free low digits, a double leaves \(N-2\), both positive, so the low terminal label is unaffected by which top block was used. The list recursion is \(L_N=L_{N-1}^{\,a}L_{N-2}^{\,2}\), exactly the expanded substitution recursion. Thus the reference uses the canonical arithmetic index, not the tile-length clock.
+
+For any fixed factor \(w=(w_0,\ldots,w_{\ell-1})\) of terminal labels, the exact limiting prime-position frequency of the reference output is the mass of
+\[
+\bigcap_{i=0}^{\ell-1}(W_{w_i}-i v)
+\]
+under the sampling measure of the [P2 compact model](../2026-12-09-chang-verwee-problem2/README.md), where \(W_d\) is the compact toral cylinder for first block \(d\) and \(v\) is the arithmetic step. Indeed the same prime \(p\) selects points \(pv+iv\) in all factors. The union of their shifted boundaries is null; in the even case condition on the odd local coset, which is a positive-Haar-measure clopen set. The prime equidistribution argument therefore applies to the intersection. Fixed reduced prime progressions use the corresponding conditional measure. This is not a product-frequency claim for shifted labels.
+
+Now choose \(U=\sigma^s(A)\) for fixed \(s\ge0\) and any \(V\) with the same letter counts as \(U\). The \(\tau(\sigma^k(U))\) words are precisely growing reference prefixes. The attached substitution is primitive and its polynomial \(X^2-aX-2\) is irreducible Pisot for \(a\ge2\), so the Best–Peres mismatch hypothesis is the applicable one. The aligned-index corollary transfers these fixed factor frequencies to \(\tau(\sigma^k(V))\), including when the seed rearrangement itself is not a legal word in the shift. Counts differ by \(O_w(\lambda^{(1-\epsilon)k})\) for fixed seeds and factor, which is \(o(\pi(H_{k+s+2}))\). In particular the single-label frequencies survive the seed rearrangement: for odd \(a\) they are \(\beta^{-\ell(d)}\); for even \(a\) they are \(2\beta^{-\ell(d)}\) on odd-first labels and zero in the limit on even-first labels.
+
+The added value is not a second proof of the reference law. It uses the independent arithmetic reference law to obtain prime-position comparison for a wider set of finite inflated words. No conclusion is claimed for roots \(4,-2\) from this route: their second eigenvalue has magnitude 2, so the Pisot hypothesis and its tagged estimate do not apply.
