@@ -36,3 +36,7 @@ December 9, 2026 · Research Commons / Nolan Downard. Continuation of [the 17:15
 
 19. **Overview.** The P3 exact-zero barrier is crossed in the fixed/polylogarithmic progression regime by a central-prime calculation, not by treating modular equality as exact equality. In the comparison lanes, the limits remain prime weighting for twin cofactors and local versus global information for sensing.
 20. **Next.** Independently stress-test the new prime central proof, especially both end trims and growing progression scope. A polynomial-M extension would require a different mechanism; the prior almost-prime result there is not superseded.
+
+### Finite transport sanity checks (not proof)
+
+At X=2,000,000 the exact sieve and the digit identity agreed on all tested primes. For (M,n₀)=(16,1),(16,3),(64,11), the AP prime counts were 18,597, 18,649 and 4,644; exact balance counts were 9,746, 9,782 and 2,541. The displayed asymptotic predicts about 9,730, 9,757 and 2,430. This does not verify the analytic estimates.
