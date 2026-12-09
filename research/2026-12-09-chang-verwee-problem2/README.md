@@ -38,3 +38,7 @@ function carry(a,k){
  return {a,J,states:S.length,nonzero:nonzero.length,edges:nonzero.reduce((s,i)=>s+E[i].filter(nz).length,0),returns:nonzero.some(i=>E[i].some(j=>!nz(j))),paths};}
 return [carry(2,6),carry(3,2),carry(4,1),...[5,6,25].map(a=>carry(a,2))];
 ```
+
+## Follow-on public research
+
+The [extension and correction notes](https://github.com/Sodelin/Research-Commons/blob/ff954bb46e7ef5cf7c55f24b84c4afd00d25a8d8/research/2026-12-09-proofbridge-extension-notes/README.md) give the separate cubic prime-frequency result and its reproducible carry check. The cubic extension does not change the exact quadratic statement above and is not part of any submission of this proof.
