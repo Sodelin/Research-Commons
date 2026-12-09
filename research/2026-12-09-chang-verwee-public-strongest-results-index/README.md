@@ -29,3 +29,5 @@ Dec. 9, 2026. Problems as posed in [Chang–Verwee v2, §§9.2–9.3](https://ar
 ## What remains
 
 Do not mark any P1–P3 full analytic theorem Lean-checked. Separate finite coding/uniqueness and local-factor interfaces (first formalization targets) from the imported analytic estimates and their matching hypotheses. Keep all prime-vs-integer and fixed-vs-growing distinctions explicit. No open endpoint, stronger unpinned mixed average claim or E3 prime conclusion is promoted here.
+
+**Focused P2/P3 finite follow-ons:** the [first focused checkpoint](https://github.com/Sodelin/Research-Commons/blob/5893ce97db9caca15e8b63d76e724efc1381df82/research/2026-12-09-focused-cv-and-twins-first-checkpoint/README.md) gives the exact next-bit split for fixed even-P2 prefixes, and explicit near-scale integer witnesses for each P3 terminal type in the same prescribed dyadic class. These are separate from full analytical Lean verification; they do not assert a growing additional-progression law or simultaneous primality.
