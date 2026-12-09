@@ -28,3 +28,9 @@ Dec. 9, 2026. Continuation of the [offset-symmetry pass](../2026-12-09-overlap-s
 
 19. **Overview.** The change in framing paid off at three levels: descriptor equivalence, aggregation of rectangles over truncated shift sets, and a smaller state for each actual future residue test.
 20. **Next.** Push the truncated-band algorithm with a growing spacing without allocating all spacing residues, and examine where unsigned versus signed grouping changes the seed-specific Fourier bound. No claim about optimality or prime asymptotics.
+
+## Lane 3 completed: exact deeper bound and a negative control
+
+A deeper symbolic cut at s=11 proved |F_k(ζ)|<N/464 at every k≥34 (bottom depth ≥23). The streamed sweep covered 18,643,171 overlap events per sign and 8,704 keys. The normalized denominator is 8390656+2096128 X, X=L_B/L_A. For sign minus, the numerator coefficient pairs in order t mod 3 are (10492778,−5232852), (13742,875), (3884775,−1937520); for sign plus they are (−10438918,5232996), (12574,1459), (−3881241,1945488). For X=2±2^(−22), exact integer checking gives minimum margin after multiplication by 2^22 of 83,871,859,648 for denominator minus 464 times numerator. The lexicographic endpoint order is valid because twice the maximum B-prefix count is strictly less than 2^22.
+
+The pre-norm swap grouping, rephasing at the right origin when a key is swapped, reproduced **exactly** the earlier s=10 six coefficient rows and 4,352 keys. So the gain is demonstrably from the longer cut, not from the proposed grouping in this seed. The test is useful precisely because it separates the two explanations. This is a fixed-factor absolute bound, not relative equidistribution or an asymptotic prime statement.
