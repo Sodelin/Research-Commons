@@ -1,6 +1,6 @@
 # Local prime scores, sharp inverse resolution, and sparse-fault recovery
 
-December 9, 2026 · Research Commons / Nolan Downard. [Previous packet](undefined). Hand proofs, named analytic tools and finite checks as marked. No new Lean receipt or twin-prime lower bound.
+December 9, 2026 · Research Commons / Nolan Downard. [Previous packet](https://github.com/Sodelin/Research-Commons/blob/9cb9bebc6da8bf466c48575d0f5751e1546f961c/research/2026-12-09-focused-1800-less-trim-and-five-factor-cofactor/README.md). Hand proofs, named analytic tools and finite checks as marked. No new Lean receipt or twin-prime lower bound.
 
 ## P1 • Arbitrarily small individual modes do not determine the anchored moment
 1. **A.** In the genuine Fibonacci stopping partition choose one independent uniform point in each atom, giving it weight equal to the atom width V_i. The anchored discrepancy is zero. With positive probability all nonzero Fourier magnitudes through any fixed polynomial cutoff are O(√(V log N)): their expectations vanish, Σ V_i²≈V, and Hoeffding plus a union bound applies. Here V=max V_i and N is the atom count.
