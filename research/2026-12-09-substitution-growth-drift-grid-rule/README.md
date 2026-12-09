@@ -26,3 +26,7 @@ The count matrix works in arbitrary finite alphabet dimension and acts on length
 ## Independent-family execution check
 
 I instantiated the overlap decoder at (6,−3) with terminal lengths 3 and 18, using repeated labels in the second word. Direct checks matched 210 residue totals across depths 0–6 and q=1,2,3,5,8,11. Two different contraction cutoffs gave identical exact totals at depths 8, 10 and 12. At depth 12 the containing lengths total 34,831,174,581 sites, with 2,489,277,000 mismatches in each of the three residues mod 3, using 1,298 top overlap events and 2,689 cached overlap states at the first cutoff. The large case was not literally materialized; a tie of these three finite totals is not a limit theorem.
+
+## Can the exponent be designed to approach zero?
+
+Yes, as a family of *different* fixed substitutions. Put p=2c. Then g=c and the number of offset cells at the lower scale is only O(2^t) while top length grows as (2c)^s. The exponent is log 2/log(4c), tending to zero as c grows. This is a statement about one fixed grammar at a time: branching and representation constants grow with c, so it does not give a uniform negligible-time algorithm if c grows with the input. Nor does packaging m steps of one grammar create the gain: growth changes p→p^m and the guaranteed grid factor g→g^m, so both logarithms in the exponent multiply by m and the ratio is unchanged.
