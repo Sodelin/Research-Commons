@@ -38,3 +38,7 @@ const C=[0,0,0];let total=0;
 for(let n=0;n<=N;n++){const t=S(n),L=(4*n-t)/3;if(L>N)break;let v=0,u=n+1;for(;u%2===0;u/=2)v++;for(let e=0;e<=(v%2);e++){const p=L+e;if(p<2||p>N||composite[p])continue;const x=3*p+t-3*e,M=2**(v+3),label=v%2?e+1:0;if(x!==4*n||((x-4*(2**v-1))%M)!==0||S(x)!==t||terminal(p)!==label)throw Error("sector");total++;C[label]++;}}
 if(total!==114155||C.join()!=="57172,28483,28500")throw Error(JSON.stringify({total,C}));return {total,C};
 ```
+
+## Follow-on result
+
+The [arbitrary fixed-radix prime extension](https://github.com/Sodelin/Research-Commons/blob/c2f312cd375f0c4c13480ff41e50648bd5c5e98c/research/2026-12-09-chang-verwee-all-radix-prime-laws/README.md) now proves the same kind of fixed-ending law for the full reducible companion family with roots B and −1, including composite B. The precise binary Problem 3 statement and its original proof above remain unchanged.
