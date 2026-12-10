@@ -1,0 +1,15 @@
+# One six-line view cannot coexist with three 2:1+1:3 views
+
+Nolan Downard and Dot, December 10, 2026.
+
+**Claim.** Consider four distinct linear directions in which the weighted projections of a signed planar atomic measure vanish. If its six positive and seven negative centers are all distinct and all absolute weights strictly positive, the profile consisting of one six-line view S and three five-line views C, each with exceptional counts \(2{:}1+1{:}3\), is impossible. Convex separation is not needed.
+
+Use the tier-count normalization of the earlier S/B-profile result: put the S split line at \(x=0\), write the other forms \(y+s_jx\), and translate in \(y\) so that the common vector \(m\) of projected signed tier first moments has coordinate sum zero. The S ordinary split fixes the signed weight-count vector \(\delta=-s\), where \(s\) is a split vector \(e_a+e_b-e_{a+b}\). In a C view let \(p\) be the positively signed reverse split vector, and \(v\) the projected value of the \(1{:}3\) block. Summing labeled counts implies the reverse block projects to \(2v\), and the tier moment relation is \(m=v(p-s)\). In particular \(v\ne0\) because the two exceptional projected values differ.
+
+If \(m=0\), then \(p=s\), and the signed count vector \(-s-p=-2s\) in the \(1{:}3\) would require two positive labels of mass \(a+b\), impossible. So \(m\ne0\), and every C split vector lies on the same affine line through \(s\), while differing from \(s\). The prior no-three-collinear-split-vectors lemma gives one common \(p\). Hence the scalar \(v\) is common as well, the compound lines all pass through \(U=(0,v)\), and the reverse lines all pass through \(V=(0,2v)\).
+
+The vector \(s+p\) has three positive light counts and one negative heavy count, since its negative is the compound block's signed tier vector. In the sum of the two binary split vectors this needs a cancellation between the heavy of one and a light of the other; both cancellations cannot occur because each heavy is larger than both of its own lights. The remaining compound heavy \(H\) is therefore strictly heavier than either light from \(p\). In particular all three compounds prescribe one positive H-label, and none of the positive labels on any reverse line has this weight.
+
+There are nine negative compound incidences across the three compound lines, exceeding the seven negative labels. A repeated label in directions through \(U\) must be exactly \(U\), so \(U\) is a negative atom. Hence the three positive H-incidences in the compounds are distinct. The six positive light incidences across three reverse lines through \(V\) need at least four distinct labels: only one label could repeat, and at most three incidences can use it. None of those four labels can be any of the three H-labels. At least seven positive centers are then required, contrary to six.
+
+Combining this with the S,B,B,B; S,B,B,C; and S,B,C,C exclusions, and the previous exclusion of any S plus a sole \(2{:}3\) view, any remaining profile with exactly one six-line view contains a five-line view of shape \(2{:}1+1{:}2+1{:}2\). No statement is made about that shape or all-five profiles.
