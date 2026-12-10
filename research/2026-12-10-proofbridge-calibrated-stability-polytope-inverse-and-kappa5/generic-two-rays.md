@@ -1,0 +1,35 @@
+# Generic fixed-two normalized moment global recovery above the local degree cutoff
+
+Fix any two distinct projective normals. For \(N\ge4\), on an open dense, full-measure subset of strict \(N\)-gons, the two probability-normalized full profiles identify the polygon globally among polygons with at most \(N\) extreme vertices. Moments through degree \(2N-3\) in those two fixed rays suffice, with a global-small-residual pointwise Lipschitz estimate and local pairwise Lipschitz at each reference in the generic subset. There is no competitor area-floor requirement. This does not contradict the open alias examples at lower degrees, or the [exceptional regular orbit two-ray obstruction](https://github.com/Sodelin/Research-Commons/blob/959b0be914fa87fb9aa07f9e52e23cc95c63cc48/research/2026-12-10-proofbridge-sharp-summaries-gap-stabilization-and-6555-closure/sharp-normalized-ray-count.md). It is not asserted that degree \(2N-3\) is generically minimal for global recovery.
+
+## 1. Finite pairings and linear slope-jump maps
+
+Use the invertible two-normal coordinate chart \((x,y)\). Generically all projected vertices are distinct in each coordinate, so either profile has \(N\) distinct nonzero slope-change knots (including support endpoints). The rational transform lemma in the [calibrated oriented-three proof](https://github.com/Sodelin/Research-Commons/blob/959b0be914fa87fb9aa07f9e52e23cc95c63cc48/research/2026-12-10-proofbridge-sharp-summaries-gap-stabilization-and-6555-closure/three-ray-oriented-lipschitz.md) says moments through \(2N-3\) determine those profiles for every polygon in the cap. An exact competitor must have \(N\) vertices, one at each \(x\)-level and one at each \(y\)-level. Thus its coordinates, in the order \(x_1<\cdots<x_N\), are \((x_i,y_{\pi(i)})\) for some permutation \(\pi\).
+
+Fix the cyclic reference order and possible candidate cyclic order, each oriented counterclockwise. In this chamber (fixed strict polygon combinatorics and increasing \(x\)-order), write \(A(y)\) for reference area and \(D_i(y)\) for the unnormalized \(x\)-profile slope jump at \(x_i\), with the \(x_i\)'s fixed. These are linear forms in the independent heights \(y_i\), with coefficients rational in the \(x_i\)'s; the two boundary chains for the width depend only on cyclic order and \(x\)-order. For the candidate define \(A'(y)\), \(D'_i(y)\) similarly, composing with the permutation of its heights. A candidate exact normalized profile implies
+\[
+D_i(y)A'(y)=D'_i(y)A(y),\qquad i=1,\ldots,N.
+\]
+Their clearing denominators gives polynomial equations in the reference vertices.
+
+The linear map \(D=(D_i)\) has kernel exactly \(\operatorname{span}(\mathbf1,x)\), hence rank \(N-2\). In fact zero jumps imply the entire extended continuous width spline is zero (its slope is zero off the support). The resulting upper and lower height graphs coincide. Their disjoint interior \(x\)-knot sets then imply the common graph is globally affine. Conversely affine heights clearly give the zero width spline. This argument concerns the linear extensions on all heights, not only convex inputs.
+
+## 2. No polynomial identity for a wrong pairing
+
+Consider a nonidentity permutation and fixed reference/candidate cyclic orders as above. If all cleared equations were polynomial identities, fix any increasing \(x\) with the finite list not symmetric about its midpoint. The area forms \(A,A'\) are nonzero linear forms (each vertex's signed-area coefficient before permuting heights is the difference of its neighbors' distinct \(x\) levels divided by two). If they are nonproportional, unique factorization in the height polynomial ring forces every \(D_i\) divisible by \(A\), hence rank at most one, contradicting \(N\ge4\). Therefore \(A'=cA\) with \(c\ne0\), and \(D'=cD\).
+
+But the candidate jump map annihilates those heights which are affine in their **candidate** \(x\) ordering, in particular the original-index height vector \(y_j=x_{\pi^{-1}(j)}\). Consequently that vector lies in \(\operatorname{span}(\mathbf1,x)\); the permutation of the finite set of levels must be the restriction of an invertible affine map of the line to itself. An increasing affine map with this property fixes each level, while a decreasing one entails midpoint symmetry, excluded by choice of \(x\). This contradicts the nonidentity permutation.
+
+Thus every nonidentity permutation and pair of cyclic orders has at least one nonzero cleared polynomial among the displayed conditions. Take their finite union of proper zero sets, together with the ordinary projection-tie sets, as exceptional. Outside it no wrong pairing survives, and the correct matching gives the original vertex set. Different putative cyclic orderings of that identical vertex set cannot change its convex hull.
+
+## 3. Global noisy rate on a possibly smaller generic set
+
+The companion rational-transform derivative proves local pairwise Lipschitz at every reference with both views untied, using data through the same degree: linearization of a transform with \(N\) simple poles has denominator degree at most \(2N\), and vanishing moment derivatives make it identically zero; its double-pole coefficients then force each projected vertex velocity zero. Applying the two independent normals gives full vertex rank.
+
+Require additionally that the two reference marginal **absolute standardized skewnesses differ**. This fails only on a proper algebraic zero set after clearing positive variances and area: there exist triangles with zero skew in one coordinate and nonzero skew in the other, for example vertex coordinates \((-1,-1),(0,2),(1,-1)\), and strict \(N\)-gons can approximate that triangle with preservation of the strict moment discrepancy. The signed polygon moment expressions are rational polynomials in a cyclic vertex chart, so this example verifies nonidentity.
+
+For any sequence of small residual competitors, the first two moments bound their vertices. Along a Hausdorff subsequence a positive-area limit must be the reference by exact uniqueness. A lower-dimensional limit induces a weak limit of their normalized uniform probability laws on a point or line. Nonzero fixed projected variances rule out a point and make the two standardized centered projected coordinates on that line equal or opposite almost surely. This contradicts the measured unequal absolute standardized third moments. Hence all small residual competitors are in the local vertex chart, proving the area-floor-free global-small-residual Lipschitz estimate.
+
+Analytic proof, not Lean-formalized. Here the phrase generic is with the two measurement directions fixed in advance; it does not automatically include a regular or otherwise symmetric reference.
+
+For a different direction model, [Gardner's adaptive full-X-ray theorem](https://www.cambridge.org/core/books/abs/geometric-tomography/parallel-xrays-of-planar-convex-bodies/68A1B134067A8A4CF4AD3014BAF55A93) uses successively chosen unnormalized profiles. The present claim is fixed two normalized directions and a generic subset, not every reference or a priority assertion.
