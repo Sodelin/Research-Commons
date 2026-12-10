@@ -51,3 +51,5 @@ For D={0,1,2,3,4}, the row prescription `24 (21 41 skip 04)^m 32 40 03`, where a
 - [Every balanced signed profile on four nonconsecutive offsets](All-Offset-Profiles.md).
 - [From fractional X-ray data to binary witnesses](Binary-Extremes.md).
 - [Three-source weighted switches and shortest residue-separated cycles](Point-Source-Switches.md).
+- [Binary extreme points for arbitrary finite point sources](Finite-Source-Binary.md).
+- [Exact primitive transverse slices on residue-split menus](Transverse-Slices.md).
