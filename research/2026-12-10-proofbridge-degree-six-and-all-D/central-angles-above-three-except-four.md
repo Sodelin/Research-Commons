@@ -1,0 +1,16 @@
+# Wider central degree-six angle range: larger cyclic ratio greater than 3 except 4
+
+Let \(\lambda\ge2\) denote the larger cyclic cross ratio of four distinct real projective measurement normals. For every menu with \(\lambda>3\), \(\lambda\ne4\), actual directional moments of degrees zero through six give a pairwise local Hausdorff Lipschitz inverse at every strict centrally symmetric hexagon reference, allowing unrestricted nearby strict hexagonal competitors and projected ties. Degree six is sharp as a worst-reference statement, by affine-regular rotations preserving all moments through degree five. This strengthens the earlier sufficient region \(\lambda>4\). At \(\lambda=3\) and \(4\), the earlier exact local full-profile ambiguities for affine-regular references still apply. No statement is made here about all menus with smaller ratios.
+
+1. **Odd block.** In the exact deterministic interval verifier for the universal odd tangent, change only the four-root cyclic cross-ratio acceptance rule from \((7/5,4)\) to \((3/2,3)\). The tighter rule still completes the same rational-box coverage of the entire strict determinant-zero shape locus. Thus all four-root subsets of the nonzero quintics on that locus have both cyclic ratios in \((3/2,3)\): the transformation \(r\mapsto r/(r-1)\) preserves this interval. A menu with \(\lambda>3\) has its larger ratio above 3 and its smaller ratio below \(3/2\), so cannot be a subset of those roots. The odd tangent is killed by degree five.
+2. **Nonreflective even block.** The [companion even degree-six argument](central-four-ray-degree-six.md) uses only distinctness of the four normals, so applies unchanged.
+3. **Reflective even block.** If the reference is not affinely regular, the complete lower even coefficients plus degree four kill the even block whenever the quartet is not harmonic, by the reflection-even/odd quartic factorization in the diagonal proof. The harmonic larger ratio is 2, outside this menu region.
+4. **Affine-regular even block.** The earlier quartic pencil has \(J^2/I^3<1\) for every nonzero pencil member. For a measured quartet with larger ratio \(\lambda\) its vanishing quartic instead has ratio
+\[
+ R(\lambda)=4-\frac{27w^2}{(w+1)^3},\qquad w=\lambda(\lambda-1).
+\]
+This is increasing for \(w>2\) and has \(R(3)=400/343>1\). Thus the measured degree-four rows kill both quartic modes and leave only the regular infinitesimal rotation. The degree-six angular roots of rotation have slopes \(\{-1,0,1/2,1,2,\infty\}\), whose four-subsets have larger ratios \(\{2,3,4\}\). The chosen menu is not one of those and kills the last mode.
+
+Parity separates the two blocks, so the same strict vertex-coordinate full-rank argument gives the local inverse for unrestricted competitors. This uses exactly the earlier affine-reflection regular replay and the new even-six factorization, plus the tightened odd enclosure.
+
+**Exact receipt.** The supplied source, Python 3 + SymPy and stdlib only, completed with PASS exact interval cover [42, 9664, 6277] depth 27: order-excluded 42, determinant-excluded 9664, and cofactor/quintic checked 6277. Every checked box bounds the slopes and the tightened ratios by integer outward interval arithmetic.
