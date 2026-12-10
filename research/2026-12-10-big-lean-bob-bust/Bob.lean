@@ -1,0 +1,7 @@
+import Bob.Core
+import Bob.Shifts
+import Bob.Modular
+
+#print axioms Bob.foldOps_zero_member
+#print axioms Bob.Shifts.mixed_eq_foldOps
+#print axioms Bob.Modular.bundle_zero
