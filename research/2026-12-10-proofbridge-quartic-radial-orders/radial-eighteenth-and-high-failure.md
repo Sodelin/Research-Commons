@@ -1,0 +1,15 @@
+# Radial raw order18 works, every even radial order≥52 fails
+21:15 lane. These are actual measurable theorems about centered radial statistics, not one-direction raw18.
+
+For the fixed quartic K and four exact old profiles, the one scalar \(\int(x^2+y^2)^9\,1_E\) determines K among all measurable competitors. In contrast, for each single even order \(m\ge52\), there exists an old-equivalent measurable set matching the one radial statistic \(\int(x^2+y^2)^{m/2}\,1_E\) and differing from K. Intermediate radial degrees are not classified here. Individual unrestricted projection-raw18 remains open.
+
+**Radial order18 positive proof.** Set \(C=(x^2+y^2)^9\). Solve \(\mathcal D(QR)=\mathcal DC\) by the rational homogeneous multiplier recurrence. Then \(QR-C\) is an old polynomial ridge sum. C, the operator \(\mathcal D\), and Q are invariant under quarter-turn, and the multiplier is unique, so R is invariant too. The sign-box discrepancy of every exact-old candidate is confined to the ten-polygon active arms and four support strips in frozen-polygons-sixteenth-repair.md. The standalone radial-eighteenth-and-high-failure-replay.js builds those exact guards and certifies \(R>10^6\) on every potential disagreement site there, by checking the polynomial R−10^6. Only the positive horizontal arm is needed by rotational symmetry. Native receipt: 35 nodes, max depth 10, 11 positive Bernstein leaves, 7 masked leaves. Thus the radial difference equals \(\int QR(1_K-1_E)\), which is strictly positive unless the difference is null. This has no requirement of rotational symmetry on E. This proof also gives the quantitative bound \(\int |Q||1_K-1_E|\le 10^{-6}|\int C(1_K-1_E)|\) when the old data are exact.
+
+**High radial failure proof.** Use the exact strict /48 old signed witness from opposite-raw-even-from-thirty-six.md. For integer grid coordinates set \(Z=X^2+Y^2\). The total positive weight is 20801934553136801926 at \(Z\le46085\), while negative weight 536747396440333460 attains \(Z=46853\). The replay checks exact defect negativity for k=26,...,221 in the statistic \(\sum w Z^k\), and the tail comparison
+\[
+ 20801934553136801926\cdot46085^{222}
+ <536747396440333460\cdot46853^{222}.
+\]
+This implies negative radial moments of every even order m=2k≥52. The canonical old-switch opposite side is strictly positive: its two squared radius classes on F are 20 and 10, each of multiplicity four, and on G 17 and 13, each of multiplicity four. Strict convexity of t^k makes \(20^k+10^k>17^k+13^k\) for k>1. For any single chosen k, convolve both switches by small nonnegative bumps, preserving strict side support and opposite scalar defects. Scale and mix to zero. Localized purification to an indicator with one extra scalar follows by two independent old-null slack-patch ghosts as in opposite-fourth-convex-and-high-even.md. Thus actual measurable impostors follow for each high radial order separately, not one E simultaneously matching all.
+
+No statement about the full threshold below radial 52 or the unrestricted single-normal raw18 case. Not Lean-compiled.

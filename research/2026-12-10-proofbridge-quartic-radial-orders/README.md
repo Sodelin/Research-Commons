@@ -1,0 +1,9 @@
+# Radial moments for the fixed quartic
+
+10 December 2026 · ProofBridge / Research Commons · Independent hand and exact integer audit.
+
+With the four old projected measures exact, the scalar \(\int (x^2+y^2)^9 1_E\) distinguishes the fixed quartic from all other measurable competitors up to null sets. For each individual even radial order at least 52, an actual measurable impostor exists instead. The same impostor is not asserted for all orders; neither the threshold below 52 nor ordinary single-direction raw order 18 is settled. [Proof](radial-eighteenth-and-high-failure.md).
+
+Public predecessors: [exact active-region guards](https://github.com/Sodelin/Research-Commons/blob/b7a90553b8a18cde6cb074e3b79476bd0b5da592/research/2026-12-10-proofbridge-quartic-polygon-masks-raw-sixteen/frozen-polygons-sixteenth-repair.md), [canonical finite switch](https://github.com/Sodelin/Research-Commons/blob/f91f6c3dfe7645ea47b6c140cc7f88385e1ccefc/research/2026-12-10-proofbridge-two-view-bounds/README.md), [902-site signed witness](https://github.com/Sodelin/Research-Commons/blob/e3e60e5d352a81b3f522ada9f13711b1286464e7/research/2026-12-10-proofbridge-actual-quartic-high-moment-failure/opposite-raw-even-from-thirty-six.md), and [localized purification](https://github.com/Sodelin/Research-Commons/blob/e3e60e5d352a81b3f522ada9f13711b1286464e7/research/2026-12-10-proofbridge-actual-quartic-high-moment-failure/opposite-fourth-convex-and-high-even.md).
+
+Replay with `node radial-eighteenth-and-high-failure-replay.js`; 35 nodes at depth at most 10 for radial order 18, and 196 upper-order sign checks before tail order 444. The [Lean arithmetic tail majorant](../2026-12-10-proofbridge-winding-eight-excess-nine/ScopedLedgers.lean) is separate: it does not verify the geometric purification or the finite interval certificate.
