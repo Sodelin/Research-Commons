@@ -1,0 +1,13 @@
+# Exact generic and antidiagonal degree-four stability at twice perfectly paired hexagons
+
+Use the strict reference grid chart of the companion degree-five result: `P=(u,0),(1,0),(1,v),(u,1),(0,1),(0,v)`, where `0<u,v<1`. The four measured projective directions are distinct and include the coordinate forms `x,y`. Competitors are unrestricted nearby strict hexagons.
+
+The four rays recover all ten mixed moment coordinates of degrees zero through three by homogeneous interpolation, and include the extra fourth-order rows in the coordinate forms. Let T be the eleven derivative rows consisting of those ten mixed rows (coefficients of the homogeneous directional polynomial, including binomial factors) and the `x^4` row. In the actual six-vertex chart, the square matrix `[T; y^4]` has exact determinant `-73/197209876154705510400000` at `(u,v)=(1/3,1/4)`. Its entries are polynomial, so this minor is nonzero on an open dense subset of the entire grid chart, uniformly in the choice of the other two measured rays. Hence degree four is the exact generic local pairwise Hausdorff Lipschitz cutoff, since even complete degree three has just ten scalar coordinates in the twelve-dimensional vertex chart.
+
+On the antidiagonal `v=1-u`, `u != 1/2`, the exact determinant obtained by appending the degree-four derivative for a normal `(U,V)` is `c(u) U V (U^2-V^2)`, where, with `x=u(1-u)`,
+```
+c(u)=u^10 (u-1)^10 (2u-1)^4 (3x^2+5x-5) (3x^2-8x-10)/4478976000000.
+```
+Both factors in x are strictly negative on `0<x<=1/4`, and all other factors are nonzero. Thus T has rank 11, the `y^4` row lies in its span, and its unique null line is killed by any additional measurement except the two diagonals `U=V,U=-V` (the axes are already measured). Consequently degree four is exact unless the two additional normals are precisely those diagonals. In that one harmonic placement the rank defect obstructs pairwise local Lipschitz at degree four. The rank-deficient tangent and its opposite produce moment differences `O(t^3)` and Hausdorff separation `Omega(t)`, so no larger inverse Hölder exponent than 1/3 is possible at that order. The companion degree-five theorem applies to this noncentral reference, making the cutoff exactly five there.
+
+The standalone exact source rederives each derivative from the signed triangle moment formula and computes rational polynomial determinants with SymPy's domain matrix. Executed SHA-256 25262e3021e05faa9380dbfc484f9c7f3f6e9838082847ad0889bcc267cfafad, exit 0, generic and antidiagonal assertions passed. Nothing here claims degree four on every other exceptional grid or degree three on restricted full-projection tangents.
