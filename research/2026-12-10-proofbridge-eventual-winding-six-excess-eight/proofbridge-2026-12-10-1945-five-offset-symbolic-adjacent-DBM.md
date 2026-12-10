@@ -1,0 +1,39 @@
+# Symbolic adjacent-block oracle for exceptional C5 winding six
+
+For the adjacent five-offset family with a≥12, m=6, k=7, C=5 and extra cancellation pair at a or T, the set of admissible gaps is an effective finite union of integer intervals. There is an exact construction using **the six-constituent nesting path** and only local within-constituent block orders and interleavings of neighboring constituents. It avoids a raw row-frontier state space whose width grows with a. The exponentially/factorially many symbolic charts have not been exhaustively enumerated. No eventual κ_6 result follows without finishing the required chart decision (or further pruning). This is a new exact symbolic reformulation complementary to the evaluated gap12/13 literal adjacency pilots.
+
+## Fixed records and ordinary blocks
+
+Begin with any of the necessary path/link/mark records of the annular down-rigid screen (proofbridge-2026-12-10-1930-five-offset-annular-down-rigid-screen-README.md). Every actual C=5 smoothing consists of six positively oriented, nested essential circles and adjacent links in the indicated path. Its exceptional arcs consist of the ten smoothed crossing arms, the four unmatched signed a/T marks, and the six original plus-D arrows, total h=20. The original plus-D count in each constituent is fixed by its degree-one horizontal balance. Ordinary arrows are +0 and −1.
+
+Use z(R(r))=2r,z(C(c))=2c−1. Choose a cyclic order of the exceptional arrows in each constituent; use its tagged crossing arcs rather than identifying equal-label arms. Between incoming exceptional arrow i−1 and outgoing i, the ordinary block is a descending interval [L_i,H_i] in z. With L_i=2ℓ_i+ρ_i where ρ_i denotes the parity of the outgoing atom's source, we have H_i=L_{i−1}+δ_{i−1}(a). An ordinary block can have length zero. The incoming exceptional atom fixes the parity at H_i, and the parity of each intermediate ordinary arrow is forced. Local port constraints either prescribe zero length, require a minimum length one, or an upper bound one after an upper −− arc, as in the symbolic local screen. The corresponding difference inequalities in ℓ_i have integer-affine right sides with slope magnitude at most one and intercept magnitude at most two.
+
+For each constituent choose the order of its blocks in physical z. Adjacent intervals in this order satisfy H_i+1≤L_j. For each consecutive pair of constituents in the fixed annular path, choose a merge of their two physical block orders (preserving each already chosen order) and impose the same adjacency inequalities on the merged list. This ensures both constituents have disjoint vertices and neither list is arbitrarily interleaved with the others. There is no need to choose a physical merge for nonneighbors.
+
+## Affine anchor comparisons
+
+Specify the crossing anchor of each unmatched a/T arrow and each tagged crossing arm by the physical row of its T partner. If x is the physical index of the source of that arrow, the formulas are:
+
+    unmatched +a: x−1; −a: x−a−1; +T: x; −T: x−T.
+    ++ low/high arms: x, x−1.
+    −− low/high arms: x−T, x−D.
+    up low CC/high RR: x−D, x.
+    down low RR/high CC: x−1, x−T.
+
+Because x=ℓ_i+ρ_i, every entry has form ℓ_i+u a+v with u in {0,−1}, v in {0,−1}. For each prescribed adjacent link require equality of the marked anchor of its two arms. Forbid equality of distinct port-link anchors, of unmatched anchors with any port anchor, and of opposite-label unmatched anchors within a constituent or between neighbors. For each forbidden equality choose its strict order (either smaller by at least one or greater by at least one). Repeats of the same original edge already violate the z-disjointness. An anchor equality or chosen strict order gives only integer difference inequalities with slope magnitude ≤1 and intercept magnitude ≤2.
+
+Thus a complete symbolic chart comprises a path record, the per-constituent cyclic and physical block orders, a physical merge for each neighboring pair, and these finite anchor-order choices. All its constraints are integer difference inequalities and encode actual coordinates of the chosen shapes; a shared component's variables are literally the same on its two interfaces, so this is not the weaker test that each adjacent pair can be separately realized.
+
+## Why no sampled-ray comparison is needed for the symbolic version
+
+Start from any integer solution. Construct each directed circle from its descending z blocks and exceptional arrows. The block orders ensure within-constituent vertex disjointness, and the anchor inequalities ensure that no unmatched T can cross an unmatched a or intrude through a marked port disk, and that no two of its own annotated ports use the same original crossing. The underlying embedded geometry is exactly the original graph segments except that tagged ports consist of the two appropriate original half-segments rounded in their small crossing disk. Thus this is an embedded essential circle of degree +1: horizontal degree is one by the profile construction, and z-closure forces the compensating deck shift.
+
+For a neighboring pair, the merged order prevents any shared graph vertex. Every possible interior original-segment intersection is at an a/T anchor; the pair's anchor inequalities exclude them except their single prescribed common port. In that isolated disk the complementary smoothed arcs can be rounded disjointly in the stated orientations. The directions of those two arcs force the intended local side (the directional port convention proved in the path screen). For positively oriented disjoint essential circles this local side is the global nesting side. Therefore adjacent pairs are embedded disjoint and in the intended order, with no need to calculate a transverse-ray minimum. Now nonneighbors are separated by an intervening essential circle and cannot meet. A single sufficiently small radius over the finite collection of distinct anchor disks suffices for these local roundings. If a nonneighbor had claimed the same crossing position or an unexpected intersection, the resulting pairwise nested embedded construction would contradict that separation; no additional nonneighbor branch is required.
+
+Finally undo the marked smoothings: each swaps two directed successors belonging to distinct current components, since the links form a tree and no earlier swaps can connect the ends of an unused tree edge. Thus the restored original graph is one simple cycle on the globally disjoint row and column sets. Its exact original exceptional-label histogram is fixed by the record, and first-moment and sign balance force the two ordinary counts. This proves sufficiency. Necessity follows by reading the orders and anchors of any actual cycle.
+
+At gap12 the frozen literal pilot includes a necessary radial-minimum check for independent numerical geometry validation; removing just that check and rerunning gave byte-for-byte the same result counts, no caps (16.535s), in agreement with the directional argument above. The symbolic proof does not infer this from the experiment.
+
+## Parameter intervals
+
+As in the prior block difference-oracle proof, feasibility is equivalent to having no negative cycle in the weighted difference graph. Each simple closed walk imposes one affine inequality in a, so each chart projects to a (possibly empty) integer interval, and min-plus-by-slope computes its endpoints exactly without any unknown geometric variables. In these charts there are h=20 variables and each edge-intercept magnitude is at most two; thus the sign of each nonzero-slope simple cycle is stationary above 40. This is a per-chart bound, not a better bound than prior phase-insertion/contraction for the whole histogram. Union over the finitely many symbolic charts gives the exact admissible gap set in this C=5 exceptional scope. No all-chart numerical count or eventual conclusion is asserted.
