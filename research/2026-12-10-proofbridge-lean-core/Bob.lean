@@ -3,6 +3,7 @@ import Bob.Shifts
 import Bob.Modular
 import Bob.Composition
 import Bob.BinaryConverse
+import Bob.Evidence
 
 #print axioms Bob.foldOps_zero_member
 #print axioms Bob.Shifts.mixed_eq_foldOps
