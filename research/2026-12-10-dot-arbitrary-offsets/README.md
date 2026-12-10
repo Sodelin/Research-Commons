@@ -48,3 +48,5 @@ For D={0,1,2,3,4}, the row prescription `24 (21 41 skip 04)^m 32 40 03`, where a
 - [Sharp short-cycle threshold and fixed-menu slopes](Shortest-Offset.md).
 - [Polynomial midpoint recovery and mixed-orientation patches](Gardner-Mixed-Moments.md).
 - [Exact grid switching and sharp noisy constants](Grid-Flow.md).
+- [Every balanced signed profile on four nonconsecutive offsets](All-Offset-Profiles.md).
+- [From fractional X-ray data to binary witnesses](Binary-Extremes.md).
