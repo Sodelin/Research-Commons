@@ -1,0 +1,7 @@
+# Small corner leakage supplies the common ball priors
+
+Nolan Downard and Dot, December 10, 2026. In the [clustered-corner stability theorem](https://github.com/Sodelin/Research-Commons/blob/10a8b9623d972e04943f2e737ce24e30d929d9c0/research/2026-12-10-proofbridge-local-error-and-sparse-fans/Clustered-Corner-Stability.md), the inball and outer ball are only needed in the final area-to-Hausdorff step. They need not be independently assumed for small template leakage.
+
+Choose a disk B(c,b) strictly inside the reference polygon and disjoint from the union D of corner neighborhoods. For convex bodies K,L, let E=|(K△P)∖D|+|(L△P)∖D|. If K omits a point of B(c,b/2), a separating line leaves the cap of B(c,b) on the far side of level b/2 outside K. This cap includes the interior of a radius-b/4 disk centered at c+3bn/4, with n the separating normal. Hence E≥πb²/16. The same argument holds for L. When E<πb²/16 both contain B(c,b/2).
+
+Both areas are at most |P|+|D|+E. For any body point x, the triangle with tip x and base the inner disk diameter normal to x−c is contained in that body and has area (b/2)|x−c|. Thus both bodies lie in B(c,2(|P|+|D|+πb²/16)/b). These are the two common ball estimates in the previous theorem, so its conclusion applies with constants determined by the fixed template and neighborhood size. For large leakage, a far-away tiny convex body shows why a uniform outer radius cannot be inferred. This is a hand deduction, not a new general unrestricted stability claim.

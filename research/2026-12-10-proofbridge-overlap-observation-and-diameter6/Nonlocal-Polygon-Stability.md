@@ -1,0 +1,45 @@
+# Nonlocal stability without corner anchors: a noise-adapted two-view menu
+
+Nolan Downard and Dot, December 10, 2026. Hand proof and exact arithmetic evidence. Both profiles can be noisy; the bodies need not be near a known reference, share projected knots, have separated vertices, or obey any patch condition. The price is a vertex-count bound and a conservative Hölder exponent. Two and three views use a menu chosen for a known error budget; the fixed-menu result uses more directions.
+
+## The three measurement options
+
+Let N≥3. Let K,L be arbitrary convex polygons with at most N extreme vertices each, both containing B(c,r) and contained in B(c,R), for fixed 0<r≤R. Translate coordinates to c=0. Write S=4N−2. Let ε be the maximum L¹ chord-profile difference for the chosen unit normals. Any readout from the normal proportional to (1,q) may equivalently use the density of X+qY: it is the physical chord length at t/sqrt(1+q²), divided by sqrt(1+q²), which preserves L¹ distance. The first normal is x.
+
+1. **Two noise-adapted views.** Given a budget 0<δ≤1 for ε, choose q=sqrt(δ). Observe x and X+qY. Then d_H(K,L)≤C δ^{1/[6(4N−1)]}. More generally at any 0<|q|≤1, d_H≤C(ε+ε/|q|+|q|)^{1/[3(4N−1)]}.
+2. **Three noise-adapted views.** For a budget δ choose q=δ^{1/3}. Observe x and X±qY. Then d_H≤C δ^{2/[9(4N−1)]}. More generally d_H≤C(ε+ε/|q|+q²)^{1/[3(4N−1)]}.
+3. **Fixed exact menu, noisy readouts.** Choose the 4N slopes q_i=i/(4N), 0≤i≤4N−1, once and for all, and observe normals proportional to (1,q_i). Then d_H≤C ε^{1/[3(4N−1)]}. No need for the noise level beforehand. Any other fixed distinct slopes including 0 also work with family-dependent constants.
+
+Each C depends on N,R,r and, for a different fixed family, its slopes. Coordinate units can be normalized before selecting δ. In options 1–2 the budget controls how the directions are selected, not a separate assumption that the competitor changes with the choice of error. If two candidates are each within δ of common readouts, use upper budget 2δ for their pair error. Options 1–2 do **not** assert exact uniqueness from a fixed pair or triple of nonzero predetermined separations: the displayed derivative truncation terms remain. Option 3 does imply exact uniqueness within the bounded-vertex class for its fixed menu. No exponent optimality is claimed.
+
+## From noisy profiles to mixed moments
+
+For each polygon P let f_P(x) be the chord length in direction y on the line with first coordinate x, and g_P(x)=∫ y 1_P(x,y)dy. If its slice has endpoints L_P,U_P then f_P=U_P−L_P and g_P=(U_P²−L_P²)/2; assign zero off the support. Let G=g_K−g_L. Define A_d(q)=∫(x+qy)^d(1_K−1_L) dxdy. For d≥1 this is a polynomial of q of degree at most d, with coefficient of q equal to d∫x^{d−1}G(x)dx by binomial expansion and Fubini. Its value at an observed q is obtainable from the corresponding profile. Since |x|,|y|≤R, |q|≤1, it is bounded by (2R)^d ε for moment difference data. In the fixed menu, interpolate the coefficient from d+1 distinct nodes for d=1,…,S+1=4N−1, so the moments of G satisfy |∫x^j G|≤Cε for j=0,…,S. This is exact coefficient extraction; no angular truncation.
+
+With only q=0 and q observed, the divided difference [A_d(q)−A_d(0)]/(d q) approximates ∫x^{d−1}G to within C|q|. This follows either from binomial expansion or a uniform Taylor second-derivative bound for (x+qy)^d; the inputs are bounded and the signed area total variation is bounded by 8R². The measured divided difference is itself O(ε/|q|). With both ±q the symmetric difference [A_d(q)−A_d(−q)]/(2d q) cancels even powers and the bias is O(q²). Uniformly through d=S+1, we therefore obtain η=max_{0≤j≤S}|∫x^jG| bounded respectively by C(ε/|q|+|q|), C(ε/|q|+q²), or Cε.
+
+## Sign-polynomial inversion with arbitrary clustering and zero pieces
+
+Between any two consecutive projected vertex levels from either polygon, both nonempty upper and lower slice boundaries are affine, and their g are quadratic or zero. Let m be the number of such intervals between the two extreme projected levels in the union. G can jump only at an x-support endpoint of a polygon that has a vertical boundary edge there (in the absence of a vertical edge its width tends to zero and g tends to zero). If v is the number of such edges in the two polygons counted with multiplicity, then at least v vertex-level repetitions occur in the separate level lists. Thus m≤2N−v−1, and there are at most v jump locations in G.
+
+Count essential sign switches only, ignoring isolated points and empty/zero pieces. Each switch within a nonzero quadratic interval charges a distinct interior root of that polynomial. Between two consecutive nonzero intervals (allowing zero intervals between them), if the terminal sign of the first and the initial sign of the next disagree, charge their juncture if it is a jump. If there is a gap of identically zero pieces, charge the gap's first boundary when that is a jump. Otherwise charge the endpoint root of the first nonzero polynomial: it vanishes there by continuity (either with the opposite sign or with a zero piece). Distinct switches do not repeat a charged jump or root of a given polynomial. There are at most two roots inclusive of endpoints for each nonzero quadratic piece. Thus G has at most 2m+v≤4N−2=S sign switches. The gaps may be arbitrarily small; no separation estimate is needed.
+
+For actual s≤S sign switches, choose ordered points z_i in [-R,R] at each sign switch, or anywhere in a zero gap separating opposite signs. Multiply the s factors (x−z_i) and choose the overall sign to obtain p with pG≥0 a.e. Put A=||G||₁ and B=4R², which bounds ||G||∞. For s=0, η≥A. For s≥1 and A>0 remove all intervals of radius ρ=A/(4sB) around the roots. They remove at most A/2 in G-mass. Outside them |p|≥ρ^s, so
+|∫pG| ≥ (A/2)(A/(4sB))^s.
+The monomial coefficient absolute sum of p is at most (1+R)^s, hence |∫pG|≤(1+R)^s η. Therefore A≤C η^{1/(S+1)}, using η≤1 to combine the exponents for s≤S and using the trivial bounded-area limit for η>1. In particular zero moment discrepancy forces G=0 a.e.
+
+## Transfer vertical masses to the actual body, using the inball
+
+For a line x, two chord widths f,f' and centers b,b' satisfy
+length(I△I')≤|f−f'|+2 min(f,f',|b−b'|).
+To see this, shrink the longer interval symmetrically to the shorter width, at cost |f−f'|; shifting the equal-width interval gives exactly twice the lesser of the width and center displacement. If one interval is empty the width term alone suffices. For positive widths, min(f,f') |b−b'|≤|g−g'|+R|f−f'| because g=f b, g'=f'b', and |b|,|b'|≤R.
+
+Since both bodies contain B(0,r), their concave width functions are ≥2r at x=0. On each projected support [a,b] the width is at least (2r/R) min(x−a,b−x) by interpolation between the endpoint and x=0. For any τ>0, positive widths below τ thus occupy x-length at most Rτ/r per body. On lines with both widths positive and either below τ, the additional interval-shift term is at most 2τ, contributing at most 4Rτ²/r. Where both widths ≥τ, the additional shift term integrates to at most 2(A+Rε)/τ. With the width term ||f−f'||₁≤ε, choose τ=(A+Rε)^(1/3) (if zero use exact equality, or let τ→0). This yields |K△L|≤ε+C(A+Rε)^(2/3).
+
+If h=d_H(K,L), take a unit support normal where the supports differ by h and, say, K is larger. Form the triangle from K's support point and the diameter segment perpendicular to that normal through the common inner-ball center. Its height H≤R and its part above L's support line has height h, area r h²/H, and is disjoint from L. Thus h≤sqrt((R/r)|K△L|). Combining, for small total errors h≤C(ε+A)^(1/3), and the bounded diameter covers larger errors. Substitute A≤Cη^{1/(S+1)} and the three moment estimates: balancing q and ε/q gives q=√δ, and balancing q² and ε/q gives q=δ^{1/3}. This proves all quoted exponents.
+
+## Evidence and primary context
+
+The independent rational replay uses edge intersections to compute the slice mixed moments and signed triangle integration to compute the same bivariate moments, projected polynomial values and interpolation. It checks 336 direct mixed moment identities, 336 exact angular interpolations and 672 finite-difference identities across 48 rational polygons, as well as 23,409 pairs of vertical intervals. The sign-polynomial count, Hölder argument and all-N scope are analytic; no Lean proof is claimed.
+
+[Gardner's Problem 1.5 update](https://faculty.gardner.wwu.edu/Update%20Version%203_0.pdf#page=6) gives the broader problem; [Gardner–Kiderlen](https://doi.org/10.1016/j.aim.2007.02.005) treats noisy full-profile reconstruction under exact-uniqueness hypotheses. [Shukla–Dragotti](https://www.commsp.ee.ic.ac.uk/~pancham/PanchamShukla_PLDragotti_ShapesFromSamples_wave2006.pdf) is primary context for moment recovery using Radon projections. The polynomial angular identity is standard; the scope here is the explicit uniform no-spacing/no-anchor inverse inequality, especially with two views set by the noise budget. No external priority claim.
