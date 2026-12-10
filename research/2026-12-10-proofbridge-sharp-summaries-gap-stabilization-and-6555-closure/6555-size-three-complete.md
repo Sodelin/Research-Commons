@@ -1,0 +1,49 @@
+# Complete size-three split-six Gardner \(6,5,5,5\) obstruction
+
+**Claim.** On the fixed Gardner four-direction menu (unordered projective parameter 5), there is no signed weighted \(7{:}7\) switch with strictly positive absolute masses, fourteen distinct centres, vanishing signed projections and occupied-line profile \(6,5,5,5\), where the six-line view is split-style and the nonzero signed unweighted mass-tier discrepancy \(\delta\) has positive occurrence size three. No convex-separation hypothesis is used. This completes the previously open size-three, at-least-two-outside branch; it is not a general measurable-competitor result.
+
+## Scope and virtual dependencies
+
+Let \(p,q\) be the light-positive binary split types in the six, with signed occurrence difference \(\delta=p-q\). Positive size three means the roots differ and there is no common light occurrence. The reverse and ordinary split groups therefore use exactly the F and G surplus occurrences, and the four other groups in the six are equal pairs. Swap signs if necessary so \(p\) has lower root \(h\), \(q\) higher root \(H\).
+
+As in the earlier \(6,5,5,5\) size-two proof, a five-view of type \((3,5)\) whose large group leaves only a binary triple after equal-pair cancellation, or a \((3,3,4)\) with a tierwise four-group, gives a virtual split six with two actual split levels distinct. These cases invoke the completed Gardner nonzero-tier \(6,6,5,5\) proof with the remaining two five views literal. Coalescence of unrelated virtual equal pairs is allowed, as the \(6655\) assembly index checks. Do not replace a solitary exceptional six-label five group by a virtual split six: its two prospective split levels coincide. Retain it explicitly as one group carrying \(\delta\), denoted X.
+
+The residual grammar is X, two length-four disparities summing to \(\delta\) (two size-four groups), a signed binary split and a length-five residual, two signed binary splits and a length-four residual, or four binary triples with unsigned pair sums differing by \(\delta\). An allegedly shorter discrepancy of length two cannot survive positive mass balance because its two opposite weights agree. The size-two complete note justifies this occurrence grammar without requiring any projected group spacing. At most one five can have every disparity of coordinate sum zero (including X), because that entails zero total signed first moment of its form, and that nonzero linear functional has nonzero gap on the original split six. If at least two fives have all disparities in \(L=\operatorname{span}(p,q)\), the already frozen size-three in-span proof rules the configuration out: the x and two five directions kill the quotient quadratic, then Vandermonde or four-node barycentric comparison puts the other five inside too. The ten-chart in-span replay is a prerequisite for that pruning. It is independent of the present outside census.
+
+## Exhaustive ordered-tier anchors and useful high-tier guards
+
+Label observed mass tiers in strictly increasing order. Enumerate indices \(a\le b<h<H\), \(x\le y<H\), representing \(p=T(a,b)\) and \(q=T(x,y)\) with respective roots \(h,H\). The index pairs of lights are disjoint. Do not choose \(a\ge x,b\ge y\): at least one would be strict, and then \(w_a+w_b>w_x+w_y\) contradicts the root order. The two anchor equality rows are checked for one common strictly increasing positive tier-weight vector by the exact positive-gap kernel test. This only discards infeasible anchor weights, not case distinctions about the other fives.
+
+The anchor uses F surplus \(a,b,H\) and G surplus \(x,y,h\), with multiplicities. The common inventory has four indices per sign, distributed over all observed tiers with at least one slot on any tier outside those role supports. Hence at most ten observed tiers. If \(f_i,g_i,c_i\) are F, G and common counts of a tier, the anchor spends \(c_i\) equal opposing label pairs at it. The unused budget \(E=\sum_i(f_i g_i-c_i)\) must be at least three because each five has an equal pair. In an observed nonsurplus tier with common multiplicity one, that sole equal pair is already spent, so its two labels must both belong to nonpair fibers in every five. These cheap filters are necessary and speed the complete census. They also give the separate all-menu hand proof of no \(n\ge9\) in `6555-nonzero-tier-split-six-size-three-high-tier-cap.md`: ten tiers require four singleton nonsurplus tiers; nine with five surplus tiers also does, and nine with six surplus tiers has total unused budget at most two. The census nevertheless loops through and records all \(n=9,10\) anchor charts before this rejection.
+
+## Finite moment, capacity and exact weight tests
+
+The standalone census basename is `6555-size-three-census.js`. It loops the actual grammar and includes the following necessary filters:
+ 
+* For one signed occurrence vector, dot product with strictly positive gaps can vanish only if its suffix-sum row is zero or has both positive and negative entries. This cheap row test merely rejects numerically impossible single equations; all surviving common-weight equations are still checked together.
+* Charge every unordered sign/tier pair in each selected fiber and those from the remaining equal matches. An actual label pair cannot recur across directions, so total demand is at most the product of the respective type counts or binomial for identical same-sign type. The exact packed BigInt high-bit scheme has no cross-digit carry or borrow: one split six has ten unordered adjacencies and a five at most nineteen (the X profile), so even the total charge in one digit is below 128. Equal-pair number budgets \(E\) also prune singleton, pair and triple template selections before the detailed masks.
+* Quotient the signed tier first-moment map by \(\delta\), then optionally by the line of \(\bar p\). Its rank is one or two, and the original six has nonzero image along \(\bar p\). In rank one, at most one measured direction has zero image, so at least two five-template quotient disparity spans must contain \(\bar p\). In rank two, quotienting further gives a nonzero rank-one map whose kernel is the six direction; all three five-template images must then have common nonzero intersection in the second quotient. Both tests use exact bases and ranks, and only one must hold. At least two templates entirely in \(L\) are omitted by the above in-span proof.
+* Impose all selected actual signed group mass equations, with one common vector of strictly ordered positive masses. Convert to the positive least mass and consecutive positive gaps. Then every mass equation row is an integer suffix sum. The index union of all positive one-dimensional kernel supports must cover the full gap vector, checked by exact BigInt elimination and back-substitution on every subset. This test is exact: normalize the nonnegative kernel to a simplex slice; every vertex has a one-dimensional kernel on its positive support, otherwise a nonzero support-preserving perturbation of total sum zero contradicts extremality. A strictly positive point is a convex combination whose positive supports cover every coordinate. Conversely summing the support witnesses gives a strictly positive kernel vector.
+
+The executed cumulative receipts below are in order: eligible positive-weight anchor/inventories before \(E\), five templates after individual filters and anchor, capacity/span charts, positive-weight full charts, eligible anchors after \(E\), and anchors rejected by \(E<3\).
+ 
+| Largest tier count included | Cumulative receipt |
+|---|---|
+| 3 | \(15,56,7,0,15,0\) |
+| 4 | \(305,2806,748,2,305,0\) |
+| 5 | \(2345,39169,5564,2,2345,0\) |
+| 6 | \(9395,212153,10392,2,9175,220\) |
+| 7 | \(22660,500300,10901,2,19458,3202\) |
+| 8 | \(36520,610177,10905,2,24162,12358\) |
+| 9 | \(44080,610177,10905,2,24162,19918\) |
+| 10 | \(45760,610177,10905,2,24162,21598\) |
+
+Thus the two positive charts at four tiers are the only survivors over the entirety of \(3\le n\le10\). The optimized run matched verbatim the two candidate role arrays from the independent slower prefix. Both exact candidates use normalized weights \(1,2,3,4\) (only their signed role arrays matter here) with first sign tier counts \((3,0,1,3)\), second sign counts \((1,3,1,2)\); the three five exceptional-size patterns are all \(3,3,4\), or two of those plus four triples.
+
+## Labelled terminal check; no geometry needed
+
+The companion basename is `6555-size-three-label.js`. It embeds the exact two charts and may instead take a JSON census file, asserting identity of the ordered role arrays. Fix the anchor split labels by independent sign/tier label permutations. In every subsequent view choose the distinct labels for the required role weights and all residual equal pairs. Reject any repeat of an unordered physical label pair across directions. The union of the two charts has 16 compatible first-two, zero compatible first-three, and zero complete labelled layouts. No slope test, real geometry or hull test is needed in this residual. The script's generic modular helper is never reached for a full candidate. Both the entire \(n=3,\dots,10\) census and the frozen two-chart label replay were directly executed in hosted V8; no native Node receipt claimed, though standalone Node source is supplied.
+
+Together with the size-two split-six and sole-trade branches, and zero count's two six shapes, this closes the weighted \(6,5,5,5\) profile under the fixed Gardner menu and one-sided convex separation. The only hull use for the whole profile is the previously identified uniform remainder of the zero-tier balanced-six branch. The new size-three part does not need a hull argument or a modular geometry exclusion.
+
+See [the complete branch ledger](weighted-6555-complete.md) for the exact scope and earlier prerequisites.
