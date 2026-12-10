@@ -39,3 +39,8 @@ For D={0,1,2,3,4}, the row prescription `24 (21 41 skip 04)^m 32 40 03`, where a
 
 
 [Separate Gardner stability and uniqueness tests](Gardner-Tests.md).
+
+## Follow-ups
+
+- [One distant auxiliary and a fixed four-offset family](Distant-Offset.md): separate guarantees for a specified pattern and an unbounded ray.
+- [Sparse-view stability and a local switching obstruction](Gardner-Sparse-Views.md): scoped continuous tomography companions, not general Gardner solutions.
