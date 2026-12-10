@@ -1,0 +1,24 @@
+# Winding six: exact zero/one extra-pair exclusions at gaps 11 and 12
+
+For the adjacent menu {0,1,a,a+1,a+2} and signed profile (6a,−6(a+1),0,6,0), there is no simple connected cycle with excess k=7 and cancellation histogram c_a=c_T=3, with the single other pair at 0 or 1, at a=11 or 12. By the separate [gap insertion theorem](https://github.com/Sodelin/Research-Commons/blob/959b0be914fa87fb9aa07f9e52e23cc95c63cc48/research/2026-12-10-proofbridge-sharp-summaries-gap-stabilization-and-6555-closure/gap-insertion.md) the same is true at a=10: the threshold is a>2k−m+1=9, and insertion preserves the whole histogram. No result is asserted here for the remaining D or A/T-larger histograms, for a≥13, or for the actual minimum.
+
+Hand prerequisites: [winding six ordinary pair pruning](winding-six-ordinary-pair-pruning.md) excludes C=6. The three-mark [winding six three mark pruning](winding-six-three-mark-pruning.md) reduces C=5 to the four triples (α,τ,u)=(0,0,1),(0,1,1),(1,1,1),(0,1,0). Here α and τ specify whether the respective unmatched a/T edge is positive and u counts up crossings. The target numbers of same-plus, same-minus and down crossings are obtained by sign balance in that note, and all unmatched signs and crossing types are part of the position register.
+
+## Exact row-frontier decision
+
+Scan every integer row from the first used row (translate to zero), choosing either no row or a pair of different positive/negative offsets. A pending column slot records 0 if new, 1 if already matched, or an open endpoint with its sign and the position of the opposite end of its component path. The finite list has length a+3; once the cut advances by a row, no later offset can reach a dropped column. Its last slot at every memoized cut is fresh. A column can be opened or receive exactly the opposite sign, and a closing path cycle is accepted only if no other open paths remain and all the registers are exhausted. No skipped empty prefix or closed component can help a simple connected cycle. The special exact histogram tracks all labels except ordinary +0 and −1.
+
+The row scan detects a paired crossing exactly when a T edge of the previous integer row and an a edge of the current row are both selected, classifying their signs. If just one is present it increments the corresponding unmatched-sign counter; the cursor handles the final pending T by virtual empty next row. One safe prune for ordinary count uses the signed moment at the cutoff. Let B_s be the signed moment of all special edges already chosen, and let F be the sum of the current relative column coordinates with + signs for open positive slots and − signs for open negative slots. Closed columns contribute zero and the translation offset cancels because sign counts of exposed slots balance. Thus the consumed number of negative 1 edges is B_s−F. Adding the difference between consumed special negatives and positives gives the number of consumed positive 0 edges. Negative or over-budget values can be rejected. At any accepted complete cycle the same arithmetic forces the correct ordinary signed counts, so they need not appear in the memo key.
+
+## Local filter for the one-up branch
+
+Suppose the up crossing has T row r, and the search is processing the current a row r+1. Its two arms are in different essential components, so the unique ordinary anomaly supports one arm and some unmatched edge supports the other. The possible support ports, from the cited local up proof, are:
+
+* RR: unmatched −a on row r, unmatched +T on row r+1, extra −0 on row r, or extra +1 on row r+1.
+* CC: unmatched +T on row r−1, unmatched −a on row r+2, extra −0 on row r+T, or extra +1 on row r+a.
+
+If the ordinary anomaly is at the RR port the prior two rows must already show the complementary unmatched +T, or the next row must supply unmatched −a (requiring the current row to have no T). If the ordinary anomaly is at the CC port its known future row is required, and the past/current rows must show the RR support: unmatched −a on row r or positive T on the current row with no a on the next row. These are necessary local conditions, not new sufficiency assumptions; the actual scan still enforces column distinctness and single-cycle connectivity. Pending next-row and future anomaly obligations are kept in the memo key. All keys are compared word for word, not just by their hash.
+
+## Source and scope
+
+Run `node --expose-gc --max-old-space-size=350 winding-six-zero-one-bases.js`. The frozen source, SHA-256 6529ac1cbd68d18c4ff5cca8638f77b775a3a9d52fbaca9bf8bfeb22f7895d9e, asserts 16 exact finite closure rows and their visit/key counts. Maximum 10,195,238 visits and 7,797,718 complete exact keys. The array allocation for the largest case is 268,435,456 bytes, reused between tests; the visit and memo caps are checked, never accepted as an impossibility result. No full Lean formalization, no other histogram, and no general numerical κ_6 claim.

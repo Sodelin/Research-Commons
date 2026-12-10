@@ -1,0 +1,17 @@
+# Calibrated simplex ray uniqueness survives arbitrarily many extra vertices
+
+Fix an oriented full-dimensional \(d\)-simplex \(P\), \(d\ge2\), and choose \(d\) distinct facet normals oriented from their base facet toward the opposite apex. The \(d\) probability-normalized directional moment batches of orders \(1,2,3\) identify \(P\) among **all full-dimensional convex bodies**. In particular this actual-ray menu still works with one extra vertex, or no vertex cap at all. This does not conflict with the two arbitrary mixed-summary obstruction with one extra vertex.
+
+The number of normals \(d\) is sharp even with complete profiles (an invertible anisotropic stretch tangent to every measured normal is invisible if they do not span). The need for degree at least three, among complete degrees through a threshold at this direction count, already holds within simplices: fixed mean and individual variances in a basis allow a nonorthogonal covariance change after whitening.
+
+## Finite cone marginal test
+
+Normalize one calibrated projection coordinate to support \([0,1]\) with base at zero. Its reference probability density is \(g(t)=d(1-t)^{d-1}\mathbf1_{[0,1]}(t)\). For any convex body the projected density \(f\) has interval support, is positive in its interior, and \(f^{1/(d-1)}\) is concave there by Brunn–Minkowski on slices. On the overlap of the supports the positive set of \(f-g\) is an interval, because subtracting \(g^{1/(d-1)}\) there subtracts an affine function. Extra positive sets can occur only in \(f\) tails. Any right tail merges with the overlap's positive interval since \(g(1)=0\) and \(f(1)>0\) when 1 is interior to that support. A left tail can give a second positive interval, but the sign sequence then starts positive. Hence at most three sign changes, discarding exact-equality cells and isolated endpoints. Disjoint supports have at most one sign change.
+
+If the moments through degree three agree, a nonzero difference is impossible: select one factor at each actual sign switch (any point in an intervening zero interval suffices) and orient their product to agree with the sign of \(f-g\). Its integral against \(f-g\) is strictly positive but also zero by the moment identities. Thus the full marginal is exact.
+
+## Exact cone profiles force pyramids
+
+For physical projection height \(H\), the competitor's slice area is \((d|Q|/H)(1-t)^{d-1}\) in normalized coordinates. Its low supporting face therefore has area \(d|Q|/H\). The required slice convergence at the base follows by compactness for the upper Hausdorff limit, and by joining the entire base to any fixed interior point for the lower Hausdorff limit. Slice volume is continuous under this convergence, also for a degenerate base. Choose any support point at the high level; its join with the base is a contained full-dimensional pyramid of volume exactly \(|Q|\), so equals \(Q\). Therefore the high apex is unique and all other extreme points lie in the base.
+
+The \(d\) chosen normals are independent, as the gradients of any \(d\) barycentric coordinates. Work in their affine \([0,1]\) coordinates. The \(d\) distinct apex points must be different: if two coincide, every extreme point has those two coordinates equal (both high there, both low elsewhere), contrary to full dimension. Hence each apex is the corresponding unit coordinate vector; any other extreme point is all-low, and full dimension requires one. The body is exactly the oriented reference simplex.
