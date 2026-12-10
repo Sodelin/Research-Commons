@@ -106,3 +106,114 @@ theorem overlappingMeasurements {a b e : Int} (h₁ : a-b ≤ 2*e) (h₂ : b-a �
   omega
 
 end ProofBridge.CycleCertificate
+
+namespace ProofBridge.CycleCertificate
+
+deriving instance DecidableEq for Arc
+
+def stateCode : Nat → Nat
+  | 0 => 0 | 1 => 120 | 2 => 102 | 3 => 210 | 4 => 12 | 5 => 201
+  | 6 => 21 | 7 => 132 | 8 => 321 | 9 => 312 | 10 => 231 | _ => 999
+
+def codeIndex : Nat → Nat
+  | 0 => 0 | 120 => 1 | 102 => 2 | 210 => 3 | 12 => 4 | 201 => 5
+  | 21 => 6 | 132 => 7 | 321 => 8 | 312 => 9 | 231 => 10 | _ => 11
+
+def oldMask (s : Nat) : Nat → Nat
+  | 0 => s / 100
+  | 1 => (s / 10) % 10
+  | 2 => s % 10
+  | _ => 0
+
+def sliceIndex (f : Nat → Nat) : Nat := codeIndex (100 * f 1 + 10 * f 2 + f 3)
+
+def topWeight (i : Nat) : Int := if i == 0 || i == 3 then 1 else 0
+
+def generateArc (s a b : Nat) : Option Arc :=
+  let o := oldMask (stateCode s)
+  if a == b || o a % 2 == 1 || o b / 2 == 1 then none else
+    let n := fun i : Nat => o i + (if i == a then 1 else 0) + (if i == b then 2 else 0)
+    if n 0 == 0 || n 0 == 3 then
+      let dst := if o a == 2 && o b == 1 then none else some (sliceIndex n)
+      some ⟨s, dst, 2 - 3 * (topWeight a - topWeight b)⟩
+    else none
+
+def generateRow (s : Nat) : List Arc :=
+  let o := oldMask (stateCode s)
+  let skip := if o 0 == 0 || o 0 == 3 then [Arc.mk s (some (sliceIndex o)) 0] else []
+  skip ++ (List.range 4).flatMap (fun a => (List.range 4).filterMap (generateArc s a))
+
+def generated : List Arc := (List.range 11).flatMap generateRow
+
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 2000000 in
+theorem generatedEqualsTable : generated = arcs := by decide
+
+theorem generatedStepBound {s t : Nat} {c : Int}
+    (he : Arc.mk s (some t) c ∈ generated) : pot t ≤ pot s + c := by
+  rw [generatedEqualsTable] at he
+  exact stepBound he
+
+end ProofBridge.CycleCertificate
+
+namespace ProofBridge.CycleCertificate
+
+def profileBalance : Nat → Int
+  | 0 => 0
+  | 1 => 0
+  | 2 => 1
+  | 3 => -1
+  | 4 => 0
+  | 5 => -2
+  | 6 => -1
+  | 7 => 1
+  | 8 => -1
+  | 9 => 0
+  | 10 => -2
+  | _ => 0
+
+def offDiagonalPotential : Nat → Int
+  | 0 => 0
+  | 1 => -3
+  | 2 => -3
+  | 3 => -1
+  | 4 => -1
+  | 5 => 1
+  | 6 => 1
+  | 7 => 0
+  | 8 => 0
+  | 9 => -1
+  | 10 => 1
+  | _ => 0
+
+def checkProfileMove (s : Nat) (e : Arc) (x y step : Int) : Bool :=
+  let d := x - y
+  let w := step - 3*x
+  match e.dst with
+  | some t =>
+    if s == 0 then
+      if t == 0 then decide (d = 0 ∧ w = 0)
+      else
+        let entry := d - profileBalance t
+        decide ((entry = 0 ∨ entry = 1) ∧ (entry = 1 → offDiagonalPotential t ≤ w))
+    else decide (t ≠ 0 ∧ d = profileBalance t - profileBalance s ∧ offDiagonalPotential t ≤ offDiagonalPotential s + w)
+  | none =>
+    let terminal := profileBalance s + d
+    decide (s ≠ 0 ∧ (terminal = -1 ∨ terminal = 0) ∧ (terminal = 0 → -3 ≤ offDiagonalPotential s + w))
+
+def checkProfileRow (s : Nat) : Bool :=
+  let o := oldMask (stateCode s)
+  let skipOK := if o 0 == 0 || o 0 == 3 then
+    checkProfileMove s ⟨s,some (sliceIndex o),0⟩ 0 0 0 else true
+  skipOK && (List.range 4).all (fun a => (List.range 4).all (fun b =>
+    match generateArc s a b with
+    | none => true
+    | some e =>
+      let ind := fun j k : Nat => if j == k then (1 : Int) else 0
+      checkProfileMove s e (ind a 0 - ind b 0) (ind a 3 - ind b 3) 1))
+
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 2000000 in
+theorem fullProfileLocalCertificate : (List.range 11).all checkProfileRow = true := by decide
+
+end ProofBridge.CycleCertificate

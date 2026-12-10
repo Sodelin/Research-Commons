@@ -27,3 +27,31 @@ Set w(a,b)=2−3(1_{a∈{0,3}}−1_{b∈{0,3}}), and w(skip)=0. The reachable st
 | 231 | -2 | 03→312 | 02 |
 
 **Verification boundary:** `check_cycle.py` generates and checks the table from the sweep degree rules. `CycleCertificate.lean` checks the stated table and the abstract weighted-path inequality, including parity, with Lean 4.19.0. The graph-to-sweep correspondence and the construction above are hand proofs, not Lean formalizations of the geometric theorem. Related preceding framework: [offset tomography and cycles](https://github.com/Sodelin/Research-Commons/blob/87ebaa2a2a5176d6f7f4b996b95d2933d72c81e8/research/2026-12-09-what-tomography-transfers-to-offsets/README.md). A scoped project conjecture is closed; no broader minimal-switching literature claim.
+
+## Exact frontier for every simple cycle profile
+
+Every profile has zero total and zero first offset moment, so write it uniquely as (x,−2x+y,x−2y,y), where x and y are the signed counts at offsets 0 and 3. The complete classification is **|x−y|≤1**, with all such integer pairs realizable. Reflection of offsets (0↔3, 1↔2) interchanges x,y, and reversing the oriented cycle negates both. To compute minimum length, use these symmetries to normalize x≥y and x+y≥0. In units n of selected rows (so ordinary cycle length is 2n), the minimum is:
+* x=y=0: n=3;
+* x=y=m≥1: n=3m−1;
+* x=y+1, x=1: n=2;
+* x=y+1, x≥2: n=3x−3.
+
+Here is the additional finite certificate. On a row move a→b define Δx=1_{a=0}−1_{b=0}, Δy=1_{a=3}−1_{b=3}; skip contributes zero. On all continuing edges after entry, Δx−Δy=z(dest)−z(source). First moves contribute Δx−Δy−z(dest) equal to 0 or 1; on terminal moves z(source)+Δx−Δy is −1 or 0. Thus total x−y belongs to {−1,0,1}. For x−y=1 the entry must be class 1 (moves 21,23,31) and terminal class 0 (from states 102,210,012,132,312). Let p be the second potential below and use cost 1−3Δx for selected rows, zero for skips. Check p(dest)≤p(source)+cost on interior transitions, p(dest)≤cost on those entries, and p(source)+cost≥−3 on those terminal moves. This gives n−3x≥−3. Both potentials can be checked directly on the generated transitions in the Lean source.
+
+| State | z | p |
+|---|---:|---:|
+| 000 | 0 | 0 |
+| 120 | 0 | -3 |
+| 102 | 1 | -3 |
+| 210 | -1 | -1 |
+| 012 | 0 | -1 |
+| 201 | -2 | 1 |
+| 021 | -1 | 1 |
+| 132 | 1 | 0 |
+| 321 | -1 | 0 |
+| 312 | 0 | -1 |
+| 231 | -2 | 1 |
+
+For x=1,y=0, entry 21 and terminal 01 give a four-edge cycle, optimal since the graph is simple and bipartite. For x≥2,y=x−1, entry 31, continuing 01, terminal 01 give (x,y,n)=(2,1,3). At state 210 insert any number of repetitions of the loop 210→120→201→210 (labels 02,30,01), adding (1,1,3) each time. The sweep degree and closure rules ensure the paths are actual simple column cycles after contracting unique rows, so these are witnesses on the integer graph. For the zero profile, entry 12, continue 20, terminal 01 yield n=3; a four-edge cycle is a rectangle, whose extreme offset (largest column minus smallest row) occurs on exactly one edge, so cannot have zero profile. This proves the table of minima.
+
+**Verification scope:** `generatedEqualsTable` checks the Lean generator against all 39 listed transitions. `fullProfileLocalCertificate` checks the additional local profile/potential inequalities on that generator. The graph correspondence, telescoping interpretation for the broader frontier, and attaining constructions above are hand arguments.
