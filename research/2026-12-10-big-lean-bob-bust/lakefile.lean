@@ -1,5 +1,5 @@
 import Lake
 open Lake DSL
-package bigLeanBobBust
+package proofBridgeLeanCore
 @[default_target]
 lean_lib Bob
