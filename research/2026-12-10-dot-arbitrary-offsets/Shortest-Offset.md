@@ -40,3 +40,11 @@ Let k=t−3, let x denote the signed count at offset 0, and y that at t. Each no
 | 10 | 190979 | 498795 | 10 | 13 | -15 |
 
 This does not give the exact minimum for every multiplier nor a lower slope for t≥11.
+
+## Uniform lower from unit cuts and cancellation budgets
+
+For every t≥3, m≥2 and attainable profile m(1,−2,1,0), write c_x for the number of canceled occurrences on each sign at offset x, and d=Σc_x=n−2m. Then
+m ≤ c_0+c_2+t c_t−c_1−max(0,c_1−c_t)
+and, in particular, n≥2m+ceil(m/t). This retains more information than the unweighted edge bound: canceled offset 1 worsens this budget, and it forces (t−1)c_t≥m−d+2c_1+max(0,c_1−c_t). It is still weaker than the exact leading slope proved for t≤10.
+
+Contract each pair of edges around a column into a row step of signed length a−b, with its plus/minus offsets a,b. At each integer cut a nearest-neighbor step occurs at most once because the row cycle is simple and has more than two rows. That cut must then be crossed in the reverse direction by some long step, by conservation of signed crossings. Counting incidences gives n ≤ Σ g(|a−b|), with g(1)=0 and g(j)=j+1 for j≥2 (no zero-length steps). Decompose offset occurrences into the canonical signed profile and extras c_x on both signs. A positive extra at t can be charged t, a negative extra at t charged t+1, and negative extras at 0 or 2 charged 3; other extras carry zero. These charges dominate g for every step: non-t long jumps can only pair 0 and 2, requiring a negative extra at one of them. A t-step with negative t costs ≤t+1. A t-step with positive t costs ≤t unless b=0, when the negative extra at 0 supplies the rest. Ordinary steps cost zero. Each plus-1 occurrence is an extra and cannot use a minus 1 in the same step. Paired to a minus 0 or 2 it wastes all 3 units of charge on that row, and paired to a minus t it wastes 1 (the charge is t+1 and the cost t). At most c_t such pairings can use minus t. Therefore n≤3(c_0+c_2)+(2t+1)c_t−c_1−2max(0,c_1−c_t), which rearranges to the stated result. Closing the gap to the symbolic slope 2+1/(t−3) would require another obstruction beyond row-cut conservation.
