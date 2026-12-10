@@ -1,0 +1,12 @@
+# Two six-fiber views force equal weights in a six-versus-six switch
+
+Nolan Downard and Dot, December 10, 2026. Hand argument; no convex-separation assumption. Let two disjoint sets of six distinct centers per sign carry strictly positive masses with equal projected measures in four distinct parallel directions. Suppose every view has five or six occupied fibers, and at least two views have six. Then **all twelve masses are equal**.
+
+For any distinct mass value, call its supporting centers a mass tier, and give each center in that tier its original sign but unit magnitude. In any six-fiber view every block is 1:1 (one atom on each sign), and each is a pair of equal masses. Thus the signed center measure of each tier vanishes in that view. In particular the tier has total signed count zero. Moreover, two six-fiber views have independent normal forms, so the tier's signed vector sum of centers is zero. Its signed first moment along every other linear normal form therefore vanishes.
+
+In a five-fiber view, positivity requires each of its five blocks to contain each sign. For each sign there is only one excess center over that minimum, so at most two blocks are not 1:1. All 1:1 blocks still pair equal weights. The projected signed center measure of any tier is consequently supported on at most two scalar coordinates. Its total and first moment are zero; a signed measure on at most two distinct coordinates with both quantities zero is identically zero. Thus each tier is annihilated by all four views, including the five-fiber views.
+
+Any atom in a nonempty tier needs one opposite-sign partner in its own tier in each of the four views, and the four partners are distinct: two distinct planar centers can share a projected coordinate in at most one of the four directions. Hence each tier has at least four centers of each sign. There are only six on each sign, so there is exactly one tier. This proves the claim.
+
+Together with [the four-fiber obstruction](Weighted-Six-Four-Fiber-Exclusion.md) and the [unit-weight obstruction for the fixed Gardner menu](https://github.com/Sodelin/Research-Commons/blob/b77942e6845e4e63bbc3328de07f45a1acaea11c/research/2026-12-10-proofbridge-exact-eight-and-local-recovery/Gardner-Eight-Minimum.md), this means any surviving convex-separated weighted 6:6 switch for that menu would need five fibers in **at least three** of the four directions. It does not exclude those remaining cases or arbitrary measurable competitors.
+
