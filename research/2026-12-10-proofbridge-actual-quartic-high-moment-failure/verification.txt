@@ -1,0 +1,9 @@
+2026-12-10 — scoped exact checks, ProofBridge / Research Commons
+Node v24.22.3; all three scripts exit 0.
+opposite-fourth-convex-and-high-even-replay.js: 177 sites; truncated numerator -1566, canonical +1; 49 even checks, tail from 174.
+opposite-raw-even-from-thirty-six-replay.js: 902 sites; 209 even checks, tail from 454.
+uniform-angle-raw-even-failure-replay.js: 210 even checks, tail from 456; A=24576096, B=24799902.
+Lean 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, release.
+lean PowerTail.lean: exit 0; weightedTail, certifiedAngularTail and canonicalAngularLower report only propext.
+Coverage: scalar natural-number tail propagation and base comparisons only. The other portions use exact Node replay and independently reviewed hand proofs.
+lean AngleBounds.lean: exit 0; signed-integer endpoint inequalities only (propext, Quot.sound, and Classical.choice for the general lower bound).
