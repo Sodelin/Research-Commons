@@ -1,0 +1,10 @@
+# Alternate exact hub check for fixed Gardner-ray tangent peeling
+
+This is an independent arithmetic check of the geometric pruning in [the strict-pentagon argument](Pentagon-Peeling.md), with the same four fixed ray directions (1,0), (0,1), (2,1), (−1,2). It is not another stability claim, a replacement for continuous moment arguments, or a claim about generic direction menus.
+
+If tangent peeling stalls, every unresolved vertex must have a different unresolved tie partner in at least three views. Strictness forbids three vertices on one fiber, so tie edges of any one color form a matching, and the residual set has at least four vertices. On four vertices its tie graph must be K4. On five vertices the missing edges form a matching (at most two edges), so at least one vertex is joined to all the others. Translate such a hub to zero. Label its leaves by their different spoke directions. Then leaf i has vector tᵢdᵢ for nonzero signed scalar tᵢ and the specified fixed ray vector dᵢ. A leaf–leaf tie of color k is allowed only when k differs from both endpoint spoke colors, and it forces the exact ratio
+```
+t_j/t_i = det(d_i,d_k) / det(d_j,d_k).
+```
+
+The standalone BigInt replay `node verify-pentagon-hub.js` considers all three possibilities for each of the six pentagon leaf pairs: missing, or either color not used by a spoke at its ends. It retains only arrangements with no repeated color at a vertex and no two missing edges incident, then propagates rational ratios from one leaf through the connected leaf graph. Of 729 assignments, six pass the combinatorial filter and none have consistent ratios. The same ratio check for a K4, enumerating the four choices of three spoke colors and eight raw possibilities each, also finds no consistent case. The replay does not require the leaves to have been put in cyclic order. This checks the angular obstruction at the specified rational directions independently of the companion argument using noncrossing pairings and the golden cross ratio.
