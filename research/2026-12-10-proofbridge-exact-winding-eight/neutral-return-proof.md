@@ -1,0 +1,23 @@
+# A uniform seven-winding neutral return from the exact winding-eight witness
+
+For every integer a≥10, put D=a+1,T=a+2. The adjacent five-offset ray has a repeatable same-frontier return of row cost **7D+10** and signed gain (7a,−7D,0,7,0). Consequently, if m−1=7q+s with 0≤s≤6,
+$$
+N(a,m)\le Dm+10q+\lceil3s/2\rceil .
+$$
+At fixed a this yields asymptotic upper slope at most a+1+10/7, improving the prior uniform construction's a+1+3/2. This is an upper construction, not an exact slope. It is a side result of the exact m8 witness, not a lower-bound prerequisite.
+
+## Two identical frontiers on a literal cycle
+
+Use row arc I=(0,1), B=(D,1), and the frontier H with a single open path from column a−1 to 0 relative to the cut, all other used columns behind the cut. The primitive winding-one word B I^a reaches H after its first two rows and closes with the remaining I^(a−1). This is the frontier convention of proofbridge-2026-12-10-1830-five-offset-two-winding-return-README.md (SHA-256 840f7f53939bd9bd315395b3e95e14f3a2172f7fb87ad3a36c59dad5f8c6008e).
+
+In all five literal m8 witnesses at a=10,…,14 (proofbridge-2026-12-10-2145-five-offset-winding-eight-exact-literal-upper.js, SHA-256 67b097aa794bbbad3d3b2dcb85af68bfa68aa5ce36f92de7b4550c39e0e578ec), the first two rows are B,I and the last a−1 are consecutive I. Moreover the cut before the terminal I's exposes exactly H: only relative column 0 (incoming already used) and a−1 (outgoing already used) are occupied at or beyond the cut. Because the whole literal cycle is simple and connected, no earlier closed component can exist; and no open endpoint below the cut can ever be reached by future rows. Those two occupied roles are therefore the ends of one path. The accompanying authenticated verifier checks both H states, not just the suffix length. Removing the prefix B,I and suffix I^(a−1) removes the primitive signed winding-one profile and D rows. The middle word, retaining all skipped rows, takes H to H, with signed gain (7a,−7D,0,7,0) and length 7D+10.
+
+## Preserve the H cuts in upward insertion
+
+The exact m8 proofbridge-2026-12-10-2145-five-offset-winding-eight-exact-README.md uses at most thirteen forbidden phases for insertion. The terminal interval of a−1 ordinary I rows omits only one residue modulo a. At a≥15 there are at least two free residues, hence some free seam lies in that terminal interval. For the initial a14→15 step, such a free seam is independently checked from the literal seed.
+
+In the two monotone index maps g_R,g_C of the exact m8 proof, the terminal interval of I's attains exactly one extra I by the seam splice. The transformed I's are consecutive. If the old suffix starts at c, the new suffix starts at g_C(c): this equals g_R(c) off-seam, and g_R(c)−1 (the new inserted row) at the seam. Old columns before the cut strictly remain before this new cut. A prefix ordinary splice also uses its new column strictly before the transformed cut: its original row is below c, and if c itself is on seam then distinct lower seam sites are a whole period below. The two old exposed column endpoints c,c+a−1 map to g_C(c),g_C(c+a−1), whose difference is a, since the chosen seam is in the terminal row interval. Thus the new suffix starts at exactly H for gap a+1. At the other end the original first row B is never spliced, and the initial second I remains adjacent to it after translation, or, if its phase is the seam, has a newly inserted I immediately after B. The first two new rows are still B,I, giving the initial H. All other correctness and signed-length preservation are the exact seam proof already used for m8. This establishes both H cuts for every a≥10.
+
+The checker proofbridge-2026-12-10-2145-five-offset-seven-winding-neutral-return.js (SHA-256 a1dac06aa6302329866ee9d752f6b8343e4dfd9c28de993a0d1a15d769c03e22) authenticates the original literal upper JS by SHA-256, verifies the two H cuts at a=10,…,14, and uses only free seams in the suffix to check a=15,…,20 and the exact middle signed counts. Run `node seven-winding-neutral-return.js winding-eight-exact-literal-upper.js`. Native exit0 in 0.091s. The finite checks are regression and base verification; preservation through the infinite tail is by the preceding argument.
+
+Since the middle word maps H to H, its normalized row offset word can be repeated: all retired columns behind the cut are unreachable by subsequent nonnegative offsets, so the precise frontier records the entire remaining gluing obligation. For m−1=7q+s use q such returns on the primitive seed, then the old two-winding V₁Z (extra cost 3) and one-winding W (extra cost 2) as necessary for s. Finish with the unchanged ordinary closure. This gives the asserted cost and slope.
