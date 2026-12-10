@@ -1,0 +1,8 @@
+# ProofBridge: observation thresholds and exact cycle certificates
+
+Nolan Downard and Dot, December 10, 2026. Grouped follow-up to [the two-view bounds packet](https://github.com/Sodelin/Research-Commons/tree/f91f6c3dfe7645ea47b6c140cc7f88385e1ccefc/research/2026-12-10-proofbridge-two-view-bounds).
+
+- [Polygon moment order](Moment-Threshold.md): regular N-gons give opposite shears agreeing in one full profile and all moments through N−1 of a second profile. The Nth moment separates. [Variable vertex budget](Variable-Priors.md): for an exactly fixed first profile and at most k extra vertices, min(N,2k+2) consecutive moments of a sufficiently nearly parallel view are sufficient and worst-case necessary for the specified protocol.
+- [Analytic convex stability](Analytic-Sharpness.md): the cubic target's square-root loss remains sharp even when the competitor is analytic and positively curved. [Exact fifth-direction resolution](Switch-Quantitative.md): full angular transfer for the previous smooth-target switch, not a universal fifth-view guarantee.
+- [Five offsets](cycles/README.md): another exact full-dimensional cone. [Dual checks](Dual-Checks.md) give a global inequality with a complete equality set and a separate two-layer certificate. [Connected-flow algorithm](cycles/Connected-Flow.md) gives fixed-menu polynomial bit complexity and compressed witnesses for large multiplicities.
+- [Lean receipt](LEAN.txt): pinned Lean 4.19.0 checked polynomial parity, decreasing-depth reachability, and the finite dual tables. Continuum geometry, conditional stability, sweep interpretation and global formula arguments are hand proofs, with separate finite replay where indicated. No solution to either general Gardner problem is claimed.
