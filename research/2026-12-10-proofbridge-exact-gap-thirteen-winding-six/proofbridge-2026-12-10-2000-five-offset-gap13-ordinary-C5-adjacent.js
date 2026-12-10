@@ -1,0 +1,392 @@
+'use strict';
+const assert=require('node:assert/strict');
+const PA=0,MA=1,PT=2,MT=3,PD=4,MD=5;
+function templates(){
+ const out=[];
+ for(const w of ['0','1','D'])for(const [x,y,u] of w==='D'?[[0,1,0]]:[[0,0,1],[0,1,1],[1,1,1],[0,1,0]]){
+  const p=3-y-u,n=2+x-u,d=u+y-x;
+  out.push([w,x,y,u,[p,n,u,d],[x,1-x,y,1-y,1]]);
+ }
+ return out;
+}
+// path edges: 0=++,1=--,2=up,3=down; vertices increase with nesting.
+function* multisetWords(n,bag,p=[]){
+ if(p.length===n){yield p.slice();return;}
+ for(let i=0;i<bag.length;i++)if(bag[i]){
+  bag[i]--;p.push(i);yield*multisetWords(n,bag,p);p.pop();bag[i]++;
+ }
+}
+function* placements(nMarks,nVerts,k=0,P=Array.from({length:6},()=>[0,0,0,0,0])){
+ if(k===nMarks.length){yield P;return;}
+ const r=nMarks[k];
+ function* co(n,start){
+  if(start===nVerts-1){P[start][k]=n;yield*placements(nMarks,nVerts,k+1,P);P[start][k]=0;return;}
+  for(let i=0;i<=n;i++){P[start][k]=i;yield*co(n-i,start+1);}P[start][k]=0;
+ }
+ yield*co(r,0);
+}
+function chart(W,E,P,total,checkLocal=false){
+ const needMT=new Set();
+ let extra=0,M=[],ordinaryD=[];
+ for(let v=0;v<6;v++){
+  const [ap,am,tp,tm,ordinary]=P[v],ar=[E[v-1],E[v]],np=+(ar[0]===0)+ +(ar[1]===0),nm=+(ar[0]===1)+ +(ar[1]===1),mx=ar.includes(2)||ar.includes(3),
+   ord=1+nm+am+tm-ap-tp-np+(W==='D'?ordinary:0);
+  if(ord<0)return -1;
+  extra+=ord;ordinaryD.push(ord);M.push(ap+am+tp+tm+ordinary);
+  // Low vertex of a pure -- subpath: exactly one upper minus-D port.
+  if(ar[1]===1&&ar[0]!==1&&!mx){
+   if(!M[v]||M[v]===tp)return -2;
+
+  }
+  if(!M[v]&&!nm&&!mx){
+   if(v!==5||np!==1)return -3;
+  }
+ }
+ assert.equal(extra,6+(W==='D'));
+ for(let i=0;i<5;i++)if(E[i]===2){
+  for(const v of [i,i+1])if(!P[v][MA]&&!P[v][PT]&&!P[v][4])return -4;
+ }
+ // Exterior-high suffix propagation through blocks retained after
+ // all ++ links are cut. No mixed at the lower partner column of ++.
+ const roots=[];
+ if(!M[5]&&E[4]===0)roots.push(4);
+ for(let v=1;v<5;v++)if(!M[v]&&E[v-1]===0&&E[v]===3)roots.push(v-1);
+ for(const root of roots){
+  let hi=root;
+  while(hi>=0){
+   if(!P[hi][MT])return -5;
+   needMT.add(hi);
+   let lo=hi,pure=true;
+   while(lo>0&&E[lo-1]!==0){lo--;if(E[lo]!==1)pure=false;}
+   let bag=[0,0,0,0,0];
+   for(let x=lo;x<=hi;x++)for(let k=0;k<5;k++)bag[k]+=P[x][k];
+   if(!pure||bag[PA]||bag[MA]||bag[MT]!==1||bag[4])break;
+   // This pure block's -T is at its highest vertex. If that
+   // is not also the source, source has only positive T or no mark.
+   if(lo!==hi)return -5;
+   if(bag[PT]){if(lo>0)return -5;break;}
+   if(lo===0)break;
+   hi=lo-1;
+  }
+ }
+ return literal(W,E,P,ordinaryD,needMT);
+}
+
+const Deltas={
+ PA:[2,-1,0],MA:[-2,1,1],PT:[2,3,0],MT:[-2,-3,1],PD:[2,1,0],PR:[2,1,0],
+ MD:[-2,-1,1],MU:[-2,-1,1],UR:[0,2,0],UC:[0,2,1],DR:[0,-2,0],DC:[0,-2,1],URA:[0,2,0],URB:[0,2,0],UCA:[0,2,1],UCB:[0,2,1],M0:[0,1,1],P1:[0,1,0],ND:[-2,-1,1]
+};
+const A=13,DD=A+1,TT=A+2,shapeCache=new Map(), stats={visit:0,sigs:0,complete:0,incomplete:0,maxShapes:0,pair:0,maxPair:0,sizes:{}};
+const scLimit=3000000, pairLimit=11000000;
+const LD=['PD','MD','UR','DC'], RD=['PD','MU','UC','DR'];
+function at(t,tag){
+ const [u,b,p]=Deltas[t];return {t,tag,d:u*A+b,p};
+}
+function ok(x,y,g){
+ if(x.t==='PR'&&(y.t!=='MT'||g!==0))return false;
+ if(x.t==='MU'&&g>1)return false;
+ if(x.t==='URA'&&!(g===0&&['PT','P1'].includes(y.t))||x.t==='UCA'&&!(g===0&&['MA','M0'].includes(y.t)))return false;
+ if(y.t==='URB'&&!(g===0&&['MA','M0'].includes(x.t))||y.t==='UCB'&&!(g===0&&['PT','P1'].includes(x.t)))return false;
+ if(g===0){
+  if(x.t==='DR'&&!['PA','P1'].includes(y.t)||x.t==='DC'&&!['MT','M0'].includes(y.t))return false;
+  if(y.t==='DR'&&!['MT','M0'].includes(x.t)||y.t==='DC'&&!['PA','P1'].includes(x.t))return false;
+ }
+ return true;
+}
+function shape0(W,E,P,ordinary,need,phase){
+ const typ=[];
+ for(let n=0;n<4;n++)if(P[n])typ.push([at(['PA','MA','PT','MT'][n],''),P[n]]);
+ if(ordinary)typ.push([at('PD',''),ordinary]);
+ if(P[4])typ.push([at({0:'M0',1:'P1',D:'ND'}[W],''),1]);
+ for(const [side,c] of E.entries())if(c!==undefined)typ.push([at(c===2?(side?'UC':'UR')+phase:side?(c===0&&need?'PR':RD[c]):LD[c],side?'R':'L'),1]);
+ const key=typ.map(([q,n])=>q.t+q.tag+n).join(',');
+ if(shapeCache.has(key))return shapeCache.get(key);
+ const atomN=typ.reduce((s,[q,n])=>s+n,0),nOrd=typ.reduce((s,[q,n])=>s+q.d*n,0),
+ span=typ.reduce((s,[q,n])=>s+Math.max(q.d,0)*n,0)+2, pow=Array.from({length:2*span+1},(_,i)=>1n<<BigInt(i));
+ assert(nOrd>=0&&atomN>=1);
+ const firstIndex=typ.findIndex(([q])=>q.tag!==''),first=typ[firstIndex][0],r0=first.p;
+ const bit=z=>pow[z+span]??0n;
+ const collected=new Map();let visits=0,incomplete=false;
+ const path=[];
+ function go(q,r,mask,n,k,L,R){
+  if(++visits>scLimit){incomplete=true;return;}
+  path.push([q,r]);
+  if(q.tag==='L')L=r;
+  if(q.tag==='R')R=r;
+  let z=r+q.d,b=bit(z);
+  if(!b){path.pop();return;}
+  if(k===1){
+   if(z-n===r0&&ok(q,first,n)){
+    let m=mask,good=true;
+    for(let i=0;i<n;i++){const p=bit(z-i);if(!p||(m&p)){good=false;break;}m|=p;}
+    if(good){
+
+
+     const w=path.slice(),h=anchors(w);if(h){
+      const rr=rays(w);if(rr){
+       const name=[L,R,m,h.L,h.R,h.aa.join('/'),h.tt.join('/'),...rr].join(',');
+       if(!collected.has(name))collected.set(name,{L,R,mask:m,span,w,rr,...{gL:h.L,gR:h.R,aa:h.aa,tt:h.tt}});
+      }
+     }
+    }
+   }
+   path.pop();return;
+  }
+  if(mask&b){path.pop();return;}mask|=b;
+  const end=Math.min(n,q.t==='MU'?1:q.t==='PR'?0:n);
+  for(let g=0;g<=end;g++){
+   if(g){z--;b=bit(z);if(!b||(mask&b))break;mask|=b;}
+   for(const p of typ)if(p[1]&&((z&1)===p[0].p)&&ok(q,p[0],g)){
+    p[1]--;go(p[0],z,mask,n-g,k-1,L,R);p[1]++;
+    if(incomplete)break;
+   }
+   if(incomplete)break;
+  }
+  path.pop();
+ }
+ typ[firstIndex][1]--;
+ go(first,r0,bit(r0),nOrd,atomN,null,null);
+ typ[firstIndex][1]++;
+ stats.visit+=visits;stats.sigs++;stats.complete+=!incomplete;stats.incomplete+=incomplete;
+ const shapes=[...collected.values()];
+ stats.maxShapes=Math.max(stats.maxShapes,shapes.length);
+ stats.sizes[shapes.length]=(stats.sizes[shapes.length]||0)+1;
+ const answer={shapes,incomplete,key};shapeCache.set(key,answer);return answer;
+}
+
+function shape(W,E,P,ordinary,need){
+ if(!E.includes(2))return shape0(W,E,P,ordinary,need,'-');
+ const X=shape0(W,E,P,ordinary,need,'A'),Y=shape0(W,E,P,ordinary,need,'B');
+ return {shapes:X.shapes.concat(Y.shapes),incomplete:X.incomplete||Y.incomplete};
+}
+const IH={
+ PA:[1,0],MA:[-1,0],PT:[1,2],MT:[-1,-2],PD:[1,1],PR:[1,1],MD:[-1,-1],MU:[-1,-1],
+ DR:[0,-1],DC:[0,-1],URA:[0,1],URB:[0,1],UCA:[0,1],UCB:[0,1],M0:[0,0],P1:[0,1],ND:[-1,-1]
+};
+
+function anchors(w){
+ let L=null,R=null,aa=[],tt=[];
+ for(const [q,z] of w){
+  const x=(z+q.p)/2;
+  if(q.tag){
+   const y=x-(q.t==='PD'||q.t==='PR'?(q.tag==='L'?1:0):q.t==='MD'?DD:q.t==='MU'?TT:q.t==='DR'?1:q.t.startsWith('UR')?0:q.t.startsWith('UC')?DD:TT);
+   if(q.tag==='L')L=y;else R=y;
+  }else if(q.t==='PA'||q.t==='MA')aa.push(x-(q.t==='PA'?1:A+1));
+  else if(q.t==='PT'||q.t==='MT')tt.push(x-(q.t==='PT'?0:TT));
+ }
+ if(L!==null&&R!==null&&L===R)return null;
+ if(aa.some(x=>x===L||x===R||tt.includes(x))||tt.some(x=>x===L||x===R))return null;
+ aa.sort((a,b)=>a-b);tt.sort((a,b)=>a-b);
+ return {L,R,aa,tt};
+}
+function rays(w){
+ const out=new Int16Array(A).fill(32767);
+ const [f,z0]=w[0];let i=0,j=(z0+f.p)/2,p=f.p;
+ function seg(x,y,X,Y){
+  if(y===Y)return;
+  const lo=Math.min(y,Y),hi=Math.max(y,Y);
+  let n=Math.floor((lo-1)/4)+1;
+  for(let b=4*n+1;b<hi;b+=4,n++){
+   assert(b>lo);
+   const v=3*(b-y)*(X-x),d=Y-y;assert.equal(Math.abs(v%d),0);
+   const k=((n%A)+A)%A,val=A*(3*x+v/d)+3*b;assert(Math.abs(val)<30000);if(val<out[k])out[k]=val;
+  }
+ }
+ function move(di,dj,t,via){
+  const x=4*i-2*p,y=4*j-2*p,X=4*(i+di)-2*t,Y=4*(j+dj)-2*t;
+  if(via){seg(x,y,via[0],via[1]);seg(via[0],via[1],X,Y);}else seg(x,y,X,Y);
+  i+=di;j+=dj;p=t;
+ }
+ for(let k=0;k<w.length;k++){
+  const [q,z]=w[k],r=w[(k+1)%w.length][1];
+  assert.equal(2*(A*i+j)-p,z);
+  assert.equal(p,q.p);
+  const [di,dj]=IH[q.t];let via;
+  if(q.tag){
+   const [x,y]=q.t==='PD'||q.t==='PR'?[0,q.tag==='L'?1:0]:q.t==='MD'?[1,1]:q.t==='MU'?[1,2]:q.t==='DR'?[0,1]:q.t.startsWith('UR')?[0,0]:q.t.startsWith('UC')?[1,1]:[1,2];
+   via=[4*(i-x)+1,4*(j-y)+3];
+  }
+  move(di,dj,q.t==='DR'||q.t==='DC'||q.t[0]==='U'?p:1-p,via);
+  assert.equal(2*(A*i+j)-p,z+q.d);
+  for(let n=z+q.d;n>r;n--)if(p)move(0,-1,0);else move(0,0,1);
+ }
+ assert(i===1&&j===(z0+f.p)/2-A&&p===f.p);
+ assert(!out.includes(32767));
+ return out;
+}
+function ordered(s,t,S,T){
+ const d=(T-t)/2,m=((d%A)+A)%A;
+ return s.rr[0]<S.rr[(A-m)%A]+12*d;
+}
+const shifts=[2,-2,1-2*DD,2*TT-3];
+function physical(E,selected,N=6*DD+7){
+ const vals=new Map(),mark=[];
+ function put(x,y){assert(!vals.has(x));vals.set(x,y);}
+ for(let i=0;i<6;i++){
+  const {q,t}=selected[i],L=q.w.length;
+  for(let j=0;j<L;j++){
+   const [o,r]=q.w[j],x=r+t,y=x+o.d,z=q.w[(j+1)%L][1]+t;
+   assert(y>=z);
+   put(x,y);
+   for(let k=y;k>z;k--)put(k,k-1);
+  }
+ }
+ for(let i=0;i<5;i++){
+  const X=selected[i].q.R+selected[i].t,Y=selected[i+1].q.L+selected[i+1].t;
+  assert.equal(Y-X,shifts[E[i]]);
+  const U=vals.get(X),V=vals.get(Y);
+  if(E[i]===0||E[i]===1){vals.set(X,V);vals.set(Y,U);}
+  else if(E[i]===3||E[i]===2){vals.set(X,V);vals.set(Y,U);}
+  else assert.fail();
+ }
+ const p=Array(TT+1).fill(0);let rows=0;
+ for(const [x,y] of vals){
+  assert.notEqual(x&1,y&1);
+  const t=(x&1)?(x-y+1)/2:(y-x+1)/2;
+  assert([0,1,A,DD,TT].includes(t));
+  p[t]+=x&1?-1:1;rows+=1-(x&1);
+ }
+ assert.equal(rows,N);assert.deepEqual([p[0],p[1],p[A],p[DD],p[TT]],[6*A,-6*DD,0,6,0]);
+ const seen=new Set();let start=vals.keys().next().value,x=start;
+ while(!seen.has(x)){seen.add(x);assert(vals.has(x));x=vals.get(x);}
+ assert(x===start&&seen.size===vals.size&&vals.size===2*N);
+ return [...vals];
+}
+function compatible(a,b,e){
+  const t=a.R+shifts[e]-b.L,d=t/2;
+  assert.equal(Math.abs(t%2),0);assert.equal(a.gR,b.gL+d);
+  if(a.gL!==null&&(a.gL===b.gL+d||b.gR!==null&&a.gL===b.gR+d)||b.gR!==null&&a.gR===b.gR+d)return false;
+  if((a.mask<<BigInt(1024-a.span))&(b.mask<<BigInt(1024+t-b.span)))return false;
+  if(a.aa.some(x=>x===b.gL+d||b.gR!==null&&x===b.gR+d||b.tt.includes(x-d)))return false;
+  if(a.tt.some(x=>x===b.gL+d||b.gR!==null&&x===b.gR+d||b.aa.includes(x-d)))return false;
+  if(b.aa.some(x=>x+d===a.gR||a.gL!==null&&x+d===a.gL)||b.tt.some(x=>x+d===a.gR||a.gL!==null&&x+d===a.gL))return false;
+  return ordered(a,0,b,t);
+ }
+function literal(W,E,P,ordinary,need){
+ const q=[];
+ for(let v=0;v<6;v++){
+  const r=shape(W,[E[v-1],E[v]],P[v],ordinary[v],need.has(v));
+  if(!r.shapes.length&&!r.incomplete)return -7;
+  q.push(r);
+ }
+ if(q.some(x=>x.incomplete)){console.error('shape-cap',JSON.stringify({E,P,incomplete:q.filter(x=>x.incomplete).map(x=>x.key)}));return -8;}
+
+ const selected=Array(6),ORDER=q.map((r,i)=>[r.shapes.length,i]).sort((a,b)=>a[0]-b[0]);
+ let visits=0,abort=false;
+
+ let root=ORDER[0][1];
+ const okm=q.map(r=>new Int32Array(r.shapes.length)); // 0 unknown, -1 impossible, next index+1 otherwise.
+ function side(i,k,inc){
+  const j=i+inc;if(j<0||j>=6)return true;
+  const old=okm[i][k];
+  if(old)return old>0;
+  const t=q[i].shapes[k];
+  for(let x=0;x<q[j].shapes.length;x++){
+   if(++visits>pairLimit){abort=true;return false;}
+   const S=q[j].shapes[x];
+   if(okm[j][x]<0)continue;
+   if((inc===1?compatible(t,S,E[i]):compatible(S,t,E[j]))&&side(j,x,inc)){okm[i][k]=x+1;return true;}
+   if(abort)return false;
+  }
+  okm[i][k]=-1;return false;
+ }
+ let yes=false;
+ for(let k=0;k<q[root].shapes.length;k++){
+  const yesL=side(root,k,-1),save=okm[root][k];okm[root][k]=0;
+  if(yesL&&side(root,k,1)){
+   selected[root]={q:q[root].shapes[k],t:0};
+   for(const inc of [-1,1]){
+    let i=root,c=k;while(i+inc>=0&&i+inc<6){
+     const j=i+inc,d=(i===root&&inc===-1?save:okm[i][c])-1,S=q[j].shapes[d],base=selected[i];
+     assert(S);
+     const t=inc===1?base.t+base.q.R+shifts[E[i]]-S.L:base.t+base.q.L-shifts[E[j]]-S.R;
+     selected[j]={q:S,t};i=j;c=d;
+    }
+   }
+   yes=true;break;
+  }
+  okm[root][k]=0;
+  if(abort)break;
+ }
+ stats.pair+=visits;stats.maxPair=Math.max(stats.maxPair,visits);
+ if(yes){const solution=physical(E,selected);console.log(JSON.stringify({witness:solution,E,P,stats}));process.exit(0);}
+ if(abort){console.error('pair-cap',JSON.stringify({E,P,q:q.map(r=>r.shapes.length)}));return -8;}
+ return -7;
+}
+function positiveControl(){
+ const a=A,D=DD,T=TT,I=[0,1],B=[D,1],J=[0,a],E=[T,1],F=[a,1],L=[0,T],s=null;
+ const R=(x,n)=>Array(n).fill(x),Q=R(I,a-3);
+ const V=[...Q,J,E,F,I,J,...R(s,a-5),I,I,B,s],Z=[...Q,L,F,...R(s,a-2),B,s],
+       W=[...Q,J,B,...R(s,a-2),L,F,...R(s,a-2),E,s,I];
+ const rows=[B,I,...V,...Z,...V,...Z,...W,...R(I,a-1)],original=new Map(),cut=new Map(),p=[];
+ function put(x,y){assert(!original.has(x));original.set(x,y);}
+ for(const [r,z] of rows.entries())if(z){const [x,y]=z;put(2*r,2*(r+x)-1);put(2*(r+y)-1,2*r);}
+ assert.equal(original.size,2*(6*DD+8));
+ const next=new Map(original);
+ const mark=(z,l)=>z?+(z[0]===l)-(z[1]===l):0;
+ for(let r=0;r+1<rows.length;r++){
+  const t=mark(rows[r],T),a=mark(rows[r+1],A);if(!t||!a)continue;
+  const k=t>0?(a>0?0:2):a<0?1:3;
+  assert(k!==2);
+  const X=k===0?2*r:k===1?2*(r+T)-1:2*(r+1),
+        Y=k===0?2*(r+1):k===1?2*(r+D)-1:2*(r+T)-1;
+  cut.set(X,at(RD[k],'R'));cut.set(Y,at(LD[k],'L'));p.push([X,Y,k]);
+  next.set(X,original.get(Y));next.set(Y,original.get(X));
+ }
+ assert.equal(p.length,5);
+ let all=new Set(),shapes=[];
+ for(const r of next.keys()){
+  if(all.has(r))continue;
+  let x=r,w=[],L=null,R=null,mask=0n,span=512;
+  while(!all.has(x)){
+   all.add(x);mask|=1n<<BigInt(x+span);
+   const y=next.get(x),q=cut.get(x),d=y-x,par=x&1;
+   if(q){assert.equal(d,q.d);if(q.tag==='L')L=x;else R=x;w.push([q,x]);}
+   else if(d!==-1){
+    const t=['PA','MA','PT','MT','PD','MD'].find(t=>at(t,'').d===d&&at(t,'').p===par);
+    assert(t);w.push([at(t,''),x]);
+   }
+   x=y;
+  }
+  assert.equal(x,r);const h=anchors(w),rr=rays(w);assert(h&&rr);
+  shapes.push({L,R,gL:h.L,gR:h.R,aa:h.aa,tt:h.tt,w,rr,mask,span});
+ }
+ assert.equal(shapes.length,6);assert.equal(all.size,2*(6*DD+8));
+ const P=[],list=[];let q=shapes.find(x=>x.L===null);
+ while(q){
+  list.push({q,t:0});
+  if(q.R===null)break;
+  const e=p.find(z=>z[0]===q.R);assert(e);
+  const Q=shapes.find(x=>x.L===e[1]);assert(Q);
+  assert.equal(q.R+shifts[e[2]],Q.L);
+  assert(compatible(q,Q,e[2]));P.push(e[2]);q=Q;
+ }
+ assert.equal(list.length,6);
+ const raw=physical(P,list,6*DD+8);
+ assert(raw.every(([x,y])=>original.get(x)===y));
+ return {N:6*DD+8,types:P,geometryVerified:true};
+}
+const upper=positiveControl();
+const result=[];
+for(const [W,x,y,u,b,n] of templates()){
+
+ let total=0,count=0,words=0,validWords=new Set(),why=Array(8).fill(0);
+ for(const E of multisetWords(5,b.slice())){
+  const key=E.join('');words++;
+  for(const P of placements(n,6)){
+   total++;
+   const k=chart(W,E,P,n,true);
+   if(k===0){count++;validWords.add(key);}else why[-k-1]++;
+  }
+ }
+ result.push({W,x,y,u,words,total,count,validWords:validWords.size,why});
+ console.error('done',JSON.stringify(result.at(-1)));shapeCache.clear();if(global.gc)global.gc();
+}
+
+
+
+assert.equal(upper.N,92);assert.equal(result.length,9);
+assert.deepEqual(result.map(r=>r.why[6]),[20,226,39,43,20,226,39,43,60]);
+assert(result.every(r=>r.why[7]===0));assert.equal(stats.incomplete,0);
+assert.deepEqual([stats.sigs,stats.visit,stats.pair,stats.maxPair,stats.maxShapes],[273,557028,897264,62568,23618]);
+console.log(JSON.stringify({upper,result,stats}));
