@@ -1,0 +1,11 @@
+# Square-root low support in the fitted cone marginal
+
+For a convex projection close in normalized moments \(1,2,3\) to the calibrated simplex cone law, the mass-matched tangent cone has endpoints \(A=O(\delta)\), \(B=1+O(\delta)\), and the **actual low support satisfies \(0\le A-a=O(\sqrt\delta)\)**. This improves the earlier fitted-cone low endpoint exponent \(1/(d+1)\) in dimensions \(d>1\). The high inward endpoint remains \(B-b=O(\delta^{1/d})\), and the actual outward high endpoint is \(b\le1+O(\delta)\). These improved low support bounds do not by themselves improve the already sharp cap-free block Hausdorff exponent \(1/(d+1)\): locating a usable base *slice* and its shape is different from locating its scalar supporting hyperplane.
+
+Use fitted interval units \([0,1]\) and \(a=-h\), \(h\ge0\). The tangent-cone transport estimate gives
+\[
+\int_{\mathbb R} |t|\,|f(t)-g(t)|\,dt\le C\delta,\qquad g(t)=d(1-t)^{d-1}\mathbf1_{[0,1]}.
+\]
+Let \(\phi=f^{1/(d-1)}\), concave on support. If \(\phi(0)\) is at least a small fixed positive threshold, concavity between \(-h\) and 0 provides \(f\ge c>0\) on \([-h/2,-h/4]\). The weighted transport then gives \(C\delta\ge c h^2\). If instead \(\phi(0)\) is below the threshold, concavity and \(\phi(-h)\ge0\) imply \(\phi(t)\le(1+t/h)\phi(0)\) for \(0\le t\le h/2\) inside the support. Thus \(g-f\ge c>0\) on that interval for sufficiently small \(h\), with the same \(h^2\) weighted lower bound. This proves \(h=O(\sqrt\delta)\), and the fitted scale stays bounded.
+
+Sharpness of this scalar low-end bound occurs already within simplices: split two formerly tied base levels in equal opposite directions, renormalize mean/variance, and the low support shifts by order \(t\) with cubic residual order \(t^2\). The one-coordinate high inward exponent \(1/d\) also cannot improve universally: clip at height \(1-t\) of the cone, whose omitted normalized mass is \(t^d\), and recenter/rescale to match the first two moments (changes \(O(t^d)\)). The high support falls by order \(t\) and the remaining cubic residual is \(O(t^d)\). These are individual marginal support facts and should not be substituted for global multidimensional shape rates.

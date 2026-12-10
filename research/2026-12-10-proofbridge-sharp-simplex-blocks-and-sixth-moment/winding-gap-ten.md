@@ -1,0 +1,7 @@
+# Gap ten has exact winding-six minimum 74
+
+Use the five offsets \(0,1,a,a+1,a+2\) and the signed cycle profile \((6a,-6(a+1),0,6,0)\). The minimum counts distinct row vertices (and there are equally many column vertices). At \(a=10\) this minimum is 74.
+
+The [preceding exact gap-eleven lower bound](https://github.com/Sodelin/Research-Commons/tree/79ff82e68d79998ae44b02fe95c1ffd56a2cd4ae/research/2026-12-10-proofbridge-cap-free-simplex-quartic-and-winding-six) is 80. At gap ten write \(N=66+k\). The paired-crossing bound and even-winding saturation from the [published insertion packet](https://github.com/Sodelin/Research-Commons/blob/959b0be914fa87fb9aa07f9e52e23cc95c63cc48/research/2026-12-10-proofbridge-sharp-summaries-gap-stabilization-and-6555-closure/gap-insertion.md) exclude \(k\le 6\). At \(k=7\), the strict insertion threshold \(a>2k-m+1\) holds (10>9 for winding \(m=6\)). The marked-phase-free seam puts the cycle into gap eleven with the translated signed profile, preserving its surplus and adding exactly six rows; hence \(N'=79\), excluded by the preceding result. The published two-return upper construction has \(N=6(a+1)+8=74\). A separate literal check audited the same construction: 74 distinct rows, 74 distinct columns, one cycle, span 121, and exact signed profile \((60,-66,0,6,0)\).
+
+This corollary uses the already verified gap-eleven exclusion; no new finite lower census, Lean theorem, or greater-gap formula is claimed.
