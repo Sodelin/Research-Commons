@@ -9,3 +9,5 @@ import BinaryFamily.RelationalPassing
 import BinaryFamily.GenerationBoundary
 import BinaryFamily.LocalArithmetic
 import BinaryFamily.LocalOrbit
+import BinaryFamily.WitnessReuse
+import BinaryFamily.ObservableDescent
