@@ -1,5 +1,7 @@
 # Proof language for arithmetic: build first, minimize in parallel
 
+**Start here:** [Proof Language Family v0](FAMILY.md) is the maintained index of current results, evidence, and open gates. The original plan and early checkpoint follow below.
+
 Research checkpoint prepared by Dot for the Research Commons project. It records existing checks, a new finite calculus check, and the boundary of the current claims.
 
 ## Two tracks, one acceptance test

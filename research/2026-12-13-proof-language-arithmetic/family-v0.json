@@ -1,0 +1,340 @@
+{
+  "format": "proof-language-family-v0",
+  "repository": "Sodelin/Research-Commons",
+  "root": "research/2026-12-13-proof-language-arithmetic",
+  "asOf": "2026-12-13",
+  "toolchain": "Lean 4.19.0 for stated kernel checks",
+  "interpretation": "requires edges are conceptual order, not Lean imports; pinned source snapshots may duplicate namespaces",
+  "packages": [
+    {
+      "id": "syntax",
+      "title": "Proof-body syntax and execution",
+      "status": "checked",
+      "commit": "703580ada7e44fc703d6d1874f4bd6db6a1f2ce6",
+      "requires": [],
+      "files": [
+        "LANGUAGE.md",
+        "FreeProofAction.lean",
+        "ProofTerms.lean",
+        "CompositionConservativity.lean",
+        "DeductionUniformity.lean"
+      ],
+      "done": "Finite unary bodies, splice and substitution, behavior of the stated typed fragment.",
+      "next": "One shared module for bodies, substitution, equality, and induction; do not infer arithmetic from rule-free logic.",
+      "blobs": {
+        "LANGUAGE.md": "89486b0178c511a46c8a7b5cbfca8935d068bfb8",
+        "FreeProofAction.lean": "dcd5fc562e3642c62321bd9ebbecb1cae6237dea",
+        "ProofTerms.lean": "bc8d2145f77fd6116e6f9cdb5dc0e43daab76ec7",
+        "CompositionConservativity.lean": "776d28b38081489712e89f9f5aaa3ae1e3249df4",
+        "DeductionUniformity.lean": "7fdaf67729ed59bd69fe88609e82e9fdec9f3f15"
+      }
+    },
+    {
+      "id": "sharing",
+      "title": "Passing, reuse and reduction",
+      "status": "checked-scoped",
+      "commit": "703580ada7e44fc703d6d1874f4bd6db6a1f2ce6",
+      "requires": [
+        "syntax"
+      ],
+      "files": [
+        "IdentityElimination.lean",
+        "PassingIndependence.lean",
+        "RuleBehaviorRange.lean",
+        "BalancedPositive.lean",
+        "TwoPortTransport.lean",
+        "FiniteDivisionInterface.lean",
+        "AffineOneSlice.lean",
+        "EndofunctionOnly.lean",
+        "FiniteActionEquality.lean",
+        "FiniteDivisionSharpExamples.lean",
+        "LinearNumerals.lean",
+        "TypeLevelDivision.lean",
+        "TypeLevelThirds.lean"
+      ],
+      "done": "Typed behavior ranges and scoped impossibility/countermodel results; syntactic judgments can agree while behavior differs.",
+      "next": "A rule deletion must preserve typing, registered observable outputs, and scoped resource accounting, or supply a separating context. The affine joint-step obstruction is at one specified type, not a global minimum.",
+      "blobs": {
+        "IdentityElimination.lean": "e390ed05e1193ae7ae3dc7ed6fad1c2f5d7efd0c",
+        "PassingIndependence.lean": "4858280a9e8fe35a32e1f29f696093bc88b51065",
+        "RuleBehaviorRange.lean": "c8c630170ea670a900ff92f989575d9e4e896adf",
+        "BalancedPositive.lean": "a66770f4cdbe5b22d8e96db75312861343e275ec",
+        "TwoPortTransport.lean": "d4c751915e2b6abe06103b3c21a54f16b51015ea",
+        "FiniteDivisionInterface.lean": "2c5b6c7699db6d5d6756a4a98c855bb472670df2",
+        "AffineOneSlice.lean": "679d7d0f996bbf855592bdd982bbfe3886e21b68",
+        "EndofunctionOnly.lean": "63ec8a98545ebf27fcd921d2a5c19b5965e60053",
+        "FiniteActionEquality.lean": "770e80329b6c092debdb0e07014ba49b0bd8a6f2",
+        "FiniteDivisionSharpExamples.lean": "0590f98556e903284b7ec8e35fc452d5dba39bed",
+        "LinearNumerals.lean": "aead181366818856b38fd078f17fed2a9e3e7c79",
+        "TypeLevelDivision.lean": "41cc87c0fe6a675dcc3490467c97923f9190d067",
+        "TypeLevelThirds.lean": "4ba08bb8f86f82c5d15be8b33a8a3e1c2a87506f"
+      }
+    },
+    {
+      "id": "arithmetic",
+      "title": "Arithmetic on proof bodies",
+      "status": "checked",
+      "commit": "703580ada7e44fc703d6d1874f4bd6db6a1f2ce6",
+      "requires": [
+        "syntax"
+      ],
+      "files": [
+        "GaneaSuffixComparison.lean",
+        "ProofBodyArithmetic.lean",
+        "FreshProofPrime.lean",
+        "ProofBodyFactorization.lean",
+        "CanonicalArithmetic.lean",
+        "FirstPrinciplesClock.lean",
+        "StateOrderCountermodel.lean"
+      ],
+      "done": "Exact comparison and divmod, unbounded constructive irreducibles, prime-divides-product, permutation and literal sorted factor-tape uniqueness, gcd/lcm, running stock and jumps. Bare unlabeled divisibility cannot recover ordinary order.",
+      "next": "Extract a common compare/divide kernel; prove a binary representation preserves the operations and measured costs.",
+      "blobs": {
+        "GaneaSuffixComparison.lean": "8f73c781a51cbfa55fc8de35b7b4b808a3e0684c",
+        "ProofBodyArithmetic.lean": "cd7c8ba88a0bee96a74af148aeeb2379cf6113a7",
+        "FreshProofPrime.lean": "cf2af615dcabfe9f966e4b345146ea382120dbb2",
+        "ProofBodyFactorization.lean": "9619f44d4d4e23e2f12f90510810b7446936ebf3",
+        "CanonicalArithmetic.lean": "51d381493e967fe7837408b02920f108cce12812",
+        "FirstPrinciplesClock.lean": "b9ccdaa5fe9d54166514984c740c95a45fb7676a",
+        "StateOrderCountermodel.lean": "d0d8c96f21b9e120e40b7f940bcf65b6cb252fcc"
+      }
+    },
+    {
+      "id": "fractions",
+      "title": "Signed values and rational operations",
+      "status": "checked-components",
+      "commit": "703580ada7e44fc703d6d1874f4bd6db6a1f2ce6",
+      "requires": [
+        "arithmetic"
+      ],
+      "files": [
+        "ProofFractions.lean",
+        "BREADTH-AND-BOUNDARY.md"
+      ],
+      "done": "Signed normal forms and exact rational cross-equality; add/mul respect the represented equality.",
+      "next": "Complete signed-ring and rational-field operations, especially well-defined nonzero inversion, and replay downstream modules on them.",
+      "blobs": {
+        "ProofFractions.lean": "e59cb7f79b679b0b1c2a9e914f2a19d38ba3abf6",
+        "BREADTH-AND-BOUNDARY.md": "bd7a1cdb011d1fbe359e4bd840cb173e27cf2a0b"
+      }
+    },
+    {
+      "id": "mesh",
+      "title": "Finite rational mesh certificates",
+      "status": "checked-and-tested",
+      "commit": "75b9ec05b9dd7a0e4adc1da89a8e390815fd9f2d",
+      "requires": [
+        "arithmetic",
+        "fractions",
+        "sharing"
+      ],
+      "files": [
+        "mesh-certificate-v0/ProofBodyUnevenMesh.lean",
+        "mesh-certificate-v0/MeshSummary.lean",
+        "mesh-certificate-v0/TaggedRationalGrid.lean",
+        "mesh-certificate-v0/MeshBodyTransport.lean",
+        "mesh-certificate-v0/MeshWire.lean",
+        "mesh-certificate-v0/EXECUTION.md",
+        "mesh-certificate-v0/NativeMesh.cpp",
+        "mesh-certificate-v0/BodyEmit.lean",
+        "mesh-certificate-v0/MeshJointStep.lean",
+        "mesh-certificate-v0/NativeMesh.mjs",
+        "mesh-certificate-v0/PROOF-BODY.md",
+        "mesh-certificate-v0/README.md",
+        "mesh-certificate-v0/TAGGED-GRID.md",
+        "mesh-certificate-v0/WIRE.md",
+        "mesh-certificate-v0/crosscheck.py",
+        "mesh-certificate-v0/generated-miss.mesh",
+        "mesh-certificate-v0/generated-pass.mesh",
+        "ExactMesh.lean"
+      ],
+      "done": "Uneven meshes, exact telescope, rational tagged x case, sufficient finite summary, and Body to typed token replay. C++ executable independently tested.",
+      "next": "Close parsing and machine-implementation assumptions; extract a reusable weighted fold interface.",
+      "pinnedFiles": [
+        {
+          "path": "ExactMesh.lean",
+          "commit": "703580ada7e44fc703d6d1874f4bd6db6a1f2ce6"
+        }
+      ],
+      "blobs": {
+        "mesh-certificate-v0/ProofBodyUnevenMesh.lean": "18ae7299b629ea28cdc8da88ee8433e3a390d6ef",
+        "mesh-certificate-v0/MeshSummary.lean": "19f69d7c7ab58eb9557fac7ed7d2e0e3fdee3355",
+        "mesh-certificate-v0/TaggedRationalGrid.lean": "d1fa70d71029e4eb6e6c6124dd0cd98b48554e48",
+        "mesh-certificate-v0/MeshBodyTransport.lean": "f0183b49b65fea61d2aafaee404a536aebb259ec",
+        "mesh-certificate-v0/MeshWire.lean": "eba2781893c1b2dec907e3f997cd0868069e3b63",
+        "mesh-certificate-v0/EXECUTION.md": "795a777b5c43b9b18452d6107d8271a0169b8214",
+        "mesh-certificate-v0/NativeMesh.cpp": "c30432bd84e8bc35fc0cfb483f756ee225049636",
+        "mesh-certificate-v0/BodyEmit.lean": "6731a4a8cb42df2ec0385252d94851c10f55cbd9",
+        "mesh-certificate-v0/MeshJointStep.lean": "ff39b324df897d5ff4e4bac8f6443b7f580259bf",
+        "mesh-certificate-v0/NativeMesh.mjs": "3382ef0e98e4c37d09cf50579155da69e70084bc",
+        "mesh-certificate-v0/PROOF-BODY.md": "b28bd984b40f61e7284ebb98a4e236b38f0b4e22",
+        "mesh-certificate-v0/README.md": "80b9504c2bce73709324d2390b7e5708c2ed3129",
+        "mesh-certificate-v0/TAGGED-GRID.md": "0ccbfc60d5a7c0e396ffacf7f32345bc113467f5",
+        "mesh-certificate-v0/WIRE.md": "8384a312835aba7cf4010a7bf037275aaefb2080",
+        "mesh-certificate-v0/crosscheck.py": "93d7e584c21f5ac43fcb7e3d30c55a25a4c74190",
+        "mesh-certificate-v0/generated-miss.mesh": "44870a7110198ec34c33fb460807313729591407",
+        "mesh-certificate-v0/generated-pass.mesh": "c3734cef46430bba4e6049702cac5bf80b37231d",
+        "ExactMesh.lean": "c64057d90acfc6140a8594fb08e0eab3b0faee1a"
+      }
+    },
+    {
+      "id": "irrational",
+      "title": "Named irrational endpoint and specialized integral",
+      "status": "checked-and-tested",
+      "commit": "313cabfc328f71ca71c6e17dfea0f5e46f8bff5b",
+      "requires": [
+        "arithmetic",
+        "mesh"
+      ],
+      "files": [
+        "irrational-name-v0/RootBody.lean",
+        "irrational-name-v0/BodyResidual.lean",
+        "irrational-name-v0/BodyDyadicReadback.lean",
+        "irrational-name-v0/DyadicName.lean",
+        "irrational-name-v0/CubeBracket.lean",
+        "irrational-name-v0/TaggedCube.lean",
+        "irrational-name-v0/Sqrt2Wire.lean",
+        "irrational-name-v0/Sqrt2.mjs",
+        "irrational-name-v0/EmitBodySqrt2.lean",
+        "irrational-name-v0/EmitSqrt2.lean",
+        "irrational-name-v0/README.md",
+        "irrational-name-v0/RationalRootAudit.lean",
+        "irrational-name-v0/ResidualGuard.lean",
+        "irrational-name-v0/TAGGED-CUBE.md",
+        "irrational-name-v0/body-emitted.sqrt2"
+      ],
+      "done": "Unique nested brackets, no rational in all root brackets, checked two-state refinement, and exact tagged x² error bound. Body and independent BigInt CLI replayed.",
+      "next": "Define an equality-respecting real-name carrier and prove the joint Cauchy bound for arbitrary sufficiently fine partitions with a supplied uniform continuity modulus.",
+      "blobs": {
+        "irrational-name-v0/RootBody.lean": "b3fe2c54730839c0d5e41d1056d1df9eae05b351",
+        "irrational-name-v0/BodyResidual.lean": "dfaedf493470d5b1cb6f35e00f3c02dc3112afe6",
+        "irrational-name-v0/BodyDyadicReadback.lean": "a34b39ea2c2d21dd08f9de42c52b6012b286e8c8",
+        "irrational-name-v0/DyadicName.lean": "2ca6b2a10b75d1744de4bb6d533bc206a9a28a61",
+        "irrational-name-v0/CubeBracket.lean": "4165189e4b3660af75ff4dd6257c894e81ef95d0",
+        "irrational-name-v0/TaggedCube.lean": "75c6338b07c1fcec16b2685ad384e44f8734bad2",
+        "irrational-name-v0/Sqrt2Wire.lean": "e21718af019f6d4189a0fbf886e97771b8d0786f",
+        "irrational-name-v0/Sqrt2.mjs": "b3b8c77903710c8d9b512c3ca46bd9c4b4821d75",
+        "irrational-name-v0/EmitBodySqrt2.lean": "6bf8cdc23544b799d2a9bbb1508a138927b4f3ea",
+        "irrational-name-v0/EmitSqrt2.lean": "1b4fc629bcd135f8112bf43b5a529e91bf165a25",
+        "irrational-name-v0/README.md": "9384236dde98b985472f2686ebddaa9945c92e0f",
+        "irrational-name-v0/RationalRootAudit.lean": "3ad299afd0d941547ae68feb529a198030f6803f",
+        "irrational-name-v0/ResidualGuard.lean": "7e7e7618227cb32453d0eb24f5d08cace31b9c38",
+        "irrational-name-v0/TAGGED-CUBE.md": "c357d0bde2686e7b941b43e5c0a35e4219d9d575",
+        "irrational-name-v0/body-emitted.sqrt2": "dac34d45e4e85745c5fbd1afab475f9c309aef72"
+      }
+    },
+    {
+      "id": "checker",
+      "title": "Source-derived checker and trace-free division",
+      "status": "checked-and-tested",
+      "commit": "a9ff866682e2478409b14314541672e475f2911a",
+      "requires": [
+        "arithmetic",
+        "syntax"
+      ],
+      "files": [
+        "source-derived-division-v0/SourceDiv.lean",
+        "source-derived-division-v0/BodyDivTransport.lean",
+        "source-derived-division-v0/EmitChecker.lean",
+        "source-derived-division-v0/GeneratedChecker.mjs",
+        "source-derived-division-v0/Division.mjs",
+        "source-derived-division-v0/README.md",
+        "source-derived-division-v0/BodyArithmetic.lean",
+        "source-derived-division-v0/EmitBodyDivision.lean",
+        "source-derived-division-v0/body.div"
+      ],
+      "done": "One checked contract; lowerer, search reference, binary producer, proof-body transport, quotient-only evidence. Generated JS tested, not formally verified. Genuine checker generation from source and a bounded reference producer; no derivation of an efficient algorithm from the relation alone.",
+      "next": "Formalize a canonical byte decoder and connect it to the typed Nat contract, including its quotient-only mode. Keep external compiler correctness a separate result.",
+      "blobs": {
+        "source-derived-division-v0/SourceDiv.lean": "e15babf383e0f2f37a1c086997fee3fa344e8d08",
+        "source-derived-division-v0/BodyDivTransport.lean": "96cff2b4cbab26c0919b89476611ecdfb6c54589",
+        "source-derived-division-v0/EmitChecker.lean": "1f606d050d1c44924c4353ca201d2b3bb6c7cbb4",
+        "source-derived-division-v0/GeneratedChecker.mjs": "e664942b07de53c0b35158152dddea81bfac6b5e",
+        "source-derived-division-v0/Division.mjs": "2dd6b4c092890a8df689cba76047255bc2e3338c",
+        "source-derived-division-v0/README.md": "6d3d0f6fc9e3fbcb62d23645cac9fef714e3378e",
+        "source-derived-division-v0/BodyArithmetic.lean": "cd7c8ba88a0bee96a74af148aeeb2379cf6113a7",
+        "source-derived-division-v0/EmitBodyDivision.lean": "36500fc2e6178665e7ce491194c6bb76e60459db",
+        "source-derived-division-v0/body.div": "f12a43ed7e3f8a9db157837728e678212c389030"
+      }
+    },
+    {
+      "id": "analysis",
+      "title": "General real and complex analysis",
+      "status": "open",
+      "commit": "703580ada7e44fc703d6d1874f4bd6db6a1f2ce6",
+      "requires": [
+        "fractions",
+        "irrational"
+      ],
+      "files": [
+        "BREADTH-AND-BOUNDARY.md"
+      ],
+      "done": "Verified polynomial cases and selected algebra are building blocks only.",
+      "next": "After the joint Cauchy theorem, separately prove differentiation and the fundamental theorem under exact regularity hypotheses. Then name complex pairs, inversion, and analytic/path transport.",
+      "blobs": {
+        "BREADTH-AND-BOUNDARY.md": "bd7a1cdb011d1fbe359e4bd840cb173e27cf2a0b"
+      }
+    },
+    {
+      "id": "applications",
+      "title": "Number-theory application boundary",
+      "status": "open",
+      "commit": "703580ada7e44fc703d6d1874f4bd6db6a1f2ce6",
+      "requires": [
+        "arithmetic",
+        "checker",
+        "analysis"
+      ],
+      "files": [
+        "CanonicalArithmetic.lean",
+        "README.md"
+      ],
+      "done": "Exact LCM/factor primitives and local witness checkers are reusable; no public theorem coverage claimed here.",
+      "next": "Prove a transport to the actual signed LCM comparison, retaining sign/owner data; prove rather than assume uniform signed coverage. An ES certificate checker is not a proof every input has a witness.",
+      "blobs": {
+        "CanonicalArithmetic.lean": "51d381493e967fe7837408b02920f108cce12812",
+        "README.md": "940b0566d062d217642904021bc017f3911ef52b"
+      }
+    },
+    {
+      "id": "historical-foundations",
+      "title": "State, finite tensors and relational replay",
+      "status": "checked-scoped",
+      "commit": "82619ea5ce98c74dd91100875f4120cd2671c5d3",
+      "requires": [
+        "syntax"
+      ],
+      "files": [
+        "recovered-foundations-v0/ClockDivmod.lean",
+        "recovered-foundations-v0/FiniteTensor.lean",
+        "recovered-foundations-v0/MatrixCarry.lean",
+        "recovered-foundations-v0/README.md",
+        "recovered-foundations-v0/RelationalReplay.lean",
+        "recovered-foundations-v0/RobinsonArithmetic.lean",
+        "recovered-foundations-v0/SuccessorMultiplication.lean"
+      ],
+      "blobs": {
+        "recovered-foundations-v0/ClockDivmod.lean": "c9bc09b4a0c8526b0cc7b2c1fc4f72aad7e7f4bd",
+        "recovered-foundations-v0/FiniteTensor.lean": "0aa4a1d26e8679c2576352867476e31878a8b6b8",
+        "recovered-foundations-v0/MatrixCarry.lean": "29fe105183080e1002c19ad443f1a8629a5de1ce",
+        "recovered-foundations-v0/README.md": "def139578bd1aa8e0dd07482257c3388ac26181a",
+        "recovered-foundations-v0/RelationalReplay.lean": "37f48825fcd8bd8efef33cba092a00bbebb3a301",
+        "recovered-foundations-v0/RobinsonArithmetic.lean": "c716393053c6813feedd63acda2c658d553cb47c",
+        "recovered-foundations-v0/SuccessorMultiplication.lean": "ee0621d95245ac094c40efc709cea8a30904e9ce"
+      },
+      "done": "Six recovered standalone sources replayed in Lean: clocks, arithmetic interpretation, finite matrix carry, finite tensors, successor/multiplication, and relational replay.",
+      "next": "Establish transport to the shared package; recover the standalone positive ground Horn/Datalog model before making any import or unrestricted linear-logic claim."
+    }
+  ],
+  "release": "Public research checkpoint, not a tagged package or compatibility guarantee.",
+  "notAModuleGraph": true,
+  "coverage": {
+    "scope": "Every file in five pinned public package directories. Older source recovered from four public comments is indexed as a separate replay family. This is not an inventory of all historic math discussion.",
+    "pending": "Canonical co-importable package, binary transport, byte parser proof, broader analysis, uniform number-theory coverage.",
+    "validatedGitHubEntries": 77
+  },
+  "notes": [
+    "The root packages are historical leaf snapshots, often with identical prefixes and overlapping names. The requires graph orders concepts only.",
+    "Public and private research scopes are separate. The public index does not publish private sources or imply their theorem status."
+  ]
+}
