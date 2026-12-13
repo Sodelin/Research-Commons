@@ -6,3 +6,6 @@ import BinaryFamily.Sqrt2Transport
 
 import BinaryFamily.Agreement
 import BinaryFamily.RelationalPassing
+import BinaryFamily.GenerationBoundary
+import BinaryFamily.LocalArithmetic
+import BinaryFamily.LocalOrbit
