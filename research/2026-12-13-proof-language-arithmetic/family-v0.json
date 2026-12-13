@@ -324,14 +324,58 @@
       },
       "done": "Six recovered standalone sources replayed in Lean: clocks, arithmetic interpretation, finite matrix carry, finite tensors, successor/multiplication, and relational replay.",
       "next": "Establish transport to the shared package; recover the standalone positive ground Horn/Datalog model before making any import or unrestricted linear-logic claim."
+    },
+    {
+      "id": "binary-core",
+      "title": "Jointly importable binary arithmetic core",
+      "status": "checked-and-tested",
+      "commit": "f9005944dacef08b4b850fd410045e123cfc60ff",
+      "requires": [
+        "arithmetic",
+        "checker"
+      ],
+      "files": [
+        "binary-core-v0/lean-toolchain",
+        "binary-core-v0/lakefile.toml",
+        "binary-core-v0/BinaryFamily/Body.lean",
+        "binary-core-v0/BinaryFamily/Binary.lean",
+        "binary-core-v0/BinaryFamily/Contract.lean",
+        "binary-core-v0/BinaryFamily/Transport.lean",
+        "binary-core-v0/BinaryFamily.lean",
+        "binary-core-v0/BinaryFamily/Smoke.lean",
+        "binary-core-v0/BinaryFamily/ByteWire.lean",
+        "binary-core-v0/Emit.lean",
+        "binary-core-v0/check.mjs",
+        "binary-core-v0/.gitignore",
+        "binary-core-v0/example.bits",
+        "binary-core-v0/README.md"
+      ],
+      "blobs": {
+        "binary-core-v0/lean-toolchain": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+        "binary-core-v0/lakefile.toml": "f9b2543549117da0c1ca0b14a32e09270a59f1bd",
+        "binary-core-v0/BinaryFamily/Body.lean": "cd7c8ba88a0bee96a74af148aeeb2379cf6113a7",
+        "binary-core-v0/BinaryFamily/Binary.lean": "d99518022beb927377fdc461e1a4dc6b2b09f93a",
+        "binary-core-v0/BinaryFamily/Contract.lean": "e15babf383e0f2f37a1c086997fee3fa344e8d08",
+        "binary-core-v0/BinaryFamily/Transport.lean": "b00b5de7af57d999aa6354166b5aae0f796c2456",
+        "binary-core-v0/BinaryFamily.lean": "51e97e9c3f5335f7ad9431802b8e5fe8389907fa",
+        "binary-core-v0/BinaryFamily/Smoke.lean": "0cf6c370340dfb958e908fa617b739f9d557bd95",
+        "binary-core-v0/BinaryFamily/ByteWire.lean": "c9b45800428a80f71f6ffa4afb5dc45d2ace073e",
+        "binary-core-v0/Emit.lean": "de5c3640c33987148f4edda3bdc5a054a0a5ed70",
+        "binary-core-v0/check.mjs": "eaa7a845f04ce8639f0c97e7fc8c697685d3d393",
+        "binary-core-v0/.gitignore": "f37f97701bcf6cc1a5bb72f1c8dba856aa164916",
+        "binary-core-v0/example.bits": "6ee4a2e38ff80d4189160c15a00d4eac77904dc4",
+        "binary-core-v0/README.md": "4dadce837929d5dd671708843d3f8e8c0367aad6"
+      },
+      "done": "Actual Lake package, unary/Binary bijection, preserved add/mul, canonical bit tokens over UInt8, and a binary division-certificate replay.",
+      "next": "Move mesh and √2 modules onto the same core; define a packed byte framing, then prove direct binary comparison, subtraction, division, and a separate proof-term wire."
     }
   ],
-  "release": "Public research checkpoint, not a tagged package or compatibility guarantee.",
+  "release": "Public family index and first tested Lake core; not a tagged GitHub Release or a compatibility guarantee.",
   "notAModuleGraph": true,
   "coverage": {
-    "scope": "Every file in five pinned public package directories. Older source recovered from four public comments is indexed as a separate replay family. This is not an inventory of all historic math discussion.",
+    "scope": "All entries in six pinned public package subtrees, including the first shared binary package; historic discussion completeness is not claimed.",
     "pending": "Canonical co-importable package, binary transport, byte parser proof, broader analysis, uniform number-theory coverage.",
-    "validatedGitHubEntries": 77
+    "validatedGitHubEntries": 91
   },
   "notes": [
     "The root packages are historical leaf snapshots, often with identical prefixes and overlapping names. The requires graph orders concepts only.",

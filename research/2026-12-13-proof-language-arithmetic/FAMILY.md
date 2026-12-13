@@ -1,6 +1,6 @@
 # Proof Language Family v0
 
-**Public research checkpoint, 2026-12-13.** Find the strongest checked source for each part of the language here. [Machine-readable inventory](family-v0.json) records immutable commit pins, paths, dependencies, and what is missing. This is not a GitHub Release, shared Lake package, or compatibility promise.
+**Public research checkpoint, 2026-12-13.** Find the strongest checked source for each part of the language here. [Machine-readable inventory](family-v0.json) records immutable commit pins, paths, dependencies, and what is missing. This is not a GitHub Release or compatibility promise. The [first shared binary core](binary-core-v0/README.md) now builds as a Lake package; the rest of the family has not yet migrated.
 
 | Lane | Checked now | What would count as the next result |
 |---|---|---|
@@ -13,8 +13,8 @@
 
 ## Where to build first
 
-1. **One importable core.** The published Body files are standalone snapshots and duplicate names: do not simply import all of them together. The exact shared prefix runs through `FreeProofAction`, `GaneaSuffixComparison`, `ProofBodyArithmetic`, and branches into fractions and the larger factorization/LCM snapshots. Extract it, import it from two existing branches in a single file, and replay the current arithmetic, proof-body mesh and division examples before calling the family a package.
-2. **A binary model that preserves results.** Keep the unary implementation as a reference, prove the correspondence, then measure the two models. The first benchmark is quotient-only checking versus recomputing division; do not assume faster runtime from having fewer proof rules.
+1. **Migrate onto one importable core.** [binary-core-v0](binary-core-v0/README.md) compiles Body, Binary, the division contract, and transport together. Migrate the mesh and irrational branches next while preserving their exact outputs. Historical files remain standalone snapshots with duplicate names.
+2. **Pack the verified binary model and extend it.** Unary and binary now agree on addition and multiplication, and decoded division evidence agrees with the contract. The current wire spells canonical bits as ASCII. Add packed framing and direct binary comparison, subtraction and division, then measure quotient-only checking versus recomputation. A wire for complete proof terms remains separate.
 3. **A real convergence theorem, not another polynomial demo.** Finish a common signed/rational field interface (especially inversion), define equality of names and approximation moduli, then prove the joint partition theorem above. Complex pairs come before analytic continuation. This is parallel to implementation, not a reason to stop using the finite certificates.
 
 ## Read and replay
