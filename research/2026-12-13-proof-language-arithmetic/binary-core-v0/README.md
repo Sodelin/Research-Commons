@@ -15,9 +15,11 @@ lake build
 lake env lean --run Emit.lean | node check.mjs
 ```
 
+Both the mesh and √2 Body emitters now build inside this package; see the [migration and byte-identical replay receipt](MIGRATION.md).
+
 ## Build order
 
-1. Plan the migration of the mesh and irrational modules to this shared import; preserve their existing checked emissions and avoid copying the Body definition again.
+1. The mesh and √2 Body emitters now share the import. Migrate the remaining analysis proofs separately, retaining scope and replay.
 2. Add a packed canonical byte format and prove its parser/serializer pair. No reinterpretation of an unchecked host integer cast.
 3. Add direct binary comparison/subtraction and a binary-internal division algorithm with the same verified contract. The current division replay decodes binary into the unbounded natural specification.
 4. Keep number encoding distinct from the later format for proof terms, typing rules, and certificates themselves.
