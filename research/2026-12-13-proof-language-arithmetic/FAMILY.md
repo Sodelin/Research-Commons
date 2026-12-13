@@ -13,7 +13,7 @@
 
 ## Where to build first
 
-1. **Migrate onto one importable core.** [binary-core-v0](binary-core-v0/README.md) compiles Body, Binary, the division contract, and transport together. Migrate the mesh and irrational branches next while preserving their exact outputs. Historical files remain standalone snapshots with duplicate names.
+1. **Migrate onto one importable core.** [binary-core-v0](binary-core-v0/README.md) compiles Body, Binary, the division contract, and transport together. The mesh and √2 Body emitters now share that core and pass [byte-identical migration replay](binary-core-v0/MIGRATION.md). Migrate the remaining analytic branch modules separately. Historical files remain standalone snapshots with duplicate names.
 2. **Pack the verified binary model and extend it.** Unary and binary now agree on addition and multiplication, and decoded division evidence agrees with the contract. The current wire spells canonical bits as ASCII. Add packed framing and direct binary comparison, subtraction and division, then measure quotient-only checking versus recomputation. A wire for complete proof terms remains separate.
 3. **A real convergence theorem, not another polynomial demo.** Finish a common signed/rational field interface (especially inversion), define equality of names and approximation moduli, then prove the joint partition theorem above. Complex pairs come before analytic continuation. This is parallel to implementation, not a reason to stop using the finite certificates.
 

@@ -329,7 +329,7 @@
       "id": "binary-core",
       "title": "Jointly importable binary arithmetic core",
       "status": "checked-and-tested",
-      "commit": "f9005944dacef08b4b850fd410045e123cfc60ff",
+      "commit": "380c1bf541a814b53300ad42d75fe8e21bb487cb",
       "requires": [
         "arithmetic",
         "checker"
@@ -348,7 +348,17 @@
         "binary-core-v0/check.mjs",
         "binary-core-v0/.gitignore",
         "binary-core-v0/example.bits",
-        "binary-core-v0/README.md"
+        "binary-core-v0/README.md",
+        "binary-core-v0/BinaryFamily/Prefix.lean",
+        "binary-core-v0/BinaryFamily/MeshBody.lean",
+        "binary-core-v0/BinaryFamily/MeshWire.lean",
+        "binary-core-v0/BinaryFamily/MeshTransport.lean",
+        "binary-core-v0/BinaryFamily/Sqrt2Body.lean",
+        "binary-core-v0/BinaryFamily/Sqrt2Wire.lean",
+        "binary-core-v0/BinaryFamily/Sqrt2Transport.lean",
+        "binary-core-v0/EmitMesh.lean",
+        "binary-core-v0/EmitRoot.lean",
+        "binary-core-v0/MIGRATION.md"
       ],
       "blobs": {
         "binary-core-v0/lean-toolchain": "7aca1d8a939cc24c413eddd793671cdce7070b74",
@@ -357,17 +367,27 @@
         "binary-core-v0/BinaryFamily/Binary.lean": "d99518022beb927377fdc461e1a4dc6b2b09f93a",
         "binary-core-v0/BinaryFamily/Contract.lean": "e15babf383e0f2f37a1c086997fee3fa344e8d08",
         "binary-core-v0/BinaryFamily/Transport.lean": "b00b5de7af57d999aa6354166b5aae0f796c2456",
-        "binary-core-v0/BinaryFamily.lean": "51e97e9c3f5335f7ad9431802b8e5fe8389907fa",
+        "binary-core-v0/BinaryFamily.lean": "eac200d71f3021a1a7765d9daf8d76cede3f980d",
         "binary-core-v0/BinaryFamily/Smoke.lean": "0cf6c370340dfb958e908fa617b739f9d557bd95",
         "binary-core-v0/BinaryFamily/ByteWire.lean": "c9b45800428a80f71f6ffa4afb5dc45d2ace073e",
         "binary-core-v0/Emit.lean": "de5c3640c33987148f4edda3bdc5a054a0a5ed70",
         "binary-core-v0/check.mjs": "eaa7a845f04ce8639f0c97e7fc8c697685d3d393",
         "binary-core-v0/.gitignore": "f37f97701bcf6cc1a5bb72f1c8dba856aa164916",
         "binary-core-v0/example.bits": "6ee4a2e38ff80d4189160c15a00d4eac77904dc4",
-        "binary-core-v0/README.md": "4dadce837929d5dd671708843d3f8e8c0367aad6"
+        "binary-core-v0/README.md": "58c6110df5fa801f1d007f815ba4274483ee82b5",
+        "binary-core-v0/BinaryFamily/Prefix.lean": "02fdcd98d6b1bdba8d1440e12f41f0a4875932b4",
+        "binary-core-v0/BinaryFamily/MeshBody.lean": "ea7483e17bf1955b971d73be26b556738808ad45",
+        "binary-core-v0/BinaryFamily/MeshWire.lean": "eba2781893c1b2dec907e3f997cd0868069e3b63",
+        "binary-core-v0/BinaryFamily/MeshTransport.lean": "c98c9d0be47f0d9b23b74f473311aedb22680c54",
+        "binary-core-v0/BinaryFamily/Sqrt2Body.lean": "2b1becab158e26e89857de3f0468e666ef2fa58d",
+        "binary-core-v0/BinaryFamily/Sqrt2Wire.lean": "e21718af019f6d4189a0fbf886e97771b8d0786f",
+        "binary-core-v0/BinaryFamily/Sqrt2Transport.lean": "f6146f7a63a0dfb882ca1a3d9f313e6b56814e59",
+        "binary-core-v0/EmitMesh.lean": "f77b7c20d924667fff9c9a10b929be91fa0e1fb0",
+        "binary-core-v0/EmitRoot.lean": "f1fc44aae78ad997646c84539cc7c8b510208b42",
+        "binary-core-v0/MIGRATION.md": "10188ef9e97839332ac11a0b0795108581e9ca87"
       },
-      "done": "Actual Lake package, unary/Binary bijection, preserved add/mul, canonical bit tokens over UInt8, and a binary division-certificate replay.",
-      "next": "Move mesh and √2 modules onto the same core; define a packed byte framing, then prove direct binary comparison, subtraction, division, and a separate proof-term wire."
+      "done": "Actual shared Lake package: unary/Binary bijection; preserved add/mul; canonical ASCII bit tokens; division, mesh, and dyadic-body paths use one core. The migrated mesh and dyadic outputs match their prior bytes and pass independent checkers.",
+      "next": "Migrate remaining tagged analysis modules separately; define and verify a densely packed byte framing; implement direct binary compare/sub/div; then distinguish full proof-term encoding."
     }
   ],
   "release": "Public family index and first tested Lake core; not a tagged GitHub Release or a compatibility guarantee.",
@@ -375,7 +395,7 @@
   "coverage": {
     "scope": "All entries in six pinned public package subtrees, including the first shared binary package; historic discussion completeness is not claimed.",
     "pending": "Canonical co-importable package, binary transport, byte parser proof, broader analysis, uniform number-theory coverage.",
-    "validatedGitHubEntries": 91
+    "validatedGitHubEntries": 101
   },
   "notes": [
     "The root packages are historical leaf snapshots, often with identical prefixes and overlapping names. The requires graph orders concepts only.",
