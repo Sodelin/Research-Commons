@@ -1,0 +1,331 @@
+import Init
+
+namespace FreeProofAction
+
+/-- Atomic normal proof bodies in the context x:A, f:A→A.
+    The permitted heads are x and one application of f to a body. -/
+inductive Body where
+  | x : Body
+  | app (t : Body) : Body
+
+def interpret {A : Type} (f : A → A) (v : A) : Body → A
+  | .x => v
+  | .app t => f (interpret f v t)
+
+def splice : Body → Body → Body
+  | .x, v => v
+  | .app u, v => .app (splice u v)
+
+def substituteArrow : Body → Body → Body
+  | .x, _ => .x
+  | .app u, v => splice v (substituteArrow u v)
+
+theorem interpret_splice {A : Type} (f : A → A) (x : A) (u v : Body) :
+    interpret f x (splice u v) = interpret f (interpret f x v) u := by
+  induction u with
+  | x => rfl
+  | app t ih => exact congrArg f ih
+
+theorem interpret_substitute {A : Type} (f : A → A) (x : A) (u v : Body) :
+    interpret f x (substituteArrow u v) =
+    interpret (fun y => interpret f y v) x u := by
+  induction u with
+  | x => rfl
+  | app t ih =>
+    change interpret f x (splice v (substituteArrow t v)) =
+      interpret f (interpret (fun y => interpret f y v) x t) v
+    rw [interpret_splice,ih]
+
+theorem self_interpret (u : Body) : interpret Body.app Body.x u = u := by
+  induction u with
+  | x => rfl
+  | app t ih => exact congrArg Body.app ih
+
+theorem observe_iff_equal (u v : Body) :
+    (∀ (A : Type) (f : A → A) (x : A), interpret f x u = interpret f x v) ↔ u=v := by
+  constructor
+  · intro h
+    have hh := h Body Body.app Body.x
+    rw [self_interpret,self_interpret] at hh
+    exact hh
+  · intro h
+    subst v
+    intro A f x
+    rfl
+
+theorem splice_assoc (u v w : Body) : splice (splice u v) w = splice u (splice v w) := by
+  induction u with
+  | x => rfl
+  | app t ih => exact congrArg Body.app ih
+
+theorem interpret_congr {A : Type} {f g : A → A} (h : ∀ y, f y=g y)
+    (x : A) (u : Body) : interpret f x u=interpret g x u := by
+  induction u with
+  | x => rfl
+  | app t ih =>
+    change f (interpret f x t) = g (interpret g x t)
+    rw [ih,h]
+
+theorem substitute_assoc (u v w : Body) :
+    substituteArrow (substituteArrow u v) w =
+    substituteArrow u (substituteArrow v w) := by
+  apply (observe_iff_equal _ _).mp
+  intro A f x
+  rw [interpret_substitute,interpret_substitute,interpret_substitute]
+  apply interpret_congr
+  intro y
+  exact (interpret_substitute f y v w).symm
+
+#print axioms interpret_splice
+#print axioms interpret_substitute
+#print axioms observe_iff_equal
+#print axioms splice_assoc
+#print axioms substitute_assoc
+
+def unit : Body := .app .x
+def double : Body := .app unit
+
+def FactorsInto (u v : Body) : Prop := ∃ k, substituteArrow u k=v
+def Irreducible (v : Body) : Prop :=
+  v≠.x ∧ v≠unit ∧ ∀ u, FactorsInto u v → u=unit ∨ u=v
+
+theorem splice_zero_right (a : Body) : splice a .x = a := by
+  induction a with
+  | x => rfl
+  | app a ih => exact congrArg Body.app ih
+
+theorem mul_zero_right (a : Body) : substituteArrow a .x = .x := by
+  induction a with
+  | x => rfl
+  | app a ih => exact ih
+
+theorem mul_unit_right (a : Body) : substituteArrow a unit = a := by
+  induction a with
+  | x => rfl
+  | app a ih => exact congrArg Body.app ih
+
+theorem splice_ne_x {b : Body} (a : Body) (hb : b≠.x) : splice a b≠.x := by
+  cases a with
+  | x => exact hb
+  | app a => intro h; cases h
+
+theorem applied_product_ne_x (a v : Body) (hv : v≠.x) :
+    substituteArrow (.app a) v≠.x := by
+  cases v with
+  | x => exact False.elim (hv rfl)
+  | app v => intro h; cases h
+
+theorem double_irreducible : Irreducible double := by
+  unfold Irreducible
+  constructor
+  · intro h
+    cases h
+  constructor
+  · intro h
+    cases h
+  intro u hu
+  obtain ⟨k,h⟩ := hu
+  cases k with
+  | x =>
+    rw [mul_zero_right] at h
+    cases h
+  | app k =>
+    cases k with
+    | x => exact Or.inr ((mul_unit_right u).symm.trans h)
+    | app k =>
+      cases u with
+      | x => cases h
+      | app u =>
+        cases u with
+        | x => exact Or.inl rfl
+        | app u =>
+          have hh : .app (.app (splice k (substituteArrow (.app u) (.app (.app k))))) =
+              Body.app (Body.app Body.x) := h
+          have hc : splice k (substituteArrow (.app u) (.app (.app k)))=Body.x :=
+            Body.app.inj (Body.app.inj hh)
+          exact False.elim (splice_ne_x k (applied_product_ne_x u _ (fun h => by cases h)) hc)
+
+#print axioms double_irreducible
+end FreeProofAction
+namespace ProofTerms
+
+/-- A term specifies what to do with any arrow and an input. No natural
+    numbers are used in the object signature or in the operations below. -/
+abbrev Program := (A : Type) → (A → A) → A → A
+
+def zero : Program := fun _ _ x => x
+def one : Program := fun _ f x => f x
+def two : Program := fun _ f x => f (f x)
+def three : Program := fun _ f x => f (f (f x))
+
+def add (u v : Program) : Program := fun A f x => u A f (v A f x)
+def mul (u v : Program) : Program := fun A f x => u A (v A f) x
+
+def Same (u v : Program) : Prop := ∀ A f x, u A f x = v A f x
+
+theorem one_add_two : Same (add one two) three := fun _ _ _ => rfl
+theorem two_times_three (A : Type) (f : A → A) (x : A) :
+    mul two three A f x = f (f (f (f (f (f x))))) := rfl
+
+theorem add_zero_left (u : Program) : Same (add zero u) u := fun _ _ _ => rfl
+theorem add_zero_right (u : Program) : Same (add u zero) u := fun _ _ _ => rfl
+theorem add_assoc (u v w : Program) : Same (add (add u v) w) (add u (add v w)) :=
+  fun _ _ _ => rfl
+theorem mul_one_left (u : Program) : Same (mul one u) u := fun _ _ _ => rfl
+theorem mul_one_right (u : Program) : Same (mul u one) u := fun _ _ _ => rfl
+theorem mul_assoc (u v w : Program) : Same (mul (mul u v) w) (mul u (mul v w)) :=
+  fun _ _ _ => rfl
+theorem mul_add_left (u v w : Program) : Same (mul (add u v) w) (add (mul u w) (mul v w)) :=
+  fun _ _ _ => rfl
+
+/-- A separation test is a metatheoretic use of Bool, not part of Program. -/
+theorem zero_ne_one : ¬ Same zero one := by
+  intro h
+  have hh := h Bool Bool.not false
+  exact Bool.noConfusion hh
+
+#print axioms one_add_two
+#print axioms two_times_three
+#print axioms add_assoc
+#print axioms mul_assoc
+#print axioms mul_add_left
+#print axioms zero_ne_one
+end ProofTerms
+
+namespace ActionClassification
+open ProofTerms FreeProofAction
+
+/-- Changing the carrier along any map commuting with the chosen action
+    does not change the program's instruction. No syntax occurs in this test. -/
+def Uniform (u : Program) : Prop :=
+  ∀ (A B : Type) (f : A → A) (g : B → B) (h : A → B),
+    (∀ x, h (f x) = g (h x)) → ∀ x, h (u A f x) = u B g (h x)
+
+def readback (u : Program) : Body := u Body Body.app Body.x
+def enact (t : Body) : Program := fun _ f x => interpret f x t
+
+theorem enact_uniform (t : Body) : Uniform (enact t) := by
+  intro A B f g h commute x
+  induction t with
+  | x => rfl
+  | app t ih =>
+    change h (f (interpret f x t)) = g (interpret g (h x) t)
+    exact (commute _).trans (congrArg g ih)
+
+theorem readback_enact (t : Body) : readback (enact t) = t :=
+  self_interpret t
+
+theorem uniform_readback (u : Program) (hu : Uniform u) :
+    Same (enact (readback u)) u := by
+  intro A f x
+  exact hu Body A Body.app f (interpret f x) (fun _ => rfl) Body.x
+
+theorem exact_uniformity (u : Program) :
+    Uniform u ↔ ∃ t : Body, Same (enact t) u := by
+  constructor
+  · intro hu
+    exact ⟨readback u,uniform_readback u hu⟩
+  · rintro ⟨t,ht⟩ A B f g h commute x
+    rw [←ht A f x,←ht B g (h x)]
+    exact enact_uniform t A B f g h commute x
+
+theorem unique_encoding (t v : Body) (h : Same (enact t) (enact v)) : t=v :=
+  (readback_enact t).symm.trans ((h Body Body.app Body.x).trans (readback_enact v))
+
+theorem uniform_add {u v : Program} (hu : Uniform u) (hv : Uniform v) :
+    Uniform (ProofTerms.add u v) := by
+  intro A B f g h commute x
+  change h (u A f (v A f x)) = u B g (v B g (h x))
+  exact (hu A B f g h commute _).trans (congrArg (u B g) (hv A B f g h commute x))
+
+theorem uniform_mul {u v : Program} (hu : Uniform u) (hv : Uniform v) :
+    Uniform (ProofTerms.mul u v) := by
+  intro A B f g h commute x
+  exact hu A B (v A f) (v B g) h (hv A B f g h commute) x
+
+#print axioms exact_uniformity
+#print axioms unique_encoding
+#print axioms uniform_add
+#print axioms uniform_mul
+end ActionClassification
+
+namespace DeductionUniformity
+open ProofTerms ActionClassification
+inductive Ty where
+  | atom
+  | arr (s t : Ty)
+open Ty
+infixr:60 " ~> " => Ty.arr
+
+/-- Closed deduction trees for the implicational combinators.
+    This is a proof calculus, not a theory of strings or concatenation. -/
+inductive Derivation : Ty → Type where
+  | I (s : Ty) : Derivation (s ~> s)
+  | K (s t : Ty) : Derivation (s ~> t ~> s)
+  | S (s t u : Ty) : Derivation ((s ~> t ~> u) ~> (s ~> t) ~> s ~> u)
+  | app {s t : Ty} : Derivation (s ~> t) → Derivation s → Derivation t
+
+def Val (A : Type) : Ty → Type
+  | .atom => A
+  | .arr s t => Val A s → Val A t
+
+def run (A : Type) {s : Ty} : Derivation s → Val A s
+  | .I _ => fun x => x
+  | .K _ _ => fun x _ => x
+  | .S _ _ _ => fun f g x => f x (g x)
+  | .app f x => run A f (run A x)
+
+def Related {A B : Type} (R : A → B → Prop) :
+    (s : Ty) → Val A s → Val B s → Prop
+  | .atom, l, r => R l r
+  | .arr s t, f, g =>
+    ∀ l r, Related R s l r → Related R t (f l) (g r)
+
+theorem deduction_respects_relation {A B : Type} (R : A → B → Prop)
+    {s : Ty} (d : Derivation s) : Related R s (run A d) (run B d) := by
+  induction d with
+  | I s =>
+    change ∀ l r, Related R s l r → Related R s l r
+    intro l r h
+    exact h
+  | K s t =>
+    change ∀ l r, Related R s l r → ∀ x y, Related R t x y → Related R s l r
+    intro l r h x y _
+    exact h
+  | S s t u =>
+    change ∀ f f', Related R (s ~> t ~> u) f f' →
+      ∀ g g', Related R (s ~> t) g g' →
+      ∀ x x', Related R s x x' → Related R u (f x (g x)) (f' x' (g' x'))
+    intro f f' hf g g' hg x x' hx
+    exact hf x x' hx (g x) (g' x') (hg x x' hx)
+  | app f x hf hx =>
+    exact hf _ _ hx
+
+def numberProgram (d : Derivation ((atom ~> atom) ~> atom ~> atom)) :
+    Program := fun A => run A d
+
+theorem uniform_from_deduction (d : Derivation ((atom ~> atom) ~> atom ~> atom)) :
+    Uniform (numberProgram d) := by
+  intro A B f g h commute x
+  let R : A → B → Prop := fun a b => h a = b
+  have hf : Related R (atom ~> atom) f g := by
+    intro a b E
+    change h a = b at E
+    change h (f a) = g b
+    rw [←E]
+    exact commute _
+  exact deduction_respects_relation R d f g hf x (h x) rfl
+
+theorem deduction_extracts_unique_body
+    (d : Derivation ((atom ~> atom) ~> atom ~> atom)) :
+    ∃ t : FreeProofAction.Body, Same (enact t) (numberProgram d) ∧
+      ∀ v, Same (enact v) (numberProgram d) → v=t := by
+  have h := uniform_readback _ (uniform_from_deduction d)
+  refine ⟨readback (numberProgram d),h,?_⟩
+  intro v hv
+  exact unique_encoding _ _ (fun A f x => (hv A f x).trans (h A f x).symm)
+
+#print axioms deduction_respects_relation
+#print axioms uniform_from_deduction
+#print axioms deduction_extracts_unique_body
+end DeductionUniformity
