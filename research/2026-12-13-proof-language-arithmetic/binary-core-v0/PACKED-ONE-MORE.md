@@ -1,0 +1,7 @@
+# Packed one-more certificate
+
+Use a pair of shapes instead of writing a subtraction into a certificate. The base pair is the empty binary value and its one-step neighbor. A round prepends the next odd digit to the all-ones shape and doubles the neighbor with the even constructor. Exact adjacency is checked by structural increment. The conventional arithmetic adapter shows that the used shape, advanced once, equals 2 raised to the plan length. No subtraction is needed even in that statement, and neither exponent nor natural-number readback is used by the verifier.
+
+The certificate for this result is just the binary candidate, with the expected round shape supplied. The checker consumes a constructor per round and rejects a wrong bit or length. It derives the neighbor with structural increment instead of carrying a second field. It never constructs the unary passing body. The port also checks the one-step summary law under an explicit associative composition interface, but does not assert that arbitrary program behavior can be verified using only a count.
+
+Joint package: stock Lean 4.19.0, exit 0, 24 build steps. Native samples: a 128-round candidate accepts, the 127-bit candidate under the same 128-round plan rejects. Source SHA-256 357d59195e1890337f0a71c5b956d7ca684e12242730156b3e8121e6b6dd02d1. No custom axioms, Choice or sorry. The checker and its correctness proof use finite recursion; no claim about eliminating recursion or compressing general unary execution traces.
