@@ -3,3 +3,6 @@ import BinaryFamily.Smoke
 import BinaryFamily.ByteWire
 import BinaryFamily.MeshTransport
 import BinaryFamily.Sqrt2Transport
+
+import BinaryFamily.Agreement
+import BinaryFamily.RelationalPassing
