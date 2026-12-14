@@ -193,3 +193,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Named-endpoint additivity](NAMED-INTEGRAL-ADDITION.md): rational restriction, exact zero at equal limits, sign reversal, and ordered three-endpoint composition without synchronized samples.
 
 - [Width cancellation and axiom-free named addition](INTEGRAL-WIDTH-CANCELLATION.md): positive named widths determine unique normalized rates without a quotient primitive.
+
+- [Named secant convergence](NAMED-SECANT-CONVERGENCE.md): fixed windows, convergence along shrinking paths, and a full supplied-Cauchy cut construction with no printed axioms.
