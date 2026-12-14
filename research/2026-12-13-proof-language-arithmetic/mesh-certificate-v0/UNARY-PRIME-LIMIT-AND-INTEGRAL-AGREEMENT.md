@@ -1,0 +1,9 @@
+# Unary primality limit and agreement of integral constructions
+
+Lean 4.19.0 commit 6caaee842e94: all six source hashes matched contributor receipts, all six independent replays exited zero, and 37 printed axiom probes were clear. Native Lean rules and hypotheses are not removed by this audit.
+
+- **PrimeOrbit and PrimeFinite.** For every finite deterministic unary observer and every cutoff, there are a prime and a proper multiple of that prime beyond the cutoff with identical state. Any Boolean readout must therefore misclassify some input after any chosen warm-up. This separates general primality from fixed-divisor cycling. The proof does not apply to binary encoding or a machine with growing memory.
+- **FixedBox and FreeReflection.** One positive-width finite grid with one reading and uniformly bounded variation under retagging bounds the graph on the window. Thus independent endpoint bounds are unnecessary for positive-width supplied Cauchy pieces. For arbitrary finite positive-width trees, existence of a supplied cut on unaligned reads is equivalent to the per-leaf condition and to existence for aligned reads. Global finite signed step corrections preserve existence, not the value when the correction changes. A singleton can be Cauchy without a bound.
+- **MeshIntrinsic and MeshEndpoint.** The two strict cut tests for actual straight-segment mesh sums agree coordinatewise with the intrinsic gauge tests under the stated Bar and dense uniform sampling conditions. On a positive-length rational parameter interval the same cuts give the completed accumulation at any name agreeing with its rational endpoint. This compares represented values, not literal equality of different representations. General curved contours and holomorphic theorems are separate.
+
+The audit distinguishes existence, agreement and the computational limitation; none is inferred from a finite example.

@@ -259,3 +259,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Joint divisibility, segment calculus, and piecewise meshes](JOINT-DIVISIBILITY-SEGMENT-AND-PIECEWISE-MESH.md): minimal joint cycle, exact oriented segment reduction, and integrability criteria for independent seam-aligned grids.
 
 - [Marked-cycle minimization, straight-segment convergence, and unaligned meshes](MARKED-CYCLE-AND-UNALIGNED-MESH.md)
+
+- [Unary primality limit and agreement of integral constructions](UNARY-PRIME-LIMIT-AND-INTEGRAL-AGREEMENT.md)
