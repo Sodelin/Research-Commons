@@ -151,3 +151,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Proof guide and 305-file replay inventory](../proof-guide/README.md): exact pinned scope, source search and replay, with first explicit-term, axiom, and premise reductions.
 
 - [Static bracket readings](STATIC-READOUT.md): axiom-free finite comparison of independent rational readouts; separation from real completion and actual infinitesimals.
+
+- [Relation-only proof and arithmetic interpretation](RELATION-AND-NOTATION.md): a symbol-free-of-arithmetic bracket kernel, checked obstruction, explicit numerical adapter and expanded instance audit.
