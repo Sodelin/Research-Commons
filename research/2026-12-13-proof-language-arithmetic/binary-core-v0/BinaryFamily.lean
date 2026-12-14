@@ -22,3 +22,4 @@ import BinaryFamily.SymmetryPlane
 import BinaryFamily.ClockShapeMatch
 import BinaryFamily.TacticLesson
 import BinaryFamily.Perplex
+import BinaryFamily.CauchyBridge
