@@ -179,3 +179,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Adjacent-window addition](WINDOW-ADDITION.md): exact sampler-free joins at every permitted precision and the conditional whole-window lower-cut addition theorem.
 
 - [Rational-window integral](RATIONAL-WINDOW-INTEGRAL.md): supply, exact precision cutoff, full cut and two-sided adjacent-window addition from interior existence and a Lipschitz bound.
+
+- [Constructed affine density](CONSTRUCTED-AFFINE-DENSITY.md): the defining equation supplies all readings and the optimal Lipschitz constant; no separate density premise for cut or addition.
