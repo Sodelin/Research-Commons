@@ -339,3 +339,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Composable receipts and exact search reductions](./COMPOSABLE-RECEIPTS-AND-EXACT-SEARCH-REDUCTIONS.md): series and parallel receipt congruence, sorted angular pruning, and live threshold-state compression (2026-12-14).
 
 - [Shared tags and verified preprocessing](SHARED-TAGS-AND-VERIFIED-PREPROCESSING.md): exact same-domain criterion and counterexample for relational integrals, verified turn sort and lookup from unsorted coordinates, and reflected threshold cache. [Lean replay receipt](SHARED-TAGS-AND-VERIFIED-PREPROCESSING-RECEIPT.md).
+
+- [Local-limit repair and bounded reuse](LOCAL-LIMIT-REPAIR-AND-BOUNDED-REUSE.md): preserves integrals while repairing common tags, bounds turn-search classification and extraction, and verifies recursive threshold caching. [Lean replay receipt](LOCAL-LIMIT-REPAIR-AND-BOUNDED-REUSE-RECEIPT.md).
