@@ -141,3 +141,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Compare disk meshes without a disk-area witness](CROSS-GRID-AREA.md): Lean derives a directed error bound from pairwise cross containment and shows why small individual gaps alone do not suffice.
 
 - [Circle mesh independence without disk area](CIRCLE-MESH-INDEPENDENCE.md): six-lane hand proof of circumference by arbitrary inscribed refinements, including a quadratic precision schedule and rounding counterexample; separate checked examples do not certify the global theorem.
+
+- [From local bounds to analysis](LOCAL-BOUNDS-TO-ANALYSIS.md): hand-proved common-refinement criterion for metric length, accumulation, and the local fundamental-theorem step. Separates finite compatibility, narrowing, and real interpretation.
