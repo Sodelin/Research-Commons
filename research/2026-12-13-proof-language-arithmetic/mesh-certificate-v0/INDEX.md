@@ -149,3 +149,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Arithmetic to both FTC directions](ARITHMETIC-TO-FTC.md): six lanes, native finite tagged additivity and weighted residual telescope; hand bridges, exact missing hypotheses, and new arithmetic and topology questions are separately scoped.
 
 - [Proof guide and 305-file replay inventory](../proof-guide/README.md): exact pinned scope, source search and replay, with first explicit-term, axiom, and premise reductions.
+
+- [Static bracket readings](STATIC-READOUT.md): axiom-free finite comparison of independent rational readouts; separation from real completion and actual infinitesimals.

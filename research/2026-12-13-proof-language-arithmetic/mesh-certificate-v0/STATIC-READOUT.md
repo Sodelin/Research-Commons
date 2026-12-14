@@ -1,0 +1,11 @@
+# Static brackets, independently chosen
+
+For rational bands [l,u]/q and [L,U]/Q with positive stocks q and Q, compatibility is two crossed inequalities. After clearing the stocks, the difference between lower readings in either direction is at most the width of the opposite bracket, measured on the same clearance. Conversely the paired directed bounds imply the crossed inequalities, by cancellation. Lean verifies both directions with no reported axioms. Two separate selectors may query different indices, use different stocks, or produce brackets that are not nested. No time, traversal, limit, or synchronized choice is supplied to the finite theorem.
+
+The root file quantifies over signed integer endpoints and even proves its cleared identities without assuming positive stocks. Positivity is required for rational interpretation, not as a discarded assumption about rationals. If each chosen bracket has width at most ε in rational units, the lower readings differ by at most ε, not 2ε. Constructing a valid bracket at every required precision and completing the resulting rational readout remain separate. A search over brackets is one computation strategy, not the meaning of the readout. The subtraction-based display is optional: the original two crossed comparisons suffice.
+
+Native stock Lean 4.19.0 6caaee842e94 exited zero; directional, cross_of_directional and from_family all print no axioms. SHA-256 5385eb859a647faeb5f6c1bb324408ba900a80e410787c03f1034c41d4865b87.
+
+## Finitude and infinitesimals
+
+An arbitrarily small rational error bound is not an actual positive infinitesimal. In an Archimedean field every positive ε exceeds 1/n for some positive integer n. An actual positive infinitesimal can be exhibited in the different ordered field of rational functions in a formal t with eventual sign as t approaches zero from above: for each positive n, both t and 1/n−t are eventually positive. This changes the ordered field; it does not assert an infinitesimal inside the ordinary reals. Independently, a free successor that is injective and misses the empty trace proves that a carrier of all finite traces, once constructed, is not finite. Existence of that carrier is a separate foundation obligation. Neither argument treats the checker’s execution order as time in the object.
