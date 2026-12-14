@@ -1,0 +1,15 @@
+# Five ratio behaviors and a constructive step integral
+2026-12-14 14:25 UTC · Nolan Downard research program
+
+- [ClearedRatios.lean](ClearedRatios.lean) replaces an arbitrary finite tree of local cleared-ratio witnesses by one end-to-end equation and the condition that zero never revives along a leaf. [RatioMask.lean](RatioMask.lean) shows intermediate magnitudes and signs are irrelevant to this existential test; one bit of zero status per intermediate suffices.
+- [RatioSummary.lean](RatioSummary.lean) compresses that mask into exactly five behaviors for this query: no interior, all nonzero, all zero, nonzero then zero, or a blocked interior revival. The classifier is exact for all external input, output and requested ratio triples, all five behaviors occur, and three fixed probes distinguish them. It preserves the existence of compatible factors, not their values, and does not define division by zero. Here a cleared zero-to-zero relation may have several witnesses. The structural proof still uses induction.
+- [IntrinsicContinuity.lean](IntrinsicContinuity.lean) reconstructs continuity for nearby represented tags from independent coherent charts tested only on rational neighbors, using their shared in-domain rational point. With an ordered interval and consistent assignment, this is equivalent to the prior pointwise continuity premise without bar compactness. The forward theorem needs one bar on a positive-width interval but neither separate integrability nor separate represented-point continuity. The chart data still must provide a bracketed ordinate at each completed center.
+- [JumpCost.lean](JumpCost.lean) verifies that the canonical single-valued step's local bounded selection implies an exact tag-side decision and hence LPO in the stated example. [JumpBand.lean](JumpBand.lean) avoids having to select a value: the new closed-band charts enclose possible ordinate values at any undecided tag. On a strict window a<b<c, these charts have supplied finite partitions at every mesh by direct construction; narrowing the strip around b forces every admitted lower/upper pair to enclose c−b at arbitrarily small width. Both strict cuts equal the step integral, with no bar, primitive, or branch-choice premise. This is a distinct chart admission definition, not a proof that all discontinuities admit the previous single-valued covering gauge. Shrinking the mesh alone at a fixed strip is not asserted to improve the bound.
+
+Independent stock Lean 4.19.0 replay (6caaee842e94), exit zero, all 39 displayed probes clear. Mathematical hypotheses and exact data requirements remain explicit.
+- ClearedRatios.lean: `016dd70ab72a9cf54587dc93c7b9bc3fc9d67352915c235f8a38143d3c6162ca`
+- RatioMask.lean: `0f7d3fa56ba992b105badb2cb5eb74355c4fcefce90627649ffa5759ac0fdd81`
+- RatioSummary.lean: `7b090368cf2ec7f2c7af4e680f3885ccdc6ebc60698e9571ace79947766e4548`
+- IntrinsicContinuity.lean: `4b40817cc6db7f373997c214c5bbf0253c8f4b086781357f30310d65dd2e0f27`
+- JumpBand.lean: `2b5f552a5c8885c2107bf3d58d284083a0b5d3efa9ff6c0f2f9461964b5fd038`
+- JumpCost.lean: `32c7c1a365f3ede7cdf82a29727cdaaab139f49ee9c64274c91b4b478bf8758f`
