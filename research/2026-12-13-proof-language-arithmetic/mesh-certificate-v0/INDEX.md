@@ -329,3 +329,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Constructing gauge divisions and testing adaptive thresholds](./GAUGE-ATLAS-AND-ADAPTIVE-THRESHOLDS.md): certified gauge atlas, reduced turn witness search, and adaptive radix-power bounds (2026-12-14).
 
 - [Disappearing exceptions, no-loss turn witnesses, and noisy adaptive search](./WEIGHTED-EXCEPTIONS-AND-NO-LOSS-TURNS.md): exact integral without continuity, same-effort turn reduction, and provably optimal small noisy channels (2026-12-14).
+
+- [Sharp spike mesh rates, same-effort witness search, and one-flip queries](./SHARP-SPIKE-MESH-AND-SAME-EFFORT-SEARCH.md): a matching lower witness, streaming turn compression, and an adaptive sphere-gap bound (2026-12-14).
