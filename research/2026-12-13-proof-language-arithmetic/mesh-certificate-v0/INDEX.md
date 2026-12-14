@@ -137,3 +137,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Full turn in diameters](DiameterTurns.lean): same finite readouts and both strict threshold tests as a half turn in radii, via a purely linear stock change. Native Lean 4.19 exit zero; `[propext, Quot.sound]`. SHA-256 `fc5c0ec95b960afa74edb2864fff4dfd411e184f69f4339529d7ec6897685992`. Does not remove quadratic metric structure from unrelated constructions.
 
 - [Area and volume from signed boundary certificates](BOUNDARY-AREA-AND-VOLUME.md): six verified lanes yield exact support-weighted area, constructive product intervals, a perimeter/diameter collision, quantitative circle squeeze, static sector compatibility, and apex-independent volume. Ordinary completed circle area is still a separate interpretation.
+
+- [Compare disk meshes without a disk-area witness](CROSS-GRID-AREA.md): Lean derives a directed error bound from pairwise cross containment and shows why small individual gaps alone do not suffice.
