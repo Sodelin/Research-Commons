@@ -159,3 +159,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Constructing narrow atomic grid receipts](NARROW-GRID-PRECISION.md): explicit plan-to-receipt conversion and all-precision identity density test. Continuous value and real integral bridges remain separate.
 
 - [Full-cell bounds with a modulus](FULL-CELL-MODULUS.md): independently scaled all-points compatibility, an axiom-free narrow-grid reduction, and a checked zero-error oscillating counterexample.
+
+- [Rounded modulus-zone plan](ROUNDED-ZONE-PLAN.md): signed floor certificates, strict uniform cell widths, independent proxy compatibility, and same-statement axiom removal from ModulusZone.
