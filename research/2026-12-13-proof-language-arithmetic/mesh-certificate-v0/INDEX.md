@@ -93,3 +93,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Pointed-test and contour six-lane pass](POINTED-CONTOUR-SIX-LANE.md), [ContourTagGap.lean](ContourTagGap.lean), [PointedTest.lean](PointedTest.lean): verified exact contour tag disagreement and verified finite witness extraction. The hand tag-split imaginary band gives a stronger concrete next adapter; it is not kernel-checked by this checkpoint.
 
 - [Actual imaginary cell and context six-lane pass](IMAGINARY-CONTEXT-SIX-LANE.md), [ContourImaginary.lean](ContourImaginary.lean): an actual arbitrarily tagged arc cell is confined to the exact two subcell speed brackets, not a perturbative imaginary estimate. Verified local algebra; global tag-mesh assembly and real part remain separate. The hand grouping work makes test reuse and terminal vs guaranteed success explicit.
+
+- [Whole-arc and safe test-deletion six-lane pass](WHOLE-ARC-GROUPING-SIX-LANE.md), [ContourArcBand.lean](ContourArcBand.lean): verified arbitrary finite actual imaginary contour sum and its exact scalar bracket with derived contour stock. Real part, cut identity, and other hand lanes remain separate.
