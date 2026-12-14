@@ -315,3 +315,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Local calculus, anchored turn tests and exact correction](./LOCAL-FTC-ANCHORED-TURNS-AND-EXACT-CORRECTION.md): pointwise forward recovery, sharp anchored triple sufficiency, and optimal correction of physical suffix replies (2026-12-14).
 
 - [One whole integral and a local derivative](./ONE-WHOLE-INTEGRAL-LOCAL-FTC.md): derives local integration windows and interior forward FTC without an assumed primitive (2026-12-14).
+
+- [Closed-window calculus and positive obstructions](./CLOSED-WINDOW-CALCULUS-AND-POSITIVE-OBSTRUCTIONS.md): one integral supplies all subwindows, finite turn obstruction certificates, and exact fixed-panel distance (2026-12-14).
