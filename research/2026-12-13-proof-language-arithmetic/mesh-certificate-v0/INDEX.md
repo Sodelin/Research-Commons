@@ -143,3 +143,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Circle mesh independence without disk area](CIRCLE-MESH-INDEPENDENCE.md): six-lane hand proof of circumference by arbitrary inscribed refinements, including a quadratic precision schedule and rounding counterexample; separate checked examples do not certify the global theorem.
 
 - [From local bounds to analysis](LOCAL-BOUNDS-TO-ANALYSIS.md): hand-proved common-refinement criterion for metric length, accumulation, and the local fundamental-theorem step. Separates finite compatibility, narrowing, and real interpretation.
+
+- [Merge and readout kernel](MergeReadout.lean): shared refinements force crossed bounds; order-only narrowness gives locatedness; compatible independently indexed bands transport the lower readout in either direction when the hypotheses hold both ways. Native Lean 4.19 exit zero, no axioms printed for all four theorems. SHA-256 `6947e4024cab10af8575b9a9cff1d59071b3134ba37e8141ede94db059c53dee`. Concrete analytic instances remain separate.
