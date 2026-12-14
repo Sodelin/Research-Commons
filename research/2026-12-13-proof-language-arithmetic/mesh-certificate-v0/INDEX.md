@@ -281,3 +281,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Simple reciprocal square, Gaussian obstruction, and all-base suffix visibility](SIMPLE-RECIPROCAL-SQUARE-AND-SUFFIX-VISIBILITY.md)
 
 - [Geometric circle length, rational enclosures, and exact all-base suffix counts](GEOMETRIC-CIRCLE-AND-EXACT-SUFFIX-COUNT.md)
+
+- [Geometric turn supremum, accelerated rational brackets, and an all-base minimal compiler](GEOMETRIC-TURN-SUPREMUM-AND-MINIMAL-COMPILER.md)
