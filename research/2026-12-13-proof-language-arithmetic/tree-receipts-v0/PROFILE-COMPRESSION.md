@@ -1,0 +1,9 @@
+# Checked one-row-per-profile compression
+
+A parent can ask for a child row using the child's interface profile rather than its full internal payload. When the edge test uses only that profile, [ReceiptProfile.lean](ReceiptProfile.lean) shows how to compress every child message safely. Scan the finite row list from the end and keep one actual row per profile. This is relative to the roster order and does not invent a new witness. The selected row may carry its original certificate or a pointer supplied in its payload.
+
+The Lean kernel checks that every retained row came from the original list, every original profile survives, no profile is kept twice, and every parent demand on the profile has the same success result after compression. The recursive compressed tree returns exactly the baselines' root rows after profile compaction, not just the same Boolean verdict. Every returned row is feasible for the uncompressed tree. A concrete test retains one of two different payloads sharing a profile.
+
+This is extensional equivalence under the explicit interface contract. It does not show that the profile includes every field a new consumer might need, and does not yet emit all selected child pointers or measure the runtime tradeoff. In particular, retaining one row per profile is unsuitable if the output should count all tagged derivations or recover every payload. Next step: have the checker emit the child pointers once and replay the whole selected tree. That is distinct from proving that only selected rows are needed for a parent decision.
+
+Lean 4.19.0, commit 6caaee842e94, compiled the unchanged `ReceiptTree.lean` and checked `ReceiptProfile.lean` with exit zero. Profile source SHA-256 b7516b4bd8fb8c1dc0a17a32f5c52c774a64ab02e11ddabb735da4ee3f7b870b. All eight new check receipts show at most propext and Quot.sound; no Choice or sorry.
