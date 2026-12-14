@@ -19,3 +19,4 @@ import BinaryFamily.UnsignedClock
 import BinaryFamily.SwitchClock
 import BinaryFamily.ClockTower
 import BinaryFamily.SymmetryPlane
+import BinaryFamily.ClockShapeMatch
