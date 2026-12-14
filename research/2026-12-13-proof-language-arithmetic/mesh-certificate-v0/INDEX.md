@@ -177,3 +177,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Readout dependency reduction](READOUT-DEPENDENCY-REDUCTION.md): unchanged arbitrary-tag and sampler-free Cauchy/locatedness proofs, now with no printed axioms.
 
 - [Adjacent-window addition](WINDOW-ADDITION.md): exact sampler-free joins at every permitted precision and the conditional whole-window lower-cut addition theorem.
+
+- [Rational-window integral](RATIONAL-WINDOW-INTEGRAL.md): supply, exact precision cutoff, full cut and two-sided adjacent-window addition from interior existence and a Lipschitz bound.
