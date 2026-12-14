@@ -243,3 +243,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Derivative-only cut existence, seams, and sharp acceptance](FTC-CUT-EXISTENCE-AND-SEAMS.md): Cauchy criterion comparing independent partitions, exact seam addition with localized obligations, compactness-free zero width, and eventual completeness of rational replay.
 
 - [Forward accumulation rates and reusable checks](FTC-FORWARD-RATES-AND-REUSABLE-CHECKS.md): signed rational secants at arbitrary represented centers, intrinsic gluing under explicit seam decisions, and cached verification invariant under independent rational recoding.
+
+- [Completed-endpoint secants and seam continuity](FTC-COMPLETED-SECANTS-AND-SEAM-CONTINUITY.md): forward FTC for two represented approaches, intrinsic addition without exact side decisions under seam continuity, and reusable checker under certified regrouping.
