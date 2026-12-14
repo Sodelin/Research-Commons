@@ -1,0 +1,9 @@
+# Adaptive denominator covers
+
+The previous [guard transport](GUARD-TRANSPORT.md) reused a certificate when its **parent cell already passed**. This extension removes that requirement. Give the integer checker any finite binary subdivision tree. Only the leaves need a coefficient band, with the scaling inherited at each midpoint. `cover_sound` proves the band on the entire parent interval; `power_cover_sound` transports it back to arbitrary-degree power-basis coefficients. This is an all-input theorem for admitted finite covers, not an assertion that a cover always exists.
+
+The stress case is the polynomial 16t²−16t+5. Its root controls are [10,−6,10] at scale two, so a direct positive root guard fails. One split gives positive child control rows and certifies a lower bound of one for the original polynomial throughout [0,1]. Lean checks both the failed root sign pattern and the successful child proof. Failure of a Bernstein guard is therefore not evidence of a zero.
+
+`cross_cover_compare` accepts two independently certified denominators, with different degrees, coordinates and subdivision trees. It derives the denominator signs from the covers and proves that multiplying a comparison by their product **preserves** order for equal signs and **reverses** it for opposite signs. No separate nonzero assumption at a sample point is needed. This is a reusable integer comparison interface, not yet a full quotient differentiation or real-analysis package.
+
+Replay by concatenating `BernsteinGuard.lean`, `GuardTransport.append.lean`, and `BernsteinCover.append.lean` in this order without inserting separators. Stock Lean 4.19.0 (6caaee842e94), exit zero fed345; full combined SHA-256 `5c39cb21262394586ad2ea0109261b1d4ee0cf3ef4089811ec7f6eff840f6e74`. All new named results print [propext, Quot.sound], without Classical.choice or sorry. Adaptive search and its termination are still separate from certificate soundness.
