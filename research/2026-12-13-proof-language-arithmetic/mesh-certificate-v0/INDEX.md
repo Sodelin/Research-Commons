@@ -229,3 +229,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Reverse calculus with approximate ordinates](FTC-APPROXIMATE-REVERSE-AND-CONTINUITY.md): pointwise centered anchors suffice for the certified integral to recover the primitive increment; arbitrary represented continuity and concrete cut translation checked separately.
 
 - [Signed derivatives and represented approaches](FTC-SIGNED-AND-REPRESENTED-APPROACHES.md): extends anchored quotients beyond rational arguments, derives the approximate reverse theorem from explicit signed derivative and continuity data, and removes density and partition premises for collapsed windows.
+
+- [Irrational ordinates in reverse calculus](FTC-IRRATIONAL-ORDINATE-FIXTURE.md): every supplied Cauchy slope name gives a linear fixture, including a checked Pell slope with no exact rational ordinate at any tag.
