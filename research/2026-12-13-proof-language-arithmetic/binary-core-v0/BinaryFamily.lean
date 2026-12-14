@@ -12,3 +12,6 @@ import BinaryFamily.LocalOrbit
 import BinaryFamily.WitnessReuse
 import BinaryFamily.ObservableDescent
 import BinaryFamily.PackedOneMore
+import BinaryFamily.SharedPassing
+import BinaryFamily.GuardedEffect
+import BinaryFamily.ContextualMeaning
