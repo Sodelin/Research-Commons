@@ -1,0 +1,9 @@
+# Turning midpoint height bounds into strip receipts
+
+The previous [moving-strip checker](MOVING-STRIP.md) accepted already-scaled local error receipts. The new [midpoint adapter](MidpointStrip.lean) produces those receipts from something a sampler can supply directly: a signed height error at the midpoint and a proof that it is bounded by a constant allowance together with a rate times distance from the old cut. For a cell with nonnegative width, scaling that height error by the cell width gives precisely its local receipt. Midpoint distances are represented in doubled units, so no division is required in the checker.
+
+Lean checks the conversion and the joined two-sided bound in either orientation for an arbitrary finite mesh. It also proves the bound is attained in this model: make the height error increase exactly at the allowed spatial rate, starting at the time allowance. For nonnegative rates, offsets and widths this gives admissible midpoint rows, and every local budget is filled exactly. The resulting midpoint total uses the entire joined allowance for any partition. Hence the triangular spatial term is not a loose safety factor.
+
+The checker still assumes the midpoint height comparisons are proved. A proof that the same local bound holds throughout a strip supplies those comparisons for every sufficiently fine mesh. Passing to an actual integral then needs convergence of those midpoint totals, not merely checking a single partition. This is the remaining analytic bridge. No new wire format or runtime is required for this finite implication.
+
+Lean 4.19.0, Init via MovingStrip, exit zero, chunk ed776a. Source SHA-256 e992962cc3bf4a241aead566d241b7104d1cf75b7388b38cb96fb47075412df1. The four new printed theorems use only propext and Quot.sound; no Choice or sorry.
