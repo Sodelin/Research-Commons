@@ -185,3 +185,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Exact affine integral and local secants](AFFINE-INTEGRAL-SECANTS.md): exact cut identification, the sharp endpoint secant bound, and a bounded total density that fails Cauchy.
 
 - [Local rational integral slopes](LOCAL-INTEGRAL-SLOPE.md): all-tag finite bounds, a raw-grid converse, and strict slope brackets for supplied convergent interval cuts.
+
+- [Cauchy graph transport and endpoint motion](CAUCHY-GRAPH-ENDPOINTS.md): selector-free graph lifting, exact cut shifts, and a bounded Pell-name obstruction.
