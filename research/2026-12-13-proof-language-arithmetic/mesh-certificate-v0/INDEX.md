@@ -285,3 +285,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Geometric turn supremum, accelerated rational brackets, and an all-base minimal compiler](GEOMETRIC-TURN-SUPREMUM-AND-MINIMAL-COMPILER.md)
 
 - [Completed circle polygons and compact minimal-state transition certificates](COMPLETED-CIRCLE-POLYGONS-AND-TRANSITION-CERTIFICATE.md)
+
+- [Constructive local circle inverse, exact quadrant-choice cost, and direct machine decoder](CONSTRUCTIVE-CIRCLE-INVERSE-AND-DIRECT-DECODER.md)

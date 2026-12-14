@@ -1,6 +1,6 @@
 # Completed circle polygons and a compact transition certificate
 
-Ten matching source hashes independently replayed with Lean 4.19.0 commit 6caaee842e94; all exited zero and 71 printed axiom probes were clear.
+Nine distinct source files independently replayed with Lean 4.19.0 commit 6caaee842e94; all exited zero and 65 distinct printed axiom probes were clear. CircleOrder was replayed twice in the initial script.
 
 - **CircleInverse through CircleOrder.** Every rational unit-circle point has a rotated chart representation, including axis points and unreduced coordinate encodings. Chord comparisons are invariant under re-encoding. Quadrant order and the sign of a determinant suffice to compare points within a quadrant. Both strict supremum cuts agree with the raw rational polygon perimeter.
 - **CircleSnap, CircleCredit, CircleCompletion.** For any finite weakly ordered completed chart route with cofinally witnessed rational lower chord receipts, shared vertices can be approximated coherently, losing arbitrarily little total credit. Both strict cuts of the completed-chart polygon supremum agree with the rational one. This does not give a Cartesian inverse covering all completed real circle solutions or a selector for exact equality cases.
