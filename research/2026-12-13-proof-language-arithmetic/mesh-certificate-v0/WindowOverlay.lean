@@ -20,15 +20,15 @@ def Window.p (A : Window f S) := tick S (f A.stage A.center)
 theorem tail_in (A : Window f S) {x : X} (u : A.inside x) :
     ∃ N, ∀ n, N≤n → InBand A.band (f n x) := by
   obtain ⟨j,g⟩ := A.localMod x u
-  exact ⟨max A.stage j,fun n h => two_steps A.pos
-    (A.stable n (Nat.le_trans (Nat.le_max_left _ _) h))
-    (g n (Nat.le_trans (Nat.le_max_right _ _) h))⟩
+  exact ⟨A.stage+j,fun n h => two_steps A.pos
+    (A.stable n (Nat.le_trans (Nat.le_add_right _ _) h))
+    (g n (Nat.le_trans (Nat.le_add_left _ _) h))⟩
 
 theorem cauchy_cross (A : Window f S) (B : Window f T) {x : X}
     (u : A.inside x) (v : B.inside x) : Cross A.band B.band := by
   obtain ⟨i,g⟩ := tail_in A u
   obtain ⟨j,h⟩ := tail_in B v
-  exact overlap (g (max i j) (Nat.le_max_left _ _)) (h (max i j) (Nat.le_max_right _ _))
+  exact overlap (g (i+j) (Nat.le_add_right _ _)) (h (i+j) (Nat.le_add_left _ _))
 
 -- A common finite overlay is given by its atoms. w is their cleared mass.
 -- A i and B i point to the two original cells, NOT new rounded samples.

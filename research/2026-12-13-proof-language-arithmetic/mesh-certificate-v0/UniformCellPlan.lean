@@ -1,6 +1,9 @@
+import SignedOrderCore
+import OrdinateStock
 import ModulusZone
 set_option autoImplicit false
 namespace ModulusZone
+open SignedOrderCore PairArithmetic
 
 -- Nearest tick by signed Euclidean floor on the supplied rational name,
 -- not by deciding the floor of an unknown completed real.
@@ -15,15 +18,26 @@ def output (S : Int) (hs : 0<S) (v : Value) : Sample :=
 
 theorem signed_tick (S : Int) (v : Value) :
     (4*tick S v-2)*v.d ≤ 4*S*v.v ∧ 4*S*v.v ≤ (4*tick S v+2)*v.d := by
-  have d := v.pos
-  let n := 2*(S*v.v)+v.d
-  have a := Int.ediv_add_emod' n (2*v.d)
-  have l := Int.emod_nonneg n (show 2*v.d≠0 by omega)
-  have u := Int.emod_lt_of_pos n (show 0<2*v.d by omega)
-  change tick S v*(2*v.d)+n%(2*v.d) = 2*(S*v.v)+v.d at a
-  rw [Int.mul_left_comm] at a
-  rw [Int.sub_mul,Int.add_mul,Int.mul_assoc,Int.mul_assoc]
-  constructor <;> omega
+  let p := tick S v
+  let d := v.d
+  let a := 2*(S*v.v)
+  have h2 : (0:Int)<2 := positive 1
+  have b := OrdinateStock.signedBand (a+d) (2*d) (mulPos h2 v.pos)
+  change 2*d*p ≤ a+d ∧ a+d < 2*d*(p+1) at b
+  have l := orderJoin b.1 (refl (-d))
+  have u := orderJoin (weak b.2) (refl (-d))
+  rw [asc a,inverse,Int.add_zero] at l u
+  rw [distribute _ p 1,timesComm _ 1,Int.one_mul,asc (2*d*p),show 2*d + -d = d by
+    change (1+1:Int)*d + -d = d
+    rw [distributeLeft,Int.one_mul,asc,inverse,Int.add_zero]] at u
+  have c := scale h2 l
+  have e := scale h2 u
+  rw [distribute, timesNeg,← slide, ←slide 2 2 d,slide (2*2) d p, timesComm d p] at c
+  rw [distribute, ← slide 2 (2*d), ←slide 2 2 d,slide (2*2) d p,timesComm d p] at e
+  dsimp only [a] at c e
+  rw [←slide 2 2, ←slide _ S] at c e
+  rw [subTimes,distributeLeft,slide 4 (tick S v) v.d]
+  exact ⟨c,e⟩
 
 -- Two independent quarter-tick allowances: center uncertainty, then
 -- oscillation. x and y may themselves be approximants on different stocks.
@@ -31,15 +45,25 @@ theorem two_steps {S : Int} (hs : 0<S) {v x y : Value}
     (near : fineStep S v x) (osc : fineStep S x y) :
     InBand (output S hs v) y := by
   let p := 4*tick S v
-  let z : Sample := ⟨p-2,p+2,4*S,1,by omega,by decide⟩
-  let w : Sample := ⟨p-2-1,p+2+1,4*S,1,by omega,by decide⟩
+  let z : Sample := ⟨p-2,p+2,4*S,1,mulPos (positive 3) hs,by decide⟩
+  let w : Sample := ⟨p-2-1,p+2+1,4*S,1,mulPos (positive 3) hs,by decide⟩
   have b : Base z v := signed_tick S v
   have n : Near z v x := by simpa only [Near,z,Int.one_mul] using near
   have o : Near w x y := by simpa only [Near,w,Int.one_mul] using osc
   have e := inflate (show Base w x from inflate b n) o
-  simp only [InBand,w,p,output,Int.add_mul,Int.sub_mul,Int.one_mul,
-    Int.mul_assoc] at e ⊢
-  constructor <;> omega
+  have lo : p-2-1-1=4*(tick S v-1) := by
+    rw [timesSub,timesComm 4 1,Int.one_mul]
+    change p+ -2+ -1+ -1 = p+ -4
+    rw [asc,asc]
+    rfl
+  have up : p+2+1+1=4*(tick S v+1) := by
+    rw [distribute,timesComm 4 1,Int.one_mul]
+    change p+2+1+1 = p+4
+    rw [asc,asc]
+    rfl
+  dsimp only [InBand,w] at e
+  rw [lo,up,slide,slide 4 S,slide 4 (tick S v+1)] at e
+  exact ⟨unscale (positive 3) e.1,unscale (positive 3) e.2⟩
 
 -- A name need not furnish the SAME rational representative to both cells.
 -- Strictly closer than a single product-stock tick rules out disjointness.

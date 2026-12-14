@@ -1,35 +1,38 @@
+import SignedOrderCore
 import WindowOverlay
 import OverlayGeometry
 set_option autoImplicit false
 namespace WindowGeometry
 open OverlayGeometry ModulusZone
 
+open PairArithmetic SignedOrderCore
+
 theorem add (f g : Nat → Int) (n : Nat) :
     roll (fun i => f i+g i) n = roll f n+roll g n := by
   induction n with
   | zero => rfl
-  | succ n ih => simp only [roll,ih]; omega
+  | succ n ih => rw [roll,roll,roll,ih,shuffle]
 
 theorem mul (f : Nat → Int) (n : Nat) (v : Int) :
     roll (fun i => f i*v) n = roll f n*v := by
   induction n with
-  | zero => simp [roll]
-  | succ n ih => simp only [roll,ih,Int.add_mul]
+  | zero => exact (zeroTimes _).symm
+  | succ n ih => rw [roll,roll,ih,distributeLeft]
 
 theorem le (f g : Nat → Int) (n : Nat) (h : ∀ i, i<n → f i≤g i) :
     roll f n≤roll g n := by
   induction n with
-  | zero => exact Int.le_refl _
+  | zero => exact refl _
   | succ n ih =>
     rw [roll,roll]
-    exact Int.add_le_add (ih (fun i hi => h i (by omega))) (h n (by omega))
+    exact orderJoin (ih (fun i hi => h i (Nat.lt_trans hi (Nat.lt_succ_self _)))) (h n (Nat.lt_succ_self _))
 
 theorem eq (f g : Nat → Int) (n : Nat) (h : ∀ i, i<n → f i=g i) :
     roll f n=roll g n := by
   induction n with
   | zero => rfl
   | succ n ih =>
-    rw [roll,roll,ih (fun i hi => h i (by omega)),h n (by omega)]
+    rw [roll,roll,ih (fun i hi => h i (Nat.lt_trans hi (Nat.lt_succ_self _))),h n (Nat.lt_succ_self _)]
 
 theorem fubini (f : Nat → Nat → Int) (n m : Nat) :
     roll (fun i => roll (f i) m) n = roll (fun j => roll (fun i => f i j) n) m := by
@@ -67,8 +70,10 @@ theorem transport (p q : Grid a b) (f g : Nat → Int)
   intro j hj
   have nn : 0≤mass p q i j := nonnegative _ _ _ _
   by_cases hp : 0<mass p q i j
-  · exact Int.mul_le_mul_of_nonneg_left (h i hi j hj hp) nn
-  · simp [F,G,show mass p q i j=0 by omega]
+  · exact scale hp (h i hi j hj hp)
+  · dsimp only [F,G]
+    rw [anti (order hp) nn,zeroTimes,zeroTimes]
+    exact refl _
 
 theorem tilt (p : Grid a b) (f : Nat → Int) (h k : Int) :
     score p (fun i => k*(f i+h)) = k*(score p f+(b-a)*h) := by
@@ -76,12 +81,15 @@ theorem tilt (p : Grid a b) (f : Nat → Int) (h k : Int) :
       roll (fun i => (p.node (i+1)-p.node i)*(k*(f i+h))) n =
         k*(roll (fun i => (p.node (i+1)-p.node i)*f i) n+(p.node n-p.node 0)*h) := by
     induction n with
-    | zero => simp [roll]
+    | zero =>
+      change 0=k*(0+(p.node 0-p.node 0)*h)
+      rw [diag,zeroTimes,Int.add_zero, Int.mul_zero]
     | succ n ih =>
-      rw [roll,ih,roll]
-      simp only [Int.mul_add,Int.add_mul,Int.mul_sub,Int.sub_mul,Int.mul_comm,Int.mul_left_comm,Int.mul_assoc]
-      omega
-  simpa only [score,p.first,p.final] using aux p.last
+      rw [roll,ih,roll,switch _ k,distribute (p.node (n+1)-p.node n),←distribute,
+          shuffle _ _ ((p.node (n+1)-p.node n)*f n),←distributeLeft,close]
+  have z := aux p.last
+  rw [p.first,p.final] at z
+  exact z
 
 variable {X : Type} {F : Nat → X → Value} {S T : Int}
 def Covers (point : Int → X) (p : Grid a b) (A : Nat → Window F S) :=
@@ -89,9 +97,31 @@ def Covers (point : Int → X) (p : Grid a b) (A : Nat → Window F S) :=
 
 theorem left_witness {l r s t : Int} (h : 0<OverlayGeometry.overlap l r s t) :
     l≤max l s ∧ max l s<r ∧ s≤max l s ∧ max l s<t := by
-  unfold OverlayGeometry.overlap at h
-  dsimp only at h
-  refine ⟨?_,?_,?_,?_⟩ <;> repeat' (first | split at h | omega)
+  let l' := if s<l then l else s
+  let u' := if r<t then r else t
+  have low : l≤l' ∧ s≤l' := by
+    unfold l'
+    split
+    next t => exact ⟨refl _,weak t⟩
+    next t => exact ⟨order t,refl _⟩
+  have high : u'≤r ∧ u'≤t := by
+    unfold u'
+    split
+    next t => exact ⟨refl _,weak t⟩
+    next t => exact ⟨order t,refl _⟩
+  have width : l'<u' := by
+    change 0<(if u'<l' then (0:Int) else u'-l') at h
+    split at h
+    · exact False.elim (noLt (refl _) h)
+    · exact (gap _ _).mpr h
+  have e : max l s = l' := by
+    rw [Int.max_def]
+    unfold l'
+    by_cases p : s<l
+    · rw [if_pos p,if_neg (fun q => noLt q p)]
+    · rw [if_neg p,if_pos (order p)]
+  rw [e]
+  exact ⟨low.1,tri (show l'+1≤u' from width) high.1,low.2,tri (show l'+1≤u' from width) high.2⟩
 
 theorem directed (p q : Grid a b) (point : Int → X)
     (A : Nat → Window F S) (B : Nat → Window F T)
@@ -102,8 +132,8 @@ theorem directed (p q : Grid a b) (point : Int → X)
     intro i hi j hj pos
     obtain ⟨x,y,u,v⟩ := left_witness pos
     have z := (cauchy_cross _ _ (ca i hi _ x y) (cb j hj _ u v)).1
-    simpa only [Window.band,Window.p,output,Int.sub_eq_add_neg,Int.mul_comm] using z
-  rw [tilt,tilt,Int.mul_neg,Int.mul_one,←Int.sub_eq_add_neg] at h
+    simpa only [Window.band,Window.p,output,Int.sub_eq_add_neg,timesComm] using z
+  rw [tilt,tilt,timesNeg, timesComm _ 1, Int.one_mul,←Int.sub_eq_add_neg] at h
   exact h
 
 theorem independent (p q : Grid a b) (point : Int → X)

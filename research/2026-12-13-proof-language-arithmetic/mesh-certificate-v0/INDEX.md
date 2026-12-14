@@ -169,3 +169,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Independently scaled rational grids](INDEPENDENT-COORDINATE-STOCKS.md): native coverage and weighted scores transport from different abscissa stocks into one geometric overlay.
 
 - [Lipschitz grids and arbitrary tags](LIPSCHITZ-GRIDS-AND-TAGS.md): automatic rational grid supply, quantitative comparison for all independent exact tags, and an explicit graph bridge for one density.
+
+- [Sampler-free relational readouts](SAMPLER-FREE-READOUT.md): finite table supply, a verified representation obstruction, all-table Cauchy agreement and strict integral tests; no global sampler or selected table sequence.
