@@ -297,3 +297,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Executable ordinary quadrature, chart-free turn pairs, and shortest suffix horizon](EXECUTABLE-QUADRATURE-AND-CHART-FREE-TURN-PAIRS.md)
 
 - [Represented endpoint reports, completed turns, and per-pair shortest suffixes](REPRESENTED-ENDPOINT-REPORTS-AND-COMPLETED-TURNS.md)
+
+- [Six lanes: fixed quadrature meshes, exact quotient residuals, turn lifts and minimum suffix panels](SIX-LANE-FIXED-MESH-TURN-LIFT-AND-MINIMUM-PANELS.md)
