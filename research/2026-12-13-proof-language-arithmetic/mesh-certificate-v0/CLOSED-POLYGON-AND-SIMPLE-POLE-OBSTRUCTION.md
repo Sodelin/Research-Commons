@@ -1,0 +1,7 @@
+# Exact closed polygon contour and the simple-pole obstruction
+
+Seven source hashes matched and seven independent Lean 4.19.0 replays exited zero, with 42 clear printed axiom probes.
+
+- **PlaneCheck, PlanePolygon, PlaneCircuit, PlaneSplitPolygon, PlaneLimit.** One arithmetic pole-avoidance check per affine edge suffices for the complex fixture. On guarded finite polygonal paths the actual chord sums converge coordinatewise together, on arbitrary fine grids that may straddle vertices, to the exact difference of endpoint primitive values. A complex square enclosing the double pole has integral zero. The same square is not admissible for the split-complex guard; a translated safe square again gives zero. No simple reciprocal winding claim.
+- **PoleObstruction.** For integer coefficient streams with a nonzero denominator coefficient at degree n and a nonzero leading residue, the Euler-derivative identity for a global rational primitive of a simple pole fails by degree twice n. A constructive checker identifies the first failing coefficient, and the uniform bound is sharp. This is an algebraic obstruction, not an analytic contour-integral evaluation.
+- **RadixPartial.** For radix B and divisor m*h*B^k with m positive and coprime to B and nonunit h dividing B, the minimum is m+1+k states. The matching lower bound even allows a starting canonical positive prefix and later input restricted to zero and one beyond any cutoff. Decimal divisibility by 60 needs five states. Arbitrary composite-base partial factors are not covered.

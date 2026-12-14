@@ -275,3 +275,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Exact planar contours, point-spike obstruction, and coprime radix readers](PLANAR-EXACT-CONTOUR-AND-REGISTERED-SPIKE.md)
 
 - [Derived complex and split-complex pole guards and whole-radix divisibility](DERIVED-POLE-GUARDS-AND-RADIX-CHAIN.md)
+
+- [Exact closed polygons, bounded simple-pole obstruction, and partial radix factors](CLOSED-POLYGON-AND-SIMPLE-POLE-OBSTRUCTION.md)
