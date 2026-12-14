@@ -249,3 +249,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Derived subinterval integrability, bounded seams, and raw ratios](FTC-SUBINTERVALS-BOUNDED-SEAMS-AND-RAW-RATIOS.md): supplies the forward FTC frame from pointwise continuity, replaces seam continuity by a bounded strip, and verifies signed ratio computation and composition without representative normalization.
 
 - [Five observable ratio behaviors and a constructive step integral](FIVE-RATIO-BEHAVIORS-AND-UNDECIDED-STEP.md): exact minimal factorability summaries, continuity recovered from rational-neighbor charts, and closed-band integration without deciding undecided step tags.
+
+- [Rational data recover represented density, step meshes, and unknown ratios](RATIONAL-DENSITY-STEP-MESH-AND-HIDDEN-RATIOS.md): derives completed density without preassigned values, ordinary convergence for every fine signed-step grid, and binary witnesses for independent unknown ratio seams.
