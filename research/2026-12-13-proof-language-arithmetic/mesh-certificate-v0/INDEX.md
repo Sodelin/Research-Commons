@@ -219,3 +219,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:40 UTC: [Pointwise centered reverse FTC](FTC-POINTWISE-CENTERED.md). Replace arbitrary-pair hypotheses with weak one-center increment tests and one stated compactness family.
 
 - 2026-12-14 12:45 UTC: [Positive quotient reverse FTC with one compactness premise](FTC-POSITIVE-QUOTIENTS.md). Derive primitive endpoint Cauchy and uniform graph control instead of assuming them.
+
+- 2026-12-14 12:50 UTC: [Metric and cut-only reverse FTC with zero-width case](FTC-METRIC-AND-CANONICAL.md). Exact metric derivative criteria and selector-free canonical names for the named integral.
