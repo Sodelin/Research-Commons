@@ -19,6 +19,8 @@ Read the [whole-language generality audit](GENERALITY-AUDIT.md) for weakening, r
 - Tree receipts: [finite selector](tree-receipts-v0/README.md), [profile compression](tree-receipts-v0/PROFILE-COMPRESSION.md), and [complete witness replay](tree-receipts-v0/WITNESS-REPLAY.md).
 - Calculus: [local refinement](mesh-certificate-v0/LOCAL-REFINEMENT.md), [existing checker integration test](mesh-certificate-v0/REFRESH-SMOKE.md), [fixed and moving tracks](mesh-certificate-v0/TWO-CALCULUS-TRACKS.md), [moving-strip bounds](mesh-certificate-v0/MOVING-STRIP.md), [midpoint producer](mesh-certificate-v0/MIDPOINT-STRIP.md), and [rational limit bridge](mesh-certificate-v0/MIDPOINT-TO-LIMIT.md). These links distinguish limit arguments by hand from checked finite pieces. They are not silently added to the frozen Lean dependency inventory.
 
+**Current calculus milestone:** [checked rational integral name for Lipschitz samplers](mesh-certificate-v0/RATIONAL-INTEGRAL-NAME.md), including automatic common-grid transport and agreement between independent partitions. This is a rational Cauchy name, not yet an interpreted real integral or a checked general fundamental theorem.
+
 ## Develop by reuse, not new notation
 
 1. **One production path.** Keep plain Lean, the explicit proof and the checked contract. Use the dependency gate where the claim depends on a weaker foundation. Add shorthand only for patterns that actually repeat, and check what it expands to. A new spelling is not a new result.
