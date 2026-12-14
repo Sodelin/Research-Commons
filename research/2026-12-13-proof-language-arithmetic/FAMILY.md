@@ -2,7 +2,7 @@
 
 **Public research map, 2026-12-14 UTC.** The [binary core](binary-core-v0/README.md) builds as one stock Lean 4.19 Lake package. The [machine-readable inventory](family-v0.json) pins the complete binary subtree and the earlier reference packages. Files in the audit folders are checked snapshots or scripts, not extra default imports. This is not a GitHub Release.
 
-Read the [whole-language generality audit](GENERALITY-AUDIT.md) for weakening, recalibration and reuse across every indexed family. Recent hand proofs are separate from the pinned Lean inventory: [general convergence](mesh-certificate-v0/CONVERGENCE-BRIDGE.md), [range certificates](mesh-certificate-v0/RANGE-CERTIFICATES.md), [composing ranges](mesh-certificate-v0/COMPOSE-RANGE-CERTIFICATES.md), [local-radius obstruction](mesh-certificate-v0/LOCAL-RADIUS-BOUNDARY.md), and [finite coverage compiler](mesh-certificate-v0/FINITE-COVER-COMPILER.md).
+Read the [whole-language generality audit](GENERALITY-AUDIT.md) for weakening, recalibration and reuse across every indexed family, and the [six reusable interface laws](SIX-LAWS.md) for the next proof pass. Recent hand proofs are separate from the pinned Lean inventory: [general convergence](mesh-certificate-v0/CONVERGENCE-BRIDGE.md), [range certificates](mesh-certificate-v0/RANGE-CERTIFICATES.md), [composing ranges](mesh-certificate-v0/COMPOSE-RANGE-CERTIFICATES.md), [local-radius obstruction](mesh-certificate-v0/LOCAL-RADIUS-BOUNDARY.md), and [finite coverage compiler](mesh-certificate-v0/FINITE-COVER-COMPILER.md).
 
 | Area | What works now | What is not proved |
 |---|---|---|
