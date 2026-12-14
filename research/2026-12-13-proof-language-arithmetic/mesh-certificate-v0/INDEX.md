@@ -317,3 +317,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [One whole integral and a local derivative](./ONE-WHOLE-INTEGRAL-LOCAL-FTC.md): derives local integration windows and interior forward FTC without an assumed primitive (2026-12-14).
 
 - [Closed-window calculus and positive obstructions](./CLOSED-WINDOW-CALCULUS-AND-POSITIVE-OBSTRUCTIONS.md): one integral supplies all subwindows, finite turn obstruction certificates, and exact fixed-panel distance (2026-12-14).
+
+- [Additive accumulation, optimal panels and the turn decision boundary](./ADDITIVE-ACCUMULATION-AND-OPTIMAL-PANELS.md): signed cocycle and uniqueness, least physical panel width, and the exact logical cost of total turn coverage (2026-12-14).
