@@ -167,3 +167,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Constructed geometric overlay](GEOMETRIC-OVERLAY.md): axiom-free exact row/column widths and direction-blind geometry; finite comparison of the two original tagged scores through the constructed matrix.
 
 - [Independently scaled rational grids](INDEPENDENT-COORDINATE-STOCKS.md): native coverage and weighted scores transport from different abscissa stocks into one geometric overlay.
+
+- [Lipschitz grids and arbitrary tags](LIPSCHITZ-GRIDS-AND-TAGS.md): automatic rational grid supply, quantitative comparison for all independent exact tags, and an explicit graph bridge for one density.
