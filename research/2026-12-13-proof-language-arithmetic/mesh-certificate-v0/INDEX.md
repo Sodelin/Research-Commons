@@ -301,3 +301,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Six lanes: fixed quadrature meshes, exact quotient residuals, turn lifts and minimum suffix panels](SIX-LANE-FIXED-MESH-TURN-LIFT-AND-MINIMUM-PANELS.md)
 
 - [Uniform rational derivative rates, guarded turn refinement, and exact panel decoding](UNIFORM-RATIONAL-RATES-AND-GUARDED-TURN-REFINEMENT.md)
+
+- [Both calculus directions for certified rational programs, avoiding rays, and one-bit limits](BIDIRECTIONAL-CALCULUS-FOR-CERTIFIED-RATIONAL-PROGRAMS.md)
