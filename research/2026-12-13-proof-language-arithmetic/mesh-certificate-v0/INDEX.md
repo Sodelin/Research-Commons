@@ -289,3 +289,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Constructive local circle inverse, exact quadrant-choice cost, and direct machine decoder](CONSTRUCTIVE-CIRCLE-INVERSE-AND-DIRECT-DECODER.md)
 
 - [Constructive whole-circle overlap atlas and exact radix stopping](CONSTRUCTIVE-CIRCLE-ATLAS-AND-EARLY-RADIX-STOP.md)
+
+- [Chart-independent finite polygons and sharp radix stopping](CHART-INDEPENDENT-POLYGONS-AND-SHARP-RADIX-STOP.md)
