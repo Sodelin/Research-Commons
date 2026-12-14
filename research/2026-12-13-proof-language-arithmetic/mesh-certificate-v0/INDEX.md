@@ -191,3 +191,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Moving endpoint integral cuts](MOVING-ENDPOINT-INTEGRALS.md): cofinal certified fixed-window readings produce a Cauchy cut for ordered named endpoints without a common raw-table cutoff.
 
 - [Named-endpoint additivity](NAMED-INTEGRAL-ADDITION.md): rational restriction, exact zero at equal limits, sign reversal, and ordered three-endpoint composition without synchronized samples.
+
+- [Width cancellation and axiom-free named addition](INTEGRAL-WIDTH-CANCELLATION.md): positive named widths determine unique normalized rates without a quotient primitive.
