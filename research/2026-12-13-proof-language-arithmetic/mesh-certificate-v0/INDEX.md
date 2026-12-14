@@ -157,3 +157,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Reciprocal and degree](RECIPROCAL-AND-GRADE.md): axiom-free relational inversion and a checked positive monomial instance; distinct from ordinary real completion.
 
 - [Constructing narrow atomic grid receipts](NARROW-GRID-PRECISION.md): explicit plan-to-receipt conversion and all-precision identity density test. Continuous value and real integral bridges remain separate.
+
+- [Full-cell bounds with a modulus](FULL-CELL-MODULUS.md): independently scaled all-points compatibility, an axiom-free narrow-grid reduction, and a checked zero-error oscillating counterexample.

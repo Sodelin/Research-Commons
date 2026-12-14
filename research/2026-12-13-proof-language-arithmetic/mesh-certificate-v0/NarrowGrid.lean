@@ -51,6 +51,44 @@ theorem grid (f low : Nat → Int) (w : Int) (n : Nat)
     rw [PairArithmetic.next]
     exact q
 
+-- Strict comparison survives positive repetition. Keep one unit of
+-- strictness from the final copy; the others need only weak comparison.
+private theorem self (x : Int) : x ≤ x :=
+  Eq.mpr (congrArg Int.NonNeg (PairArithmetic.diag x)) (Int.NonNeg.mk 0)
+
+private theorem unit (x : Int) : x ≤ x+1 := by
+  change Int.NonNeg (x+1-x)
+  rw [peel]
+  exact Int.NonNeg.mk 1
+
+private theorem repeated {x y : Int} (h : x < y) (n : Nat) :
+    Int.ofNat n*x ≤ Int.ofNat n*y := by
+  have weak : x ≤ y := by
+    have q := PairArithmetic.orderJoin (unit x) (show x+1 ≤ y from h)
+    change Int.NonNeg (y-x)
+    change Int.NonNeg ((x+1+y)-(x+(x+1))) at q
+    rw [PairArithmetic.comm x (x+1),←PairArithmetic.subJoin,
+        PairArithmetic.diag,PairArithmetic.comm 0,Int.add_zero] at q
+    exact q
+  induction n with
+  | zero =>
+    change 0*x ≤ 0*y
+    rw [PairArithmetic.zeroTimes,PairArithmetic.zeroTimes]
+    exact self _
+  | succ n ih =>
+    rw [PairArithmetic.next,PairArithmetic.next]
+    exact PairArithmetic.orderJoin ih weak
+
+theorem repeatStrict {x y : Int} (h : x < y) {n : Nat} (hn : 0 < n) :
+    Int.ofNat n*x < Int.ofNat n*y := by
+  cases n with
+  | zero => exact False.elim (Nat.lt_irrefl _ hn)
+  | succ n =>
+    rw [PairArithmetic.next,PairArithmetic.next]
+    change Int.ofNat n*x+x+1 ≤ Int.ofNat n*y+y
+    rw [PairArithmetic.asc]
+    exact PairArithmetic.orderJoin (repeated h n) h
+
 -- On the normalized unit interval, n equal cells and integer ordinate
 -- stock S give joint denominator n*S. The factor n cancels in the error:
 -- local precision at ordinate stock S supplies the whole-grid budget.
@@ -58,9 +96,10 @@ theorem normalized (f low : Nat → Int) (w m S : Int) (n : Nat)
     (hn : 0<n) (h : Window f low w n) (precision : 3*m*w<S) :
     TaggedSplit.Tail 0 n (ticks f n) ((n:Int)*w) ((n:Int)*S) f m := by
   refine ⟨grid f low w n h,?_⟩
-  have hp : 0<(n:Int) := Int.ofNat_lt.mpr hn
-  have t := Int.mul_lt_mul_of_pos_left precision hp
-  simpa only [Int.mul_assoc,Int.mul_comm,Int.mul_left_comm] using t
+  have t := repeatStrict precision hn
+  rw [PairArithmetic.timesComm (3*m) w, PairArithmetic.natTimes,
+      PairArithmetic.timesComm (Int.ofNat n*w)] at t
+  exact t
 
 -- A supplied modulus chooses an actual uniform grid and the ordinate
 -- precision witness. Its stock has a rational interpretation because
@@ -89,16 +128,23 @@ def identityPlan : Plan identitySample identitySample := by
   refine ⟨fun m => ?_⟩
   let n : Nat := 3*(m+1)+1
   refine ⟨(n,(n:Int),1), ?_⟩
-  refine ⟨Nat.zero_lt_succ _, Int.ofNat_lt.mpr (Nat.zero_lt_succ _), ?_, ?_⟩
+  refine ⟨Nat.zero_lt_succ _, (show (0:Int)<Int.ofNat n from ?_), ?_, ?_⟩
+  · change 0+1 ≤ Int.ofNat (3*(m+1))+1
+    refine PairArithmetic.orderJoin (show (0:Int) ≤ Int.ofNat (3*(m+1)) from ?_) (self _)
+    change Int.NonNeg (Int.ofNat (3*(m+1))-0)
+    change Int.NonNeg (Int.ofNat (3*(m+1))+0)
+    rw [Int.add_zero]
+    exact Int.NonNeg.mk _
   · intro i hi
     dsimp only [identitySample]
     have e : Int.ofNat (i+1)=Int.ofNat i+1 := rfl
     rw [e]
-    exact ⟨Int.le_refl _,Int.ofNat_le.mpr (Nat.le_succ _),Int.ofNat_le.mpr (Nat.le_succ _),Int.le_refl _⟩
+    exact ⟨self _, unit _, unit _, self _⟩
   · change 3 * Int.ofNat (m+1) * 1 < (n:Int)
-    rw [Int.mul_one]
-    exact Int.ofNat_lt.mpr (Nat.lt_succ_self (3*(m+1)))
+    rw [PairArithmetic.timesComm _ 1,Int.one_mul]
+    exact self _
 
+#print axioms repeatStrict
 #print axioms identityPlan
 #print axioms at_every_precision
 #print axioms grid
