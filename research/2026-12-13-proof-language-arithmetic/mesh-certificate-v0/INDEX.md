@@ -331,3 +331,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Disappearing exceptions, no-loss turn witnesses, and noisy adaptive search](./WEIGHTED-EXCEPTIONS-AND-NO-LOSS-TURNS.md): exact integral without continuity, same-effort turn reduction, and provably optimal small noisy channels (2026-12-14).
 
 - [Sharp spike mesh rates, same-effort witness search, and one-flip queries](./SHARP-SPIKE-MESH-AND-SAME-EFFORT-SEARCH.md): a matching lower witness, streaming turn compression, and an adaptive sphere-gap bound (2026-12-14).
+
+- [Finite budgets for superposed exceptions and counted proof search](./FINITE-EXCEPTION-BUDGETS-AND-QUERY-COUNTS.md): exact finite-subsum integral stability, counted same-effort turn search, and a sharp threshold counterstate (2026-12-14).
