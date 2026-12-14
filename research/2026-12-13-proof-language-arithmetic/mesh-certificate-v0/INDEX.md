@@ -155,3 +155,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Relation-only proof and arithmetic interpretation](RELATION-AND-NOTATION.md): a symbol-free-of-arithmetic bracket kernel, checked obstruction, explicit numerical adapter and expanded instance audit.
 
 - [Reciprocal and degree](RECIPROCAL-AND-GRADE.md): axiom-free relational inversion and a checked positive monomial instance; distinct from ordinary real completion.
+
+- [Constructing narrow atomic grid receipts](NARROW-GRID-PRECISION.md): explicit plan-to-receipt conversion and all-precision identity density test. Continuous value and real integral bridges remain separate.
