@@ -293,3 +293,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Chart-independent finite polygons and sharp radix stopping](CHART-INDEPENDENT-POLYGONS-AND-SHARP-RADIX-STOP.md)
 
 - [Verified rational-program FTC, certificate boundary, chart order, and machine relabeling](VERIFIED-RATIONAL-PROGRAM-FTC-AND-CERTIFICATE-BOUNDARY.md)
+
+- [Executable ordinary quadrature, chart-free turn pairs, and shortest suffix horizon](EXECUTABLE-QUADRATURE-AND-CHART-FREE-TURN-PAIRS.md)
