@@ -215,3 +215,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:30 UTC: [Common local secant bands to unrestricted tagged sums](FTC-SECANT-BAND-BRIDGE.md). Fully composed named reverse theorem with its explicit local-band, oscillation and compactness hypotheses.
 
 - 2026-12-14 12:35 UTC: [Anchored mean bridge, counterexample and dense tags](FTC-ANCHORED-COMPARISON.md). Distinguish an isolated anchored derivative from interval order; derive all-secant bounds from completed one-center order and remove tag totality.
+
+- 2026-12-14 12:40 UTC: [Pointwise centered reverse FTC](FTC-POINTWISE-CENTERED.md). Replace arbitrary-pair hypotheses with weak one-center increment tests and one stated compactness family.
