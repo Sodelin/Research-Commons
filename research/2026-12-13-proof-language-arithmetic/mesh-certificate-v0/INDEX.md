@@ -1,0 +1,61 @@
+# Proof-language atlas: exact structure before generators
+
+**Latest checkpoint:** 2026-12-14 05:24 UTC. This is the public entry point
+for the derivation-language family. Open a row in dependency order when
+restarting work. **Checked** means the named finite statement was checked
+in Lean; it does not certify an analytic conclusion mentioned in the
+same file's hand notes. Links here express mathematical dependencies
+unless the source explicitly imports the earlier module.
+
+| Layer | Canonical entry | What it establishes and what it feeds |
+| --- | --- | --- |
+| Independent outputs | [SwitchPayload.lean](SwitchPayload.lean), [memoryless switches](MEMORYLESS-SWITCHES.md) | Checked separation of public reading and payload, and the conditions for discarding history. Future observations can reveal what a single snapshot hides. Feeds the distinction between a readout and its data. |
+| Ports and static matching | [Named cuts](NAMED-CUTS.md), [UnsignedPorts.lean](UnsignedPorts.lean), [time-free incidence](TIME-FREE-INCIDENCE.md) | Checked local exact joins, endpoint reversal as a role swap, and per-key matching of opposite interior occurrences while keeping the boundary fixed. No clock, evolving state, or numerical total is needed for this structural layer. Supplies actual matching evidence rather than a generic search. |
+| Numerical size instead of a running counter | [InventoryMeaning.lean](InventoryMeaning.lean) | Empty, singleton, and two occurrences are distinguishable without naming numerals; copying across a tagged union is an explicit bijection. The grid specializes this to face slots and boundary side-slots at every indexed resolution. No claim that geometry produces an unrelated contour value or that natural-number syntax was derived from bare logic. |
+| Direct grid coverage | [DirectTriangleGrid.lean](DirectTriangleGrid.lean) | Checked direct indexing, coverage, edge partners and outside-side roster at arbitrary positive resolution. Face roster is equivalent to a square of slots. The supplied quotient/remainder interface needs no division instruction; the optional supplier uses integer division. Feeds the finite contour join. |
+| Exact scalar and complex receipts | [QuotientSwitch.lean](QuotientSwitch.lean), [GaussianReciprocal.lean](GaussianReciprocal.lean) | Checked joining re-encoded rational seams, cleared inverse algebra, and the all-direction reciprocal error certificate. The arbitrary real-coordinate derivative lift is hand only. |
+| Cancellation versus curvature | [TriangleBoundary.lean](TriangleBoundary.lean), [MidpointRatio.lean](MidpointRatio.lean), [PairedContourJoin.lean](PairedContourJoin.lean) | Checked shared-edge cancellation, complex-linear versus conjugate-linear boundary terms, exact triangular cubic, paired-cell quartic, and direct scalar sum reduction. The aggregate bound takes local cap and scale data as inputs. A coarse midpoint sample need not equal the corresponding refined readings. |
+| Exact winding data | [ExactCrossing.lean](ExactCrossing.lean) | Checked positive-ray crossing from oriented endpoints, half-open treatment, positive rescaling, reverse/split consistency, and an endpoint-only counterexample. Does not yet identify with the contour's numerical value. |
+| One full period | [SquarePeriod.lean](SquarePeriod.lean) | Checked finite square readings, quarter-turn and reflection, cleared comparison of samples. The rational cut, the polygon-to-square reduction, and identification with geometric tau are hand, not kernel-checked. |
+| Parallel rational calculus and guard supply | [Tagged quadrature](GUARDED-QUOTIENT-CALCULUS.md), [Bernstein guards](BERNSTEIN-DENOMINATOR-GUARDS.md), [guard transport](GUARD-TRANSPORT.md), [adaptive covers](BERNSTEIN-COVERS.md), [ratio hull](RATIO-HULL-SIX-LANE.md) | Checked rational-mesh families, all-degree refinements, leafwise guards and quotient enclosure. Useful ingredients for analytic transport; not a completed integral theorem for every function. |
+
+## Reuse this path instead of restarting
+
+1. **Incidence to number.** Match occurrences to a reference inventory or
+   keep an exact rational value receipt. Multiplicity is not recovered
+   from a bare label. Numerical weights are separate from counts of faces.
+2. **Finite grid to contour.** Use the proved orientation/edge matching and
+   a verified guard, then attach the uniform modulus to the actual
+   rational tagged sums. A cofinal witness at each tolerance suffices;
+   no preselected infinite sequence or recursive grid hierarchy is needed.
+3. **Contour to winding.** Use the exact crossing data and prove
+   polygon-to-square transport with genuine pole-free interior guards.
+   Calibrate one period separately. Do not treat equality of final
+   endpoints or positive denominators at sampled points as sufficient.
+4. **Only after those joins:** formalize the Cauchy formula for guarded
+   rational functions via exact numerator-factor removal. A statement for
+   arbitrary holomorphic functions is a separate extension.
+
+## Regressions worth retaining
+
+- A coarse midpoint receipt on the reciprocal's edge from one to three
+  differs from its two independently sampled halves.
+- Two distinct occurrences can share a label. Matching labels does not
+  certify a one-to-one cover or an unchanged numerical contribution.
+- A closed endpoint record cannot distinguish a loop once around zero
+  from an out-and-back path.
+- All sampled denominators may be nonzero with a pole still present on
+  the path. Require a quantitative guard for convergence and the filled
+  region guard for a zero-circulation argument.
+
+## Current native and hand boundary
+
+The inventory reindexing and tagged-copy laws use no printed Lean axioms.
+The grid instances import its existing natural-number geometry.
+The local pairing checker uses no ordered traversal, but the current
+numeric contour assembly still uses finite summation laws. The analytic
+completion and the full period formula have not been checked end to end.
+
+Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
+(6caaee842e94), exit zero c111f2, SHA-256
+699eab4932e6de91dcab173e48648a69f0e741bf900d1f683504749065579668.
