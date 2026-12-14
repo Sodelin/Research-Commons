@@ -14,6 +14,11 @@ Read the [whole-language generality audit](GENERALITY-AUDIT.md) for weakening, r
 | **Symmetry and analytic algebra** | [Quarter-turns and mirrors](binary-core-v0/SYMMETRY-PLANE.md) transport between switches and unsigned ports. [Perplex numbers](binary-core-v0/PERPLEX.md) have a checked swap, norm and light-coordinate multiplication. [Cauchy bridge](binary-core-v0/CAUCHY-BRIDGE.md) checks the derivative-data relation and the two singular directions. | The analytic chain rule, contour convergence and integral formulas themselves are not proved here. |
 | **Applications and recovered work** | [Recovered foundations](recovered-foundations-v0/README.md) includes six replayed source files for clocks, Robinson arithmetic, tensor, matrix carry and finite replay. The factor/LCM and certificate layers support local arithmetic applications. | Old positive-ground Datalog material is not packaged; local arithmetic certificates do not establish a uniform signed number-theory estimate or global witness coverage. |
 
+## Recent checked packages and calculus applications
+
+- Tree receipts: [finite selector](tree-receipts-v0/README.md), [profile compression](tree-receipts-v0/PROFILE-COMPRESSION.md), and [complete witness replay](tree-receipts-v0/WITNESS-REPLAY.md).
+- Calculus: [local refinement](mesh-certificate-v0/LOCAL-REFINEMENT.md), [existing checker integration test](mesh-certificate-v0/REFRESH-SMOKE.md), [fixed and moving tracks](mesh-certificate-v0/TWO-CALCULUS-TRACKS.md), [moving-strip bounds](mesh-certificate-v0/MOVING-STRIP.md), [midpoint producer](mesh-certificate-v0/MIDPOINT-STRIP.md), and [rational limit bridge](mesh-certificate-v0/MIDPOINT-TO-LIMIT.md). These links distinguish limit arguments by hand from checked finite pieces. They are not silently added to the frozen Lean dependency inventory.
+
 ## Develop by reuse, not new notation
 
 1. **One production path.** Keep plain Lean, the explicit proof and the checked contract. Use the dependency gate where the claim depends on a weaker foundation. Add shorthand only for patterns that actually repeat, and check what it expands to. A new spelling is not a new result.
