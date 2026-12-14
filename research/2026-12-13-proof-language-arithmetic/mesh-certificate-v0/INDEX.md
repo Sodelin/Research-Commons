@@ -241,3 +241,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Derivative-only integral tests and finite replay](FTC-DERIVATIVE-ONLY-GAUGE-CUT.md): defines the gauge integral's strict tests without the primitive, identifies the endpoint increment when a primitive exists, and separates the finite arithmetic checker from its analytic evidence.
 
 - [Derivative-only cut existence, seams, and sharp acceptance](FTC-CUT-EXISTENCE-AND-SEAMS.md): Cauchy criterion comparing independent partitions, exact seam addition with localized obligations, compactness-free zero width, and eventual completeness of rational replay.
+
+- [Forward accumulation rates and reusable checks](FTC-FORWARD-RATES-AND-REUSABLE-CHECKS.md): signed rational secants at arbitrary represented centers, intrinsic gluing under explicit seam decisions, and cached verification invariant under independent rational recoding.
