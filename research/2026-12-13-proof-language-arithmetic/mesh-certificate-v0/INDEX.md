@@ -279,3 +279,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Exact closed polygons, bounded simple-pole obstruction, and partial radix factors](CLOSED-POLYGON-AND-SIMPLE-POLE-OBSTRUCTION.md)
 
 - [Simple reciprocal square, Gaussian obstruction, and all-base suffix visibility](SIMPLE-RECIPROCAL-SQUARE-AND-SUFFIX-VISIBILITY.md)
+
+- [Geometric circle length, rational enclosures, and exact all-base suffix counts](GEOMETRIC-CIRCLE-AND-EXACT-SUFFIX-COUNT.md)
