@@ -1,0 +1,9 @@
+# Gauge recovery, quantitative turn witnesses, and adaptive lower bounds
+
+**Calculus.** [TubeAutomatic](TubeAutomatic.lean) obtains a gauge integral agreeing with actual primitive differences from ordinary anchored pointwise derivative witnesses and cofinal finite weakly tagged divisions. Tags need no equality or side certificates. Pointwise continuity and invariance under endpoint recoding follow from the ordinary local derivative, rather than being inputs. The proof does not infer existence of the cofinal divisions from merely positive local radii. [TubeMatch](TubeMatch.lean) and [TubeWeakFTC](TubeWeakFTC.lean) give ordinary cut agreement under their stated mesh/Cauchy and tag conditions. This complements, but does not assume, an ordinary integral in the gauge construction.
+
+**Turns.** [TurnSharp](TurnSharp.lean) proves that a full incoming rational frame at effort k yields a four-site witness accepted at effort 2k on the same snapshots, independently of the number of sites. To certify for represented points at the stronger effort requires the stated read precision 32k. No optimality claim for the factor two.
+
+**Arithmetic.** [PanelAdaptive](PanelAdaptive.lean) proves that any deterministic decision tree with singleton-positive queries, more than one label, and tolerance of t adversarial flips needs worst-case depth at least N(t+1)−1. In the coprime physical channel this matches the fixed distinct-panel price at Hamming distance 2t+1. Thus adapting the query to replies does not lower the worst-case count in this model. The fixed-panel correction and the general tree lower bound are separate declarations; an explicit compiler from that fixed decoder to a tree is not in this module.
+
+[Independent Lean 4.19 replay](GAUGE-RECOVERY-AND-ADAPTIVE-LOWER-BOUND-RECEIPT.txt): 46 named probes, none reporting axioms. The audited declarations still have hypotheses and use the checker's ordinary rules.

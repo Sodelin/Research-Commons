@@ -323,3 +323,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [The forward FTC from data, distinct panels and turn boundaries](./FTC-FROM-UNIFORM-DATA-AND-DISTINCT-PANELS.md): constructs the integral without a supplied primitive or integral, with finite optimization and three-outcome turn certification (2026-12-14).
 
 - [Reverse FTC with local covers, sharp turn witnesses, and distinct-panel costs](./REVERSE-FTC-LOCAL-COVERS-AND-SHARP-COSTS.md): represented reverse calculus under explicit coverage, sharp four-site witnesses, and direct panel pricing (2026-12-14).
+
+- [Gauge recovery, quantitative turn witnesses, and adaptive lower bounds](./GAUGE-RECOVERY-AND-ADAPTIVE-LOWER-BOUND.md): cofinal weak subdivisions, fixed turn effort, and optimal worst-case adaptive readout bounds (2026-12-14).
