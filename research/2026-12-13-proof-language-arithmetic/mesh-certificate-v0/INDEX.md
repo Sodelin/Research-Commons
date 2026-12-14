@@ -181,3 +181,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Rational-window integral](RATIONAL-WINDOW-INTEGRAL.md): supply, exact precision cutoff, full cut and two-sided adjacent-window addition from interior existence and a Lipschitz bound.
 
 - [Constructed affine density](CONSTRUCTED-AFFINE-DENSITY.md): the defining equation supplies all readings and the optimal Lipschitz constant; no separate density premise for cut or addition.
+
+- [Exact affine integral and local secants](AFFINE-INTEGRAL-SECANTS.md): exact cut identification, the sharp endpoint secant bound, and a bounded total density that fails Cauchy.
