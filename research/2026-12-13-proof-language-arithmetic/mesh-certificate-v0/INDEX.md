@@ -269,3 +269,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Finite polygon chord sums, represented grids, and odd divisibility](FINITE-POLYGON-AND-REPRESENTED-GRID.md)
 
 - [Endpoint receipts, represented subintervals, and exact even-divisor states](ENDPOINT-RECEIPTS-AND-REPRESENTED-WINDOWS.md)
+
+- [Local strict FTC, exact pole-cleared contour example, and raw divisor compiler](LOCAL-FTC-AND-EXACT-POLE-FIXTURE.md)
