@@ -327,3 +327,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Gauge recovery, quantitative turn witnesses, and adaptive lower bounds](./GAUGE-RECOVERY-AND-ADAPTIVE-LOWER-BOUND.md): cofinal weak subdivisions, fixed turn effort, and optimal worst-case adaptive readout bounds (2026-12-14).
 
 - [Constructing gauge divisions and testing adaptive thresholds](./GAUGE-ATLAS-AND-ADAPTIVE-THRESHOLDS.md): certified gauge atlas, reduced turn witness search, and adaptive radix-power bounds (2026-12-14).
+
+- [Disappearing exceptions, no-loss turn witnesses, and noisy adaptive search](./WEIGHTED-EXCEPTIONS-AND-NO-LOSS-TURNS.md): exact integral without continuity, same-effort turn reduction, and provably optimal small noisy channels (2026-12-14).

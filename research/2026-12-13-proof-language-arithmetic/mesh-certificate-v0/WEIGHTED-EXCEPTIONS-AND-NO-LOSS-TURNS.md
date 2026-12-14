@@ -1,0 +1,9 @@
+# Disappearing exceptions, no-loss turn witnesses, and noisy adaptive search
+
+**Integral without continuity.** [SpikeIntegral](SpikeIntegral.lean) transfers exact strict cuts from a Cauchy baseline to another supplied ordinary mesh family. At each requested accuracy, all deviations lie within a small common tolerance plus a finite weighted set of exceptional points; at most two positive-width cells can use the same marked point. Point identity is witnessed, not decided. [SpikeLeast](SpikeLeast.lean) independently supplies and proves zero integral on every positive represented subinterval of [0,1] for rational tags assigned the reciprocal of their least positive denominator. [SpikeSquare](SpikeSquare.lean) verifies the all-tag upper bound 3/M for rational outer endpoints and mesh less than 1/(2M²). This is not a derivative recovery theorem, a decision of irrationality, or a verified matching worst-case lower bound.
+
+**Turns.** [TurnQuarter](TurnQuarter.lean) completes the no-loss theorem for every positive integer effort. Full rational incoming coverage implies a four-entry witness on the same frame at the same effort. [TurnCap](TurnCap.lean) excludes the relevant longer chordless configurations algebraically. The faster predecessor scan remains verified only under doubled effort.
+
+**Arithmetic.** [PowerRobust](PowerRobust.lean) builds an adaptive binary-query strategy tolerating t adversarial flips from a noiseless depth-k strategy, with worst-case depth at most (t+1)k+t. It proves the exact worst-case adaptive repeated depth 3t+2 for three- and four-label radix-power channels, all flip budgets. Larger-channel noisy optimality is not claimed.
+
+[Independent Lean 4.19 replay](WEIGHTED-EXCEPTIONS-AND-NO-LOSS-TURNS-RECEIPT.txt): 69 named probes, none reporting axioms. The stated theorem hypotheses and foundation rules remain distinct from that audit.
