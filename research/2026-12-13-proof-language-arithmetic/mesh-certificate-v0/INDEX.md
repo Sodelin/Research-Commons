@@ -245,3 +245,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Forward accumulation rates and reusable checks](FTC-FORWARD-RATES-AND-REUSABLE-CHECKS.md): signed rational secants at arbitrary represented centers, intrinsic gluing under explicit seam decisions, and cached verification invariant under independent rational recoding.
 
 - [Completed-endpoint secants and seam continuity](FTC-COMPLETED-SECANTS-AND-SEAM-CONTINUITY.md): forward FTC for two represented approaches, intrinsic addition without exact side decisions under seam continuity, and reusable checker under certified regrouping.
+
+- [Derived subinterval integrability, bounded seams, and raw ratios](FTC-SUBINTERVALS-BOUNDED-SEAMS-AND-RAW-RATIOS.md): supplies the forward FTC frame from pointwise continuity, replaces seam continuity by a bounded strip, and verifies signed ratio computation and composition without representative normalization.
