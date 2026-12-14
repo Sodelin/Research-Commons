@@ -311,3 +311,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Tubed tags, open semicircles and fault coverage](./TUBED-TAGS-AND-ANTIPODE-TEST.md): verified strict-window recovery from independent precision witnesses, exact rational witnesses for nonantipodal edges, and single-flip readout coverage (2026-12-14).
 
 - [Represented meshes, common turn guards and exact suffix repetition](./REPRESENTED-MESH-FTC-AND-JOINT-TURN-GUARDS.md): independently timed seam additivity, a sharp joint semicircle criterion, and tight redundancy for power moduli (2026-12-14).
+
+- [Local calculus, anchored turn tests and exact correction](./LOCAL-FTC-ANCHORED-TURNS-AND-EXACT-CORRECTION.md): pointwise forward recovery, sharp anchored triple sufficiency, and optimal correction of physical suffix replies (2026-12-14).
