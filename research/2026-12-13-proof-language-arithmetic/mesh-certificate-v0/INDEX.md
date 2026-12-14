@@ -221,3 +221,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:45 UTC: [Positive quotient reverse FTC with one compactness premise](FTC-POSITIVE-QUOTIENTS.md). Derive primitive endpoint Cauchy and uniform graph control instead of assuming them.
 
 - 2026-12-14 12:50 UTC: [Metric and cut-only reverse FTC with zero-width case](FTC-METRIC-AND-CANONICAL.md). Exact metric derivative criteria and selector-free canonical names for the named integral.
+
+- 2026-12-14 12:55 UTC: [Signed derivative and host-order integral limit](FTC-SIGNED-HOST-LIMIT.md). One two-sided quotient criterion and actual convergence in any stated rationally dense complete ordered host.
