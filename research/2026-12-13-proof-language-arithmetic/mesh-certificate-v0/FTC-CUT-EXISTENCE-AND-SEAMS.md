@@ -1,0 +1,15 @@
+# Existence, addition, and exact verification for derivative-only cuts
+2026-12-14 13:50 UTC · Nolan Downard research program
+
+- [GaugeCauchy.lean](GaugeCauchy.lean): the derivative-only gauge tests form an inhabited located rounded cut exactly when, for each requested positive precision, one covering gauge and one positive mesh demand make every lower sum and every independently obtained upper sum close in the required direction. Narrowness of each individual ledger is not the criterion. The sufficiency uses a nonnegative interval, binary compactness, and a single-valued assignment up to agreement; necessity uses neither bar compactness nor interval order. Neither direction assumes a primitive or an integral value.
+- [IntrinsicSeam.lean](IntrinsicSeam.lean): for ordered adjacent windows with inhabited cuts, binary bar supply on the two pieces, and compatible slope assignments, the whole-window tests agree with Dedekind addition exactly when the whole window is located. Finite seam feasibility proves one inclusion without that locatedness. This is not an unconditional gluing of locatedness: splitting a cell crossing the seam would require correct tag-side evidence. [DerivativeSeam.lean](DerivativeSeam.lean) derives an actual additivity corollary for the assigned derivative of a supplied primitive, including endpoint splits; no extra assignment uniqueness is needed for the canonical correct-witness assignment.
+- [IntrinsicZero.lean](IntrinsicZero.lean): when two rational endpoint representations describe the same point, every admitted sum is zero and a one-cell sum exists for every positive precision. The tests give exactly zero with just a covering gauge. Neither a primitive, compactness, nor uniqueness of the ordinate is needed here.
+- [GaugeAcceptance.lean](GaugeAcceptance.lean): every arithmetically checked and semantically valid tree accepts true strict endpoints once its demanded precision reaches the larger of the two precision witnesses for the endpoint margins. This is eventual completeness for admitted trees; it is not an algorithm to produce the analytic certificate. [GaugeSharp.lean](GaugeSharp.lean) proves the threshold cannot be weakened in the equal-margin case for arbitrary valid trees, even for the constant-zero primitive. The counterexample need not be a tree compiled by the derivative construction.
+
+Independent Lean 4.19.0 replay (6caaee842e94), exit zero. Of 31 displayed probes, 28 are clear and the three zero-width probes use propext only. No choice or sorry. The analytic conditions are not removed by the axiom report.
+- GaugeCauchy.lean: `0110766c03dbcf9311356811deb3d255f74c7324b25f870632b4d1553bd0984a`
+- GaugeAcceptance.lean: `a4bbb1d9ad4fc8801869935cfc690451d8ea0a0658e1952879c98b12b500c456`
+- GaugeSharp.lean: `18228f89774bdf6a4aa44cb3ddb899034fe92321b8af13c24c6c2f85acd5a9da`
+- IntrinsicSeam.lean: `77ceb4147f8f8103b86cbcc59144b0b5e6a06a78435c747b368a9f389ec63350`
+- DerivativeSeam.lean: `22153b63a626b004642a267d785ff669b4eca51c0a9f4bc26f2bbb8c4979888c`
+- IntrinsicZero.lean: `85cd73402ed456e28062bd63e5443a008058f456da42c20ce14ab1289f730485`

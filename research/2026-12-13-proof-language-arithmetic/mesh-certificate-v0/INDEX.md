@@ -239,3 +239,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Genuine weighted sums and verification without derivative hypotheses](FTC-GENUINE-WEIGHTED-SUMS-AND-AUDIT.md): formalizes actual completed-tag sums; supplied ledgers suffice to verify the result, while pointwise order compares independently charted primitive increments.
 
 - [Derivative-only integral tests and finite replay](FTC-DERIVATIVE-ONLY-GAUGE-CUT.md): defines the gauge integral's strict tests without the primitive, identifies the endpoint increment when a primitive exists, and separates the finite arithmetic checker from its analytic evidence.
+
+- [Derivative-only cut existence, seams, and sharp acceptance](FTC-CUT-EXISTENCE-AND-SEAMS.md): Cauchy criterion comparing independent partitions, exact seam addition with localized obligations, compactness-free zero width, and eventual completeness of rational replay.
