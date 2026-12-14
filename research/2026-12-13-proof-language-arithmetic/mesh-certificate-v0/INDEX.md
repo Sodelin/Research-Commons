@@ -62,3 +62,7 @@ completion and the full period formula have not been checked end to end.
 Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 (6caaee842e94), exit zero c111f2, SHA-256
 699eab4932e6de91dcab173e48648a69f0e741bf900d1f683504749065579668.
+
+### Relation-only readouts
+
+- [RelationalReadout.lean](RelationalReadout.lean): transfers universal checks across any compatible two-sided covering relation, without uniqueness, finite enumeration, labels, or induction. For a decidable equivalence relation, invariant Boolean probes distinguish exactly its classes. A finite analytic bracket test transfers when the actual payload is preserved; this supplies neither the bracket nor convergence. Lean 4.19.0, source SHA-256 `fc9e217fb2fcca955f676ddd4dca2d44b7e9e4608c3e6c5aec3083c348a3c4a8`; zero exit, only the complete probe test uses `propext`, other displayed theorems no axioms. Conceptually extends TimeFreeIncidence; standalone Init import.
