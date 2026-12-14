@@ -1,0 +1,5 @@
+# Exact reciprocal window from a positive separation
+
+Nolan Downard's derivation-language project, late checked addition from the real-number lane. Given an explicit positive rational lower bound and a rational center close enough to that lower bound in the precise sense in the theorem, the [exact core](CauchyInverseCore.lean) proves that every rational in the input interval is positive and its reciprocal lies in the prescribed output interval. The input precision is a direct integer polynomial in the denominator of the supplied lower bound and the requested output precision; no real-valued floor or limit is required. The source proves the exact determinant swap that makes reciprocal errors transparent.
+
+Scope: a cleared integer lemma for an interval, not yet the inverse operation on the completed quotient or a theorem of complex differentiation. Stock Lean 4.19.0 accepted all seven printed results with propext only. SHA-256 `74c20493043c1173b10653611e8a320e8cc28bf8b09b621a06ffb2db085fe7c8`.
