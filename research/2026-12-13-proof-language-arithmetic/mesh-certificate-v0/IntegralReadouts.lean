@@ -1,5 +1,6 @@
 import UnitCauchy
 import RelationalTail
+import SignedOrderCore
 set_option autoImplicit false
 namespace IntegralReadouts
 open ModulusZone TableSupply
@@ -7,7 +8,7 @@ open ModulusZone TableSupply
 def result {G : Value → Value → Prop} {n : Nat} {hn : 0<n}
     (t : ArbitraryTag.Table G (unitGrid n hn)) : Value :=
   ⟨CoordinateStocks.score (unitGrid n hn) t.val,
-    Int.ofNat n*t.S, Int.mul_pos (Int.ofNat_lt.mpr hn) t.pos⟩
+    Int.ofNat n*t.S, SignedOrderCore.mulPos (unitGrid n hn).stockPos t.pos⟩
 
 -- This is a relation of every admitted table's output, not a sequence
 -- chosen from those tables.
@@ -62,6 +63,8 @@ theorem disjoint {G : Value → Value → Prop}
     (u : RelationalTail.Upper (outputs G) p) : False :=
   RelationalTail.disjoint (cofinal supply respect) l u
 
+#print axioms result
+#print axioms outputs
 #print axioms disjoint
 #print axioms cofinal
 #print axioms cauchy
