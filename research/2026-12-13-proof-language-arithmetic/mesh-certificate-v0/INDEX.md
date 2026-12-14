@@ -189,3 +189,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Cauchy graph transport and endpoint motion](CAUCHY-GRAPH-ENDPOINTS.md): selector-free graph lifting, exact cut shifts, and a bounded Pell-name obstruction.
 
 - [Moving endpoint integral cuts](MOVING-ENDPOINT-INTEGRALS.md): cofinal certified fixed-window readings produce a Cauchy cut for ordered named endpoints without a common raw-table cutoff.
+
+- [Named-endpoint additivity](NAMED-INTEGRAL-ADDITION.md): rational restriction, exact zero at equal limits, sign reversal, and ordered three-endpoint composition without synchronized samples.
