@@ -119,3 +119,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Whole square with arbitrary tagged sides](UNMATCHED-SQUARE-LOOP.md): removes reflected midpoint matching and the zero-node restriction from the square’s imaginary contour comparison and strict names. Four independent tagged sides give the same full-loop tests as the circle. Independent weighted positive-stock band pooling also verified.
 
 - [Actual triangles and arbitrary polygons](TRIANGLE-AND-POLYGON-HARD-PASS.md): Lean derives quadratic midpoint cancellation from one vertex separator and splits any guarded closed integer polygon into a signed diamond reference plus an exact finite roster of local defects. The analytic gluing between the two is still open.
+
+- [Actual polygon contour, common stock, and free triangle tags](ACTUAL-POLYGON-CONTOUR.md): verified inverse-square winding residual for constructed uniform midpoint polygon receipts; distinct-stock oriented edge cancellation and arbitrary tags on uniform triangle partitions. Reference-diamond normalization and arbitrary nonuniform partitions remain separate.
