@@ -263,3 +263,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Unary primality limit and agreement of integral constructions](UNARY-PRIME-LIMIT-AND-INTEGRAL-AGREEMENT.md)
 
 - [Binary primality limit, polygon meshes, and ordinary tags](BINARY-PRIME-LIMIT-AND-POLYGON-MESH.md)
+
+- [Fixed-radix primality limit, completed tags, and actual crossing chords](RADIX-PRIME-LIMIT-AND-CROSSING-CHORDS.md)
