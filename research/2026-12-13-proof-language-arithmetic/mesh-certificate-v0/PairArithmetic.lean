@@ -148,3 +148,51 @@ theorem joinBand {a b c u v L R : Int}
 #print axioms distributeLeft
 #print axioms cut
 end PairArithmetic
+
+namespace PairArithmetic
+
+theorem zeroTimes (v : Int) : 0*v=0 := (timesComm _ _).trans (Int.mul_zero _)
+theorem next (n : Nat) (v : Int) : Int.ofNat (n+1)*v=Int.ofNat n*v+v := by
+  change (Int.ofNat n+1)*v=_
+  rw [distributeLeft,Int.one_mul]
+
+theorem natTimes (k : Nat) (x y : Int) :
+    Int.ofNat k*(x*y)=(Int.ofNat k*x)*y := by
+  induction k with
+  | zero =>
+    change 0*(x*y)=(0*x)*y
+    rw [zeroTimes,zeroTimes,zeroTimes]
+  | succ k ih => rw [next,next,distributeLeft,ih]
+
+theorem wt (k n : Nat) (x y : Int) :
+    Int.ofNat (k*n)*(x*y)=Int.ofNat k*x*(Int.ofNat n*y) := by
+  change Int.ofNat k * Int.ofNat n * (x*y)=_
+  rw [←natTimes,←natTimes]
+  rw [timesComm x y,natTimes n y x,timesComm _ x]
+
+theorem combine {x y a b u v : Int} (p : -x≤a-b ∧ a-b≤x) (q : -y≤u-v ∧ u-v≤y) :
+    -(x+y)≤a+u-(b+v) ∧ a+u-(b+v)≤x+y := by
+  rw [flipSum,←subJoin]
+  exact ⟨orderJoin p.1 q.1, orderJoin p.2 q.2⟩
+
+theorem negOrder {a b : Int} (h : a≤b) : -b≤ -a := by
+  change Int.NonNeg (-a - -b)
+  rw [Int.sub_eq_add_neg,Int.neg_neg,comm]
+  exact h
+
+theorem compare {x y a b c : Int} (p : -x≤a-b ∧ a-b≤x) (q : -y≤c-b ∧ c-b≤y) :
+    -(x+y)≤a-c ∧ a-c≤x+y := by
+  have n : -(c-b)=b-c := by
+    rw [Int.sub_eq_add_neg,flipSum,Int.neg_neg,comm];rfl
+  have l := negOrder q.2
+  have r := negOrder q.1
+  rw [n] at l r
+  rw [Int.neg_neg] at r
+  have eq : a-b+(b-c)=a-c := (comm _ _).trans (close c b a)
+  rw [←eq,flipSum]
+  exact ⟨orderJoin p.1 l, orderJoin p.2 r⟩
+
+#print axioms wt
+#print axioms combine
+#print axioms compare
+end PairArithmetic
