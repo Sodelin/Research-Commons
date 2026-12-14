@@ -165,3 +165,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Coherent names and weighted overlaps](COHERENT-OVERLAYS.md): exact crossing without an exact shared value, weighted overlap bounds, and axiom-free signed floor construction.
 
 - [Constructed geometric overlay](GEOMETRIC-OVERLAY.md): axiom-free exact row/column widths and direction-blind geometry; finite comparison of the two original tagged scores through the constructed matrix.
+
+- [Independently scaled rational grids](INDEPENDENT-COORDINATE-STOCKS.md): native coverage and weighted scores transport from different abscissa stocks into one geometric overlay.
