@@ -129,3 +129,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Blind scale-reduction test and four separate analysis reductions](SCALE-BLIND-AND-ANALYSIS-REDUCTIONS.md): both models build scale-independent exact receipts and prove the literal evaluator obstruction. Also verified signed polygon thresholds, least common stock for guarded uniform or uneven cellwise payments, guarded subdivision, and Euler-series Cauchy data with rational separation.
 
 - [Circle, ellipse, and constants from finite arithmetic](CIRCLE-ELLIPSE-AND-CONSTANTS.md): Gaussian exponential partial-sum receipts reuse the Euler recurrence at one, the fifth-turn trace gives the golden quadratic, and exact elliptical chords isolate a single anisotropy correction to the circle. The analytic limit bridges are separate.
+
+- [Ellipse length receipts, mesh convergence argument, and golden split](ELLIPSE-PERIMETER-RECEIPTS.md): Lean verifies constructive one-tick roots, exact secant variation, sharp axis guard and a single-chord obstruction; the end-to-end arbitrary-mesh contraction is presently hand-checked. Golden-angle algebra verified separately from logarithmic-spiral interpretation.
