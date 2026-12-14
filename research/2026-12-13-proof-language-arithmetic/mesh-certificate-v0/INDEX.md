@@ -135,3 +135,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Turns first and ellipse overlap](TURNS-FIRST-AND-ELLIPSE-OVERLAY.md): exact static phase plus winding, signed turn/power transport derived from the measured full turn, native two-hop ellipse comparison, constructive clearing stock and arbitrary-grid aggregation. The last raw-chart instantiation and whole analytic perimeter theorem remain separate.
 
 - [Full turn in diameters](DiameterTurns.lean): same finite readouts and both strict threshold tests as a half turn in radii, via a purely linear stock change. Native Lean 4.19 exit zero; `[propext, Quot.sound]`. SHA-256 `fc5c0ec95b960afa74edb2864fff4dfd411e184f69f4339529d7ec6897685992`. Does not remove quadratic metric structure from unrelated constructions.
+
+- [Area and volume from signed boundary certificates](BOUNDARY-AREA-AND-VOLUME.md): six verified lanes yield exact support-weighted area, constructive product intervals, a perimeter/diameter collision, quantitative circle squeeze, static sector compatibility, and apex-independent volume. Ordinary completed circle area is still a separate interpretation.
