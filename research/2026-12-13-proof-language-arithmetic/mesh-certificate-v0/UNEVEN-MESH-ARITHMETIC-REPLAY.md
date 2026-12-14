@@ -1,0 +1,5 @@
+# An exact arithmetic result using the existing uneven-mesh proof
+
+The [general transfer audit](FTC-ARITHMETIC-TRANSFER-AUDIT.md) checks independent arithmetic benchmarks. This companion actually invokes ProofBodyUnevenMesh.meshSquareTelescopes from the prior intrinsic calculus package. Odd widths give square endpoints. Reading the checked telescope back on this mesh proves, for every n, that six times the sum of each square times the next odd width, plus four times the cube of n, is three times the fourth power of n plus n. Lean also computes the four-term sum directly as 86.
+
+This is a standard polynomial sum identity rederived through the project’s existing proof objects, not a new number-theory theorem. The entire standalone source was replayed on stock Lean 4.19.0, exit zero, SHA-256 `4b8cce3103f2abb59340431ae85ba307490a07513c7552eeeefc2fd66c823514`. The two general readback results list propext and Quot.sound, while the intrinsic mesh telescope and concrete numeral readback list no axioms. That does not claim the ambient foundation has no primitives.
