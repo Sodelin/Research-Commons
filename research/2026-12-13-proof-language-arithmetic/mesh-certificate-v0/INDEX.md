@@ -265,3 +265,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Binary primality limit, polygon meshes, and ordinary tags](BINARY-PRIME-LIMIT-AND-POLYGON-MESH.md)
 
 - [Fixed-radix primality limit, completed tags, and actual crossing chords](RADIX-PRIME-LIMIT-AND-CROSSING-CHORDS.md)
+
+- [Finite polygon chord sums, represented grids, and odd divisibility](FINITE-POLYGON-AND-REPRESENTED-GRID.md)
