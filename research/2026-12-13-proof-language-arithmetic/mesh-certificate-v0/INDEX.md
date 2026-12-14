@@ -195,3 +195,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Width cancellation and axiom-free named addition](INTEGRAL-WIDTH-CANCELLATION.md): positive named widths determine unique normalized rates without a quotient primitive.
 
 - [Named secant convergence](NAMED-SECANT-CONVERGENCE.md): fixed windows, convergence along shrinking paths, and a full supplied-Cauchy cut construction with no printed axioms.
+
+- [Named-cut accumulation FTC](NAMED-ACCUMULATION-FTC.md): under the bounded Lipschitz framework, genuine accumulated-value difference quotients converge to the lifted density, without printed axioms.
