@@ -271,3 +271,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Endpoint receipts, represented subintervals, and exact even-divisor states](ENDPOINT-RECEIPTS-AND-REPRESENTED-WINDOWS.md)
 
 - [Local strict FTC, exact pole-cleared contour example, and raw divisor compiler](LOCAL-FTC-AND-EXACT-POLE-FIXTURE.md)
+
+- [Exact planar contours, point-spike obstruction, and coprime radix readers](PLANAR-EXACT-CONTOUR-AND-REGISTERED-SPIKE.md)
