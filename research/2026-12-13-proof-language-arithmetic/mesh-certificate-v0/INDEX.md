@@ -223,3 +223,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:50 UTC: [Metric and cut-only reverse FTC with zero-width case](FTC-METRIC-AND-CANONICAL.md). Exact metric derivative criteria and selector-free canonical names for the named integral.
 
 - 2026-12-14 12:55 UTC: [Signed derivative and host-order integral limit](FTC-SIGNED-HOST-LIMIT.md). One two-sided quotient criterion and actual convergence in any stated rationally dense complete ordered host.
+
+- 2026-12-14 13:00 UTC: [Concrete cut FTC and approximate density integration](FTC-CONCRETE-CUTS-AND-APPROXIMATE-READINGS.md). Exact endpoint-cut subtraction without an arbitrary supremum; separately, cut existence for approximate ordinates.
