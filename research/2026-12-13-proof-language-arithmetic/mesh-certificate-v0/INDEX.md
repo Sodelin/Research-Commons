@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-14 05:28 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-14 05:30 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named finite statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -17,6 +17,7 @@ unless the source explicitly imports the earlier module.
 | Exact scalar and complex receipts | [QuotientSwitch.lean](QuotientSwitch.lean), [GaussianReciprocal.lean](GaussianReciprocal.lean) | Checked joining re-encoded rational seams, cleared inverse algebra, and the all-direction reciprocal error certificate. The arbitrary real-coordinate derivative lift is hand only. |
 | Cancellation versus curvature | [TriangleBoundary.lean](TriangleBoundary.lean), [MidpointRatio.lean](MidpointRatio.lean), [PairedContourJoin.lean](PairedContourJoin.lean) | Checked shared-edge cancellation, complex-linear versus conjugate-linear boundary terms, exact triangular cubic, paired-cell quartic, and direct scalar sum reduction. The aggregate bound takes local cap and scale data as inputs. A coarse midpoint sample need not equal the corresponding refined readings. |
 | Exact winding data | [ExactCrossing.lean](ExactCrossing.lean) | Checked positive-ray crossing from oriented endpoints, half-open treatment, positive rescaling, reverse/split consistency, and an endpoint-only counterexample. Does not yet identify with the contour's numerical value. |
+| Geometric weights and circle directions | [GeometricShares.lean](GeometricShares.lean) | Checked area shares from a side relation, precise chord and endpoint comparisons, and rational direction composition before angle measure. The arc-length identification of the period is still open in Lean. |
 | One full period | [SquarePeriod.lean](SquarePeriod.lean) | Checked finite square readings, quarter-turn and reflection, cleared comparison of samples. The rational cut, the polygon-to-square reduction, and identification with geometric tau are hand, not kernel-checked. |
 | Parallel rational calculus and guard supply | [Tagged quadrature](GUARDED-QUOTIENT-CALCULUS.md), [Bernstein guards](BERNSTEIN-DENOMINATOR-GUARDS.md), [guard transport](GUARD-TRANSPORT.md), [adaptive covers](BERNSTEIN-COVERS.md), [ratio hull](RATIO-HULL-SIX-LANE.md) | Checked rational-mesh families, all-degree refinements, leafwise guards and quotient enclosure. Useful ingredients for analytic transport; not a completed integral theorem for every function. |
 
