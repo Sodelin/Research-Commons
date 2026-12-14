@@ -251,3 +251,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Five observable ratio behaviors and a constructive step integral](FIVE-RATIO-BEHAVIORS-AND-UNDECIDED-STEP.md): exact minimal factorability summaries, continuity recovered from rational-neighbor charts, and closed-band integration without deciding undecided step tags.
 
 - [Rational data recover represented density, step meshes, and unknown ratios](RATIONAL-DENSITY-STEP-MESH-AND-HIDDEN-RATIOS.md): derives completed density without preassigned values, ordinary convergence for every fine signed-step grid, and binary witnesses for independent unknown ratio seams.
+
+- [Action divisibility, planar rates, and mixed integrals](ACTION-DIVISIBILITY-PLANAR-AND-MIXED-CALCULUS.md): defines primes by preserved properties, checks shared-displacement real-parameter calculus for complex and split-complex coordinates, and proves exact mixed step/continuous integration.
