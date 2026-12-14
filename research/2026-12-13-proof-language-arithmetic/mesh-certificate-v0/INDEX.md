@@ -131,3 +131,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Circle, ellipse, and constants from finite arithmetic](CIRCLE-ELLIPSE-AND-CONSTANTS.md): Gaussian exponential partial-sum receipts reuse the Euler recurrence at one, the fifth-turn trace gives the golden quadratic, and exact elliptical chords isolate a single anisotropy correction to the circle. The analytic limit bridges are separate.
 
 - [Ellipse length receipts, mesh convergence argument, and golden split](ELLIPSE-PERIMETER-RECEIPTS.md): Lean verifies constructive one-tick roots, exact secant variation, sharp axis guard and a single-chord obstruction; the end-to-end arbitrary-mesh contraction is presently hand-checked. Golden-angle algebra verified separately from logarithmic-spiral interpretation.
+
+- [Turns first and ellipse overlap](TURNS-FIRST-AND-ELLIPSE-OVERLAY.md): exact static phase plus winding, signed turn/power transport derived from the measured full turn, native two-hop ellipse comparison, constructive clearing stock and arbitrary-grid aggregation. The last raw-chart instantiation and whole analytic perimeter theorem remain separate.
