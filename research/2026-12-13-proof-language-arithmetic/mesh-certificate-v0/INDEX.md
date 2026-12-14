@@ -257,3 +257,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Minimal divisibility and planar division](MINIMAL-DIVISIBILITY-AND-PLANAR-DIVISION.md): finite observer with exact optimal state count, precise division scope for complex and split-complex pairs, and cut-test translation independent of convergence.
 
 - [Joint divisibility, segment calculus, and piecewise meshes](JOINT-DIVISIBILITY-SEGMENT-AND-PIECEWISE-MESH.md): minimal joint cycle, exact oriented segment reduction, and integrability criteria for independent seam-aligned grids.
+
+- [Marked-cycle minimization, straight-segment convergence, and unaligned meshes](MARKED-CYCLE-AND-UNALIGNED-MESH.md)
