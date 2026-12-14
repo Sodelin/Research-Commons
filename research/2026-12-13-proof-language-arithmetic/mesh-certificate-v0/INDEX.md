@@ -153,3 +153,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Static bracket readings](STATIC-READOUT.md): axiom-free finite comparison of independent rational readouts; separation from real completion and actual infinitesimals.
 
 - [Relation-only proof and arithmetic interpretation](RELATION-AND-NOTATION.md): a symbol-free-of-arithmetic bracket kernel, checked obstruction, explicit numerical adapter and expanded instance audit.
+
+- [Reciprocal and degree](RECIPROCAL-AND-GRADE.md): axiom-free relational inversion and a checked positive monomial instance; distinct from ordinary real completion.
