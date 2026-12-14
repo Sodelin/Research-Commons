@@ -1,0 +1,9 @@
+# Constructing gauge divisions and testing adaptive thresholds
+
+**Analysis.** [TubeCoverFTC](TubeCoverFTC.lean) constructs the cofinal weakly tagged divisions from finite certified rosters of rational cores on a positive rational outer interval. The rosters are ordered by inverse radius, cover rational sites, and carry represented tag and ordinate witnesses whose admitted radius dominates their core width. Radius-based thinning handles overlapping cores. [TubeCoarse](TubeCoarse.lean) derives Cauchy primitive reliability and recoding from supply and one coarse local chart rather than assuming those properties. No compactness or choice is used to create a roster from bare pointwise radii. The ordinary bridge has additional matching and Cauchy obligations.
+
+**Turns.** [TurnSpine](TurnSpine.lean) obtains a fixed cycle anchor from deterministic predecessors, then checks at most two candidates per listed index. It retains effort 2k under full incoming rational coverage at effort k, and its represented transfer uses the stated frame precision. This certifies candidate count, not a kernel-verified full runtime or optimal margin.
+
+**Arithmetic.** [PowerAdaptive](PowerAdaptive.lean) proves the exact noiseless adaptive depth for radix powers and a repeated-threshold noisy construction; for every exponent at least three it strictly improves worst-case query count versus a fixed panel at any flip budget. The counting converse is a Hamming-ball recurrence, not an exact general noisy optimum. [PowerPeak](PowerPeak.lean) shows each informative threshold must be repeated at least 2t+1 times on some path under t allowed flips, so per-path distinctness fails when t is positive and the exponent is nonzero. These maxima cannot be summed over separate paths.
+
+[Independent Lean 4.19 replay](GAUGE-ATLAS-AND-ADAPTIVE-THRESHOLDS-RECEIPT.txt): 41 named probes, none reporting axioms.

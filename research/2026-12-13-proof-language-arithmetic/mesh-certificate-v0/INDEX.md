@@ -325,3 +325,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Reverse FTC with local covers, sharp turn witnesses, and distinct-panel costs](./REVERSE-FTC-LOCAL-COVERS-AND-SHARP-COSTS.md): represented reverse calculus under explicit coverage, sharp four-site witnesses, and direct panel pricing (2026-12-14).
 
 - [Gauge recovery, quantitative turn witnesses, and adaptive lower bounds](./GAUGE-RECOVERY-AND-ADAPTIVE-LOWER-BOUND.md): cofinal weak subdivisions, fixed turn effort, and optimal worst-case adaptive readout bounds (2026-12-14).
+
+- [Constructing gauge divisions and testing adaptive thresholds](./GAUGE-ATLAS-AND-ADAPTIVE-THRESHOLDS.md): certified gauge atlas, reduced turn witness search, and adaptive radix-power bounds (2026-12-14).
