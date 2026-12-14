@@ -163,3 +163,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Rounded modulus-zone plan](ROUNDED-ZONE-PLAN.md): signed floor certificates, strict uniform cell widths, independent proxy compatibility, and same-statement axiom removal from ModulusZone.
 
 - [Coherent names and weighted overlaps](COHERENT-OVERLAYS.md): exact crossing without an exact shared value, weighted overlap bounds, and axiom-free signed floor construction.
+
+- [Constructed geometric overlay](GEOMETRIC-OVERLAY.md): axiom-free exact row/column widths and direction-blind geometry; finite comparison of the two original tagged scores through the constructed matrix.
