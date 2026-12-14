@@ -303,3 +303,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Uniform rational derivative rates, guarded turn refinement, and exact panel decoding](UNIFORM-RATIONAL-RATES-AND-GUARDED-TURN-REFINEMENT.md)
 
 - [Both calculus directions for certified rational programs, avoiding rays, and one-bit limits](BIDIRECTIONAL-CALCULUS-FOR-CERTIFIED-RATIONAL-PROGRAMS.md)
+
+- [Formula-independent increment recovery, reference-independent turn counts, and exact parity](FORMULA-INDEPENDENT-INCREMENT-RECOVERY-AND-TURN-COUNTS.md)
