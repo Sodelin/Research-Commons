@@ -205,3 +205,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:05 UTC: [Reverse calculus from endpoint-only pair tests](FTC-ENDPOINT-PAIR-TESTS.md). Same endpoint cut from weaker local receipts; a native example exposes the missing compatibility when intermediate values disagree.
 
 - 2026-12-14 12:10 UTC: [Single-anchor and gauge reverse calculus](FTC-RIGHT-ANCHOR-AND-GAUGES.md). Derive the other endpoint conditions on the uniform route; remove the uniform derivative cutoff on the covered gauge route.
+
+- 2026-12-14 12:15 UTC: [Gauge atlas construction and Pell seam obstruction](FTC-GAUGE-COVERAGE.md). Construct the grid from aligned open charts; positive radii at rational points alone cannot do so.
