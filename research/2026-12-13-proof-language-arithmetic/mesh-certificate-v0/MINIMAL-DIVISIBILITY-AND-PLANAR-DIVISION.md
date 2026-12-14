@@ -1,0 +1,14 @@
+# Minimal divisibility observations, planar division, and nonconvergent cuts
+2026-12-14 14:55 UTC · Nolan Downard research program
+
+- [FiniteLabels.lean](FiniteLabels.lean) gives an actual cyclic observer for a positive divisor, whose states are its proper prefix positions. Every state is reached and a suitable trailing input distinguishes any two. Replacing all preservation predicates by this one observer preserves divisibility for every input. [SlotCount.lean](SlotCount.lean) identifies the states with Fin of the divisor's unary length and proves that every deterministic unary machine exact on all inputs needs that many distinguishable states. This is an optimal state count for one fixed-divisor recognizer, not a per-example separation lower bound, optimal running time, or a prime distribution claim. Natural counts and earlier splice proofs enter the audit.
+- [PlanarAlgebra.lean](PlanarAlgebra.lean) calculates operations on independently encoded rational coordinate pairs for a basis with any integer square. [PlanarDivision.lean](PlanarDivision.lean) proves that uniquely dividing every numerator is possible exactly when the determinant is nonzero; the inverse is explicit and no pair must first be put into lowest terms. For ordinary complex coordinates every nonzero divisor works. For split-complex coordinates both diagonals must be excluded, even at nonzero points. A singular multiplier may solve particular numerators, but not uniquely for all. Rational coordinate algebra, not general complex differentiability.
+- [MixedShift.lean](MixedShift.lean) proves exact translation of both strict tests when adding a finite signed step expression, even without an existence, supplied-value, or Cauchy premise. It also transfers the bare IsCut property in both directions. [MixedDivergence.lean](MixedDivergence.lean) checks why this is not convergence: one total bounded binary rational graph gives readings zero and one on different tags of the same arbitrarily fine grid. Every such finite step shift retains supply and non-Cauchy behavior. The translation identities hold but do not name a real value.
+
+Independent stock Lean 4.19.0 replay (6caaee842e94) exit zero; all 45 displayed probes report no axiom dependencies. The divisor-three executable readout for 0, 4, 6 is true, false, true. Definitions, structural rules, and mathematical theorem hypotheses remain explicit.
+- FiniteLabels.lean: `ef569e3edc3424f152bafd4264c888b53ac7ba3d32556e6f87ab6804f5c0261e`
+- SlotCount.lean: `105356fcbc3b41288f62479b72f72b8ccb9240a073f9f0eabae05afac3695780`
+- PlanarAlgebra.lean: `409d4e23bb6033065ab495220b44df35277ced35183a11912cc7c4e83ef9b7f3`
+- PlanarDivision.lean: `26d7f3a6398045eacbc284b0a37bc5f061c4a482ba3698fbb89a06565f34c2c7`
+- MixedShift.lean: `95adeaeee63aab6a943a9f252084ae8a2be85d874efec415d884f55d0968f4fa`
+- MixedDivergence.lean: `c61df3b05141936fbfdcfcb25eac9d1a97a1470a58462799a97128bd24f420a0`

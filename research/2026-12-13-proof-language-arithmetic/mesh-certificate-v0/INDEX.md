@@ -253,3 +253,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Rational data recover represented density, step meshes, and unknown ratios](RATIONAL-DENSITY-STEP-MESH-AND-HIDDEN-RATIOS.md): derives completed density without preassigned values, ordinary convergence for every fine signed-step grid, and binary witnesses for independent unknown ratio seams.
 
 - [Action divisibility, planar rates, and mixed integrals](ACTION-DIVISIBILITY-PLANAR-AND-MIXED-CALCULUS.md): defines primes by preserved properties, checks shared-displacement real-parameter calculus for complex and split-complex coordinates, and proves exact mixed step/continuous integration.
+
+- [Minimal divisibility and planar division](MINIMAL-DIVISIBILITY-AND-PLANAR-DIVISION.md): finite observer with exact optimal state count, precise division scope for complex and split-complex pairs, and cut-test translation independent of convergence.
