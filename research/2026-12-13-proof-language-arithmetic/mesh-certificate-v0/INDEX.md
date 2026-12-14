@@ -237,3 +237,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Completed-tag gauge convergence](FTC-COMPLETED-GAUGE-CONVERGENCE.md): arbitrary certified finite partitions recover both strict tests of the primitive endpoint change without derivative continuity. Includes a checked ordinary-mesh obstruction and a finite quotient-separation gate.
 
 - [Genuine weighted sums and verification without derivative hypotheses](FTC-GENUINE-WEIGHTED-SUMS-AND-AUDIT.md): formalizes actual completed-tag sums; supplied ledgers suffice to verify the result, while pointwise order compares independently charted primitive increments.
+
+- [Derivative-only integral tests and finite replay](FTC-DERIVATIVE-ONLY-GAUGE-CUT.md): defines the gauge integral's strict tests without the primitive, identifies the endpoint increment when a primitive exists, and separates the finite arithmetic checker from its analytic evidence.
