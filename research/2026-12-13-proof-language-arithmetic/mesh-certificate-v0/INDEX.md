@@ -309,3 +309,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Completed endpoint families, safe turn edges, and physical suffix limits](COMPLETED-ENDPOINT-FAMILIES-AND-SAFE-TURN-EDGES.md)
 
 - [Tubed tags, open semicircles and fault coverage](./TUBED-TAGS-AND-ANTIPODE-TEST.md): verified strict-window recovery from independent precision witnesses, exact rational witnesses for nonantipodal edges, and single-flip readout coverage (2026-12-14).
+
+- [Represented meshes, common turn guards and exact suffix repetition](./REPRESENTED-MESH-FTC-AND-JOINT-TURN-GUARDS.md): independently timed seam additivity, a sharp joint semicircle criterion, and tight redundancy for power moduli (2026-12-14).
