@@ -203,3 +203,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:00 UTC: [Reverse FTC from coherent cell readings](REVERSE-LOCAL-FTC.md). Local extensions now build the actual remainder ledger instead of assuming it.
 
 - 2026-12-14 12:05 UTC: [Reverse calculus from endpoint-only pair tests](FTC-ENDPOINT-PAIR-TESTS.md). Same endpoint cut from weaker local receipts; a native example exposes the missing compatibility when intermediate values disagree.
+
+- 2026-12-14 12:10 UTC: [Single-anchor and gauge reverse calculus](FTC-RIGHT-ANCHOR-AND-GAUGES.md). Derive the other endpoint conditions on the uniform route; remove the uniform derivative cutoff on the covered gauge route.
