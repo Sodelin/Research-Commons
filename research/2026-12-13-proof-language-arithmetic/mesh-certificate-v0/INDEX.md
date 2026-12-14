@@ -183,3 +183,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Constructed affine density](CONSTRUCTED-AFFINE-DENSITY.md): the defining equation supplies all readings and the optimal Lipschitz constant; no separate density premise for cut or addition.
 
 - [Exact affine integral and local secants](AFFINE-INTEGRAL-SECANTS.md): exact cut identification, the sharp endpoint secant bound, and a bounded total density that fails Cauchy.
+
+- [Local rational integral slopes](LOCAL-INTEGRAL-SLOPE.md): all-tag finite bounds, a raw-grid converse, and strict slope brackets for supplied convergent interval cuts.
