@@ -213,3 +213,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:25 UTC: [Located-cut meshes, binary coverage, and axiom-clean ordinary convergence](FTC-CUT-MESH-AND-CLEAN-OSCILLATION.md). Prove coverage cost and show that uniform oscillation genuinely weakens Lipschitz control.
 
 - 2026-12-14 12:30 UTC: [Common local secant bands to unrestricted tagged sums](FTC-SECANT-BAND-BRIDGE.md). Fully composed named reverse theorem with its explicit local-band, oscillation and compactness hypotheses.
+
+- 2026-12-14 12:35 UTC: [Anchored mean bridge, counterexample and dense tags](FTC-ANCHORED-COMPARISON.md). Distinguish an isolated anchored derivative from interval order; derive all-secant bounds from completed one-center order and remove tag totality.
