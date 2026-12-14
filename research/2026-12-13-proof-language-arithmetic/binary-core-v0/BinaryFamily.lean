@@ -18,3 +18,4 @@ import BinaryFamily.ContextualMeaning
 import BinaryFamily.UnsignedClock
 import BinaryFamily.SwitchClock
 import BinaryFamily.ClockTower
+import BinaryFamily.SymmetryPlane
