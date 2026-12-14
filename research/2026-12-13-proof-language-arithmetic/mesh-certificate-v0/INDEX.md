@@ -173,3 +173,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Sampler-free relational readouts](SAMPLER-FREE-READOUT.md): finite table supply, a verified representation obstruction, all-table Cauchy agreement and strict integral tests; no global sampler or selected table sequence.
 
 - [Relational integral cut](RELATIONAL-INTEGRAL-CUT.md): full two-sided rational cut properties for actual sampler-free integral readouts, plus optimal fixed-stock strict brackets.
+
+- [Readout dependency reduction](READOUT-DEPENDENCY-REDUCTION.md): unchanged arbitrary-tag and sampler-free Cauchy/locatedness proofs, now with no printed axioms.

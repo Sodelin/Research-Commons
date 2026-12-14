@@ -1,7 +1,8 @@
 import CoordinateStocks
+import SignedOrderCore
 set_option autoImplicit false
 namespace ArbitraryTag
-open CoordinateStocks ModulusZone OverlayGeometry
+open CoordinateStocks ModulusZone OverlayGeometry SignedOrderCore PairArithmetic
 
 -- An extensional rational graph of ordinate readings. No global sampler
 -- needs choosing here: only the actually used points need readings.
@@ -27,12 +28,44 @@ theorem affine {a b : Int} (p : Grid a b) (f : Nat → Int) (k h : Int) :
       roll (fun i => (p.node (i+1)-p.node i)*(k*f i+h)) n =
         k*roll (fun i => (p.node (i+1)-p.node i)*f i) n+(p.node n-p.node 0)*h := by
     induction n with
-    | zero => simp [roll]
+    | zero =>
+      change 0=k*0+(p.node 0-p.node 0)*h
+      rw [Int.mul_zero,diag,zeroTimes,Int.add_zero]
     | succ n ih =>
-      rw [roll,ih,roll]
-      simp only [Int.mul_add,Int.add_mul,Int.mul_sub,Int.sub_mul,Int.mul_comm,Int.mul_left_comm,Int.mul_assoc]
-      omega
-  simpa only [WindowGeometry.score,p.first,p.final] using aux p.last
+      rw [roll,ih,roll,distribute (p.node (n+1)-p.node n),switch _ k,shuffle,
+          ←distribute k,←distributeLeft,close]
+  have z := aux p.last
+  rw [p.first,p.final] at z
+  exact z
+
+private theorem subOrder {a b c d : Int} (p : a≤b) (q : c≤d) :
+    a-d ≤ b-c := orderJoin p (negOrder q)
+
+private theorem distance {a b x c d y z r s : Int}
+    (p : a≤x) (q : x≤b) (u : a≤z) (v : z<b) (w : b-a ≤ r)
+    (p' : c≤y) (q' : y≤d) (u' : c≤z) (v' : z<d) (w' : d-c≤s) :
+    -(r+s)≤x-y ∧ x-y≤r+s := by
+  have right := tri (subOrder q u) w
+  have left := tri (subOrder (weak v) p) w
+  have right' := tri (subOrder q' u') w'
+  have left' := tri (subOrder (weak v') p') w'
+  have l := orderJoin right' left
+  have r' := orderJoin right left'
+  rw [comm (y-z),close,comm s] at l
+  rw [comm (x-z),close] at r'
+  have e := negOrder l
+  rw [diff] at e
+  exact ⟨e,r'⟩
+
+private theorem shift {a b c : Int} (p : a-b≤c) : a≤b+c := by
+  have h := orderJoin p (refl b)
+  rw [Int.sub_eq_add_neg,asc,comm (-b),inverse,Int.add_zero,comm c] at h
+  exact h
+
+private theorem unshift {a b c : Int} (p : a≤b+c) : a-b≤c := by
+  have h := orderJoin p (refl (-b))
+  rw [comm b c,asc,inverse,Int.add_zero] at h
+  exact h
 
 variable {G : Value → Value → Prop} {M : Int} {p q : Native}
 theorem one_sided (lip : Lip G M) (h : SameInterval p q)
@@ -54,22 +87,23 @@ theorem one_sided (lip : Lip G M) (h : SameInterval p q)
     change j<q.last at hj
     have x := WindowGeometry.left_witness pos
     dsimp only [lift,liftOther] at x
-    have i1 := Int.mul_le_mul_of_nonneg_right (A.inside i hi).1 (Int.le_of_lt q.stockPos)
-    have i2 := Int.mul_le_mul_of_nonneg_right (A.inside i hi).2 (Int.le_of_lt q.stockPos)
-    have j1 := Int.mul_le_mul_of_nonneg_right (B.inside j hj).1 (Int.le_of_lt p.stockPos)
-    have j2 := Int.mul_le_mul_of_nonneg_right (B.inside j hj).2 (Int.le_of_lt p.stockPos)
-    have mi := Int.mul_le_mul_of_nonneg_right (A.mesh i hi) (Int.le_of_lt q.stockPos)
-    have mj := Int.mul_le_mul_of_nonneg_right (B.mesh j hj) (Int.le_of_lt p.stockPos)
-    rw [Int.sub_mul] at mi mj
-    have z := lip _ _ _ _ (A.valid i hi) (B.valid j hj) H
-      (by dsimp only [H]; omega) (by dsimp only [H]; omega)
+    have i1 := rightScale q.stockPos (A.inside i hi).1
+    have i2 := rightScale q.stockPos (A.inside i hi).2
+    have j1 := rightScale p.stockPos (B.inside j hj).1
+    have j2 := rightScale p.stockPos (B.inside j hj).2
+    have mi := rightScale q.stockPos (A.mesh i hi)
+    have mj := rightScale p.stockPos (B.mesh j hj)
+    rw [subTimes] at mi mj
+    have dist := distance i1 i2 x.1 x.2.1 mi j1 j2 x.2.2.1 x.2.2.2 mj
+    have z := lip _ _ _ _ (A.valid i hi) (B.valid j hj) H dist.1 dist.2
     change D*(A.val i*B.S-B.val j*A.S)≤E at z
-    rw [Int.mul_sub,Int.mul_comm (A.val i),Int.mul_comm (B.val j),← Int.mul_assoc,← Int.mul_assoc] at z
-    omega
+    rw [timesSub,timesComm (A.val i),timesComm (B.val j),← slide,← slide] at z
+    rw [Int.add_zero]
+    exact shift z
   rw [affine,affine,scale_score,scale_score_other,Int.mul_zero,Int.add_zero] at main
   dsimp only [D,H,E] at main ⊢
-  simp only [Int.mul_sub,Int.sub_mul,Int.mul_assoc] at main ⊢
-  omega
+  rw [timesSub,←slide _ B.S,←slide _ A.S]
+  exact unshift main
 
 theorem both (lip : Lip G M) (h : SameInterval p q) (A : Table G p) (B : Table G q) :
     let D := p.stock*q.stock
@@ -82,10 +116,10 @@ theorem both (lip : Lip G M) (h : SameInterval p q) (A : Table G p) (B : Table G
   refine ⟨?_,one_sided lip h A B⟩
   have g := one_sided lip (show SameInterval q p from ⟨h.1.symm,h.2.symm⟩) B A
   dsimp only at g ⊢
-  rw [←h.1,←h.2,Int.mul_comm q.stock p.stock,Int.mul_comm B.S A.S,
-      Int.add_comm (B.h*p.stock), Int.mul_sub] at g
-  rw [Int.mul_sub]
-  omega
+  rw [←h.1,←h.2,timesComm q.stock p.stock,timesComm B.S A.S,
+      comm (B.h*p.stock), timesSub] at g
+  rw [timesSub,←diff (_*_) (_*_)]
+  exact negOrder g
 
 #print axioms one_sided
 #print axioms both
