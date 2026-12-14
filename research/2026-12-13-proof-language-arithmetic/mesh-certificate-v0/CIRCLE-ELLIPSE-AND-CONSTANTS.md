@@ -1,0 +1,13 @@
+# Three exact extensions from the circle construction
+
+These proofs start with integer arithmetic and rationally encoded finite data. They neither presume the constants as definitions nor assert a deduction with no rules at all.
+
+- [ExponentialReceipt](ExponentialReceipt.lean): constructs the Gaussian numerator recurrence for one extra term in a complex exponential partial sum. At the real unit, every finite numerator reduces exactly to the earlier Euler-number recurrence after removing its input scale. Along the imaginary axis the powers exhibit the four-step rotation cycle. This is a finite algebraic bridge, not uniform convergence of the complex exponential, its identification with geometric angle, or its period. Euler's formula explains why those *additional* steps connect Euler's number to the half turn; see [NIST DLMF 4.2.24](https://dlmf.nist.gov/4.2.E24).
+- [FifthTurn](FifthTurn.lean): the cleared trace of a circle point after five equal turns factors exactly. At a nonidentity point closing after five turns, its shifted projected trace satisfies the golden quadratic. In the first positive fifth-turn position it is the positive root, giving the usual diagonal-to-side ratio, equivalently twice the cosine of a tenth of a full turn. Choosing that geometric branch and identifying its angle with the contour's named full turn are interpretive steps, not additional Lean theorems in this file. This is a relation to pentagon geometry, not a claim that the golden ratio numerically determines the circular period by itself.
+- [EllipseChord](EllipseChord.lean): use the same rational chart as the circle and independently stretch its two coordinates. Every pair of chart points satisfies an exact cleared squared-chord identity. The circle chord expression survives, with exactly one correction weighted by the difference between the squared axes. The diagonal formula gives the square-root quartic appearing in the limiting speed; the circular specialization is a perfect square. The proof does not complete the perimeter limit. The ellipse is not itself an elliptic curve. Its arc-length problem gives an elliptic integral when the axes differ; see [NIST ellipse arc length](https://dlmf.nist.gov/19.30.i) and [general elliptic integrals](https://dlmf.nist.gov/19.2.i).
+
+Native Lean 4.19.0 `6caaee842e94` exit zero for all three, no choice or sorry in displayed statements. Base imports are Init or previously checked ProductName. SHA-256:
+
+- EllipseChord: `987094087c98e20d1ff9be3a69cf35a8cff2185b231fd2774612a47cdd1b0055`
+- ExponentialReceipt: `65f10e931b910a71b63228d253c1b105083883d5ef1cada94c567a0065cb7901`
+- FifthTurn: `a7441c683ca1eec35cbfd9d7c1e641dea58079fbd2584542655400d78e592b2f`
