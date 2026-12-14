@@ -20,3 +20,5 @@ import BinaryFamily.SwitchClock
 import BinaryFamily.ClockTower
 import BinaryFamily.SymmetryPlane
 import BinaryFamily.ClockShapeMatch
+import BinaryFamily.TacticLesson
+import BinaryFamily.Perplex
