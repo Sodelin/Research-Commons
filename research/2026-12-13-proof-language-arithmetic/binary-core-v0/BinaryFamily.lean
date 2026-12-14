@@ -16,3 +16,4 @@ import BinaryFamily.SharedPassing
 import BinaryFamily.GuardedEffect
 import BinaryFamily.ContextualMeaning
 import BinaryFamily.UnsignedClock
+import BinaryFamily.SwitchClock
