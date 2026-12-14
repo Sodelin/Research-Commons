@@ -227,3 +227,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 13:00 UTC: [Concrete cut FTC and approximate density integration](FTC-CONCRETE-CUTS-AND-APPROXIMATE-READINGS.md). Exact endpoint-cut subtraction without an arbitrary supremum; separately, cut existence for approximate ordinates.
 
 - [Reverse calculus with approximate ordinates](FTC-APPROXIMATE-REVERSE-AND-CONTINUITY.md): pointwise centered anchors suffice for the certified integral to recover the primitive increment; arbitrary represented continuity and concrete cut translation checked separately.
+
+- [Signed derivatives and represented approaches](FTC-SIGNED-AND-REPRESENTED-APPROACHES.md): extends anchored quotients beyond rational arguments, derives the approximate reverse theorem from explicit signed derivative and continuity data, and removes density and partition premises for collapsed windows.
