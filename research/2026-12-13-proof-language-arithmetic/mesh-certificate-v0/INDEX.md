@@ -283,3 +283,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Geometric circle length, rational enclosures, and exact all-base suffix counts](GEOMETRIC-CIRCLE-AND-EXACT-SUFFIX-COUNT.md)
 
 - [Geometric turn supremum, accelerated rational brackets, and an all-base minimal compiler](GEOMETRIC-TURN-SUPREMUM-AND-MINIMAL-COMPILER.md)
+
+- [Completed circle polygons and compact minimal-state transition certificates](COMPLETED-CIRCLE-POLYGONS-AND-TRANSITION-CERTIFICATE.md)
