@@ -313,3 +313,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Represented meshes, common turn guards and exact suffix repetition](./REPRESENTED-MESH-FTC-AND-JOINT-TURN-GUARDS.md): independently timed seam additivity, a sharp joint semicircle criterion, and tight redundancy for power moduli (2026-12-14).
 
 - [Local calculus, anchored turn tests and exact correction](./LOCAL-FTC-ANCHORED-TURNS-AND-EXACT-CORRECTION.md): pointwise forward recovery, sharp anchored triple sufficiency, and optimal correction of physical suffix replies (2026-12-14).
+
+- [One whole integral and a local derivative](./ONE-WHOLE-INTEGRAL-LOCAL-FTC.md): derives local integration windows and interior forward FTC without an assumed primitive (2026-12-14).
