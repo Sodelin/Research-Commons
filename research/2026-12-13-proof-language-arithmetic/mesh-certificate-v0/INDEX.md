@@ -299,3 +299,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Represented endpoint reports, completed turns, and per-pair shortest suffixes](REPRESENTED-ENDPOINT-REPORTS-AND-COMPLETED-TURNS.md)
 
 - [Six lanes: fixed quadrature meshes, exact quotient residuals, turn lifts and minimum suffix panels](SIX-LANE-FIXED-MESH-TURN-LIFT-AND-MINIMUM-PANELS.md)
+
+- [Uniform rational derivative rates, guarded turn refinement, and exact panel decoding](UNIFORM-RATIONAL-RATES-AND-GUARDED-TURN-REFINEMENT.md)
