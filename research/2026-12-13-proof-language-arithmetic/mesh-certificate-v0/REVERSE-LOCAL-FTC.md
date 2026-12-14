@@ -1,0 +1,9 @@
+# Reverse FTC from coherent cell readings
+
+`ReverseLocal.reverse` proves Cauchy convergence of the rational-grid integral, validity of its strict cut, and both cut comparisons to the primitive endpoint difference. Instead of assuming a finished ledger, it assembles one from local transitions between actual late primitive readings.
+
+For each precision a **uniform mesh bound** is supplied. Within that bound, for every cell and admitted tag, every sufficiently late left reading extends to a right reading as late as requested and obeys the cellwise error bound. The late cutoffs themselves can vary from cell to cell; only the two endpoint primitive families must be supplied and Cauchy. Tagged-window supply follows from strictly interior graph supply. Repeated nodes are allowed. The proof propagates the cutoff requirements over a finite chain; this uses finite induction, not physical time, a global selector, or assumed window convergence.
+
+Failure mode for a weaker hypothesis: each short cell having some compatible pair is insufficient if those pairs cannot share node values. On a unit interval, set left endpoint readout to zero, right endpoint readout to one, both values available at each interior node, and density zero. Any cell shorter than the whole interval can have a zero local change, yet a coherent chain of zero changes cannot connect the fixed endpoints. This explanatory example is not a separate Lean declaration here.
+
+Stock Lean 4.19.0 (6caaee842e94), independent replay of the generalization lane by the audit lane and root: `chain`, `ledger` and `reverse` report no axioms. Source SHA-256: `5ed7100c11d7a419205e6a57089308187313ea1129ed3365beb52a4fc99b6b33`. The bridge from ordinary differentiability to the local transition premise remains unproved; this checkpoint does not identify the integral with Mathlib's ordinary real one.

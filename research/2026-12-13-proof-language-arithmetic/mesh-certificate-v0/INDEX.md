@@ -199,3 +199,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Named-cut accumulation FTC](NAMED-ACCUMULATION-FTC.md): under the bounded Lipschitz framework, genuine accumulated-value difference quotients converge to the lifted density, without printed axioms.
 
 - 2026-12-14 11:55 UTC: [Local FTC, signed readouts, and reverse-window bridge](LOCAL-FTC-AND-ORIENTATION.md). Replace global Lipschitz by local oscillation; determine reflection from endpoint exchange; derive the reverse cut from a stated remainder certificate.
+
+- 2026-12-14 12:00 UTC: [Reverse FTC from coherent cell readings](REVERSE-LOCAL-FTC.md). Local extensions now build the actual remainder ledger instead of assuming it.
