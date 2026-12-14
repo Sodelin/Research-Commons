@@ -273,3 +273,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Local strict FTC, exact pole-cleared contour example, and raw divisor compiler](LOCAL-FTC-AND-EXACT-POLE-FIXTURE.md)
 
 - [Exact planar contours, point-spike obstruction, and coprime radix readers](PLANAR-EXACT-CONTOUR-AND-REGISTERED-SPIKE.md)
+
+- [Derived complex and split-complex pole guards and whole-radix divisibility](DERIVED-POLE-GUARDS-AND-RADIX-CHAIN.md)
