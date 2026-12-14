@@ -267,3 +267,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Fixed-radix primality limit, completed tags, and actual crossing chords](RADIX-PRIME-LIMIT-AND-CROSSING-CHORDS.md)
 
 - [Finite polygon chord sums, represented grids, and odd divisibility](FINITE-POLYGON-AND-REPRESENTED-GRID.md)
+
+- [Endpoint receipts, represented subintervals, and exact even-divisor states](ENDPOINT-RECEIPTS-AND-REPRESENTED-WINDOWS.md)
