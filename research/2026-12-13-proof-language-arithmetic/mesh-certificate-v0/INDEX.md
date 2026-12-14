@@ -175,3 +175,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Relational integral cut](RELATIONAL-INTEGRAL-CUT.md): full two-sided rational cut properties for actual sampler-free integral readouts, plus optimal fixed-stock strict brackets.
 
 - [Readout dependency reduction](READOUT-DEPENDENCY-REDUCTION.md): unchanged arbitrary-tag and sampler-free Cauchy/locatedness proofs, now with no printed axioms.
+
+- [Adjacent-window addition](WINDOW-ADDITION.md): exact sampler-free joins at every permitted precision and the conditional whole-window lower-cut addition theorem.
