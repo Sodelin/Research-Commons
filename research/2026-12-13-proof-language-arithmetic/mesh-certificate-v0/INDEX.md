@@ -145,3 +145,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [From local bounds to analysis](LOCAL-BOUNDS-TO-ANALYSIS.md): hand-proved common-refinement criterion for metric length, accumulation, and the local fundamental-theorem step. Separates finite compatibility, narrowing, and real interpretation.
 
 - [Merge and readout kernel](MergeReadout.lean): shared refinements force crossed bounds; order-only narrowness gives locatedness; compatible independently indexed bands transport the lower readout in either direction when the hypotheses hold both ways. Native Lean 4.19 exit zero, no axioms printed for all four theorems. SHA-256 `6947e4024cab10af8575b9a9cff1d59071b3134ba37e8141ede94db059c53dee`. Concrete analytic instances remain separate.
+
+- [Arithmetic to both FTC directions](ARITHMETIC-TO-FTC.md): six lanes, native finite tagged additivity and weighted residual telescope; hand bridges, exact missing hypotheses, and new arithmetic and topology questions are separately scoped.
