@@ -233,3 +233,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Irrational ordinates in reverse calculus](FTC-IRRATIONAL-ORDINATE-FIXTURE.md): every supplied Cauchy slope name gives a linear fixture, including a checked Pell slope with no exact rational ordinate at any tag.
 
 - [Completed-tag partitions, the Pell root, and quotient supply](FTC-COMPLETED-TAGS-AND-PELL-ROOT.md): derives cell control without derivative continuity, removes compactness for the irrational linear fixture, and isolates the constructive cost of replacing apartness with non-agreement.
+
+- [Completed-tag gauge convergence](FTC-COMPLETED-GAUGE-CONVERGENCE.md): arbitrary certified finite partitions recover both strict tests of the primitive endpoint change without derivative continuity. Includes a checked ordinary-mesh obstruction and a finite quotient-separation gate.
