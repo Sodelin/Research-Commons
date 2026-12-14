@@ -307,3 +307,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Formula-independent increment recovery, reference-independent turn counts, and exact parity](FORMULA-INDEPENDENT-INCREMENT-RECOVERY-AND-TURN-COUNTS.md)
 
 - [Completed endpoint families, safe turn edges, and physical suffix limits](COMPLETED-ENDPOINT-FAMILIES-AND-SAFE-TURN-EDGES.md)
+
+- [Tubed tags, open semicircles and fault coverage](./TUBED-TAGS-AND-ANTIPODE-TEST.md): verified strict-window recovery from independent precision witnesses, exact rational witnesses for nonantipodal edges, and single-flip readout coverage (2026-12-14).
