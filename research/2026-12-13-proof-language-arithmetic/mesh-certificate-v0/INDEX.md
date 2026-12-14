@@ -209,3 +209,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 12:15 UTC: [Gauge atlas construction and Pell seam obstruction](FTC-GAUGE-COVERAGE.md). Construct the grid from aligned open charts; positive radii at rational points alone cannot do so.
 
 - 2026-12-14 12:20 UTC: [Completed covers and unrestricted tagged calculus](FTC-COMPLETED-COVER-AND-ORDINARY.md). Compile finite balls without a common stock; derive ordinary convergence from uniform oscillation; certify what can fail outside the covered tags.
+
+- 2026-12-14 12:25 UTC: [Located-cut meshes, binary coverage, and axiom-clean ordinary convergence](FTC-CUT-MESH-AND-CLEAN-OSCILLATION.md). Prove coverage cost and show that uniform oscillation genuinely weakens Lipschitz control.
