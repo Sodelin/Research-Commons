@@ -333,3 +333,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Sharp spike mesh rates, same-effort witness search, and one-flip queries](./SHARP-SPIKE-MESH-AND-SAME-EFFORT-SEARCH.md): a matching lower witness, streaming turn compression, and an adaptive sphere-gap bound (2026-12-14).
 
 - [Finite budgets for superposed exceptions and counted proof search](./FINITE-EXCEPTION-BUDGETS-AND-QUERY-COUNTS.md): exact finite-subsum integral stability, counted same-effort turn search, and a sharp threshold counterstate (2026-12-14).
+
+- [Signed integral invariance and exact query barriers](./SIGNED-INVARIANCE-AND-EXACT-QUERY-BARRIERS.md): all-oriented subwindow invariance, a scoped quadratic oracle lower bound, and verified noisy threshold optimization (2026-12-14).
