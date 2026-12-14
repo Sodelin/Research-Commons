@@ -1,0 +1,7 @@
+# Unsigned distinction and cancellation
+
+A deterministic clock with four states distinguishes the two-, three-, and five-tick actions from a single fixed seed: along the four-cycle their final states are 2, 3, and 1. All three-state ticks and seeds are covered by the checked Fin 3 table; none distinguishes all three. Fewer than three states cannot contain three distinct final states. Thus four is the exact minimum under this observation model: one total deterministic transition, one fixed seed, inspect its final state only. The clock does not label all numbers or distinguish their complete traces.
+
+For orientation, put two unsigned proof bodies on ordered ports. Cancel one constructor from both ports while both are nonempty. Lean proves this preserves the original two-port cross-splice meaning, leaves one port empty, cancels matching inputs completely, and commutes with flipping the ports. Flipping can still change the represented difference; no sign bit or built-in integer order appears in this cancellation code. Port distinction preserves direction; erasing the distinction is not an equivalent model when orientation can be observed.
+
+Joint Lean 4.19.0 build exit 0, 28 steps. Source SHA-256 98b465ba6086edc27871648890539f8e584b7cfb0b8d7ac783374a8c0907697d. New cancellation lemmas print no named axioms. The three-state finite check reports propext and Quot.sound only. Finite recursion and the observations just specified remain.
