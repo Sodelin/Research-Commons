@@ -231,3 +231,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Signed derivatives and represented approaches](FTC-SIGNED-AND-REPRESENTED-APPROACHES.md): extends anchored quotients beyond rational arguments, derives the approximate reverse theorem from explicit signed derivative and continuity data, and removes density and partition premises for collapsed windows.
 
 - [Irrational ordinates in reverse calculus](FTC-IRRATIONAL-ORDINATE-FIXTURE.md): every supplied Cauchy slope name gives a linear fixture, including a checked Pell slope with no exact rational ordinate at any tag.
+
+- [Completed-tag partitions, the Pell root, and quotient supply](FTC-COMPLETED-TAGS-AND-PELL-ROOT.md): derives cell control without derivative continuity, removes compactness for the irrational linear fixture, and isolates the constructive cost of replacing apartness with non-agreement.
