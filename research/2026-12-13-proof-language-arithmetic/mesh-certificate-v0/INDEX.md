@@ -277,3 +277,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Derived complex and split-complex pole guards and whole-radix divisibility](DERIVED-POLE-GUARDS-AND-RADIX-CHAIN.md)
 
 - [Exact closed polygons, bounded simple-pole obstruction, and partial radix factors](CLOSED-POLYGON-AND-SIMPLE-POLE-OBSTRUCTION.md)
+
+- [Simple reciprocal square, Gaussian obstruction, and all-base suffix visibility](SIMPLE-RECIPROCAL-SQUARE-AND-SUFFIX-VISIBILITY.md)
