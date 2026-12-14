@@ -201,3 +201,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - 2026-12-14 11:55 UTC: [Local FTC, signed readouts, and reverse-window bridge](LOCAL-FTC-AND-ORIENTATION.md). Replace global Lipschitz by local oscillation; determine reflection from endpoint exchange; derive the reverse cut from a stated remainder certificate.
 
 - 2026-12-14 12:00 UTC: [Reverse FTC from coherent cell readings](REVERSE-LOCAL-FTC.md). Local extensions now build the actual remainder ledger instead of assuming it.
+
+- 2026-12-14 12:05 UTC: [Reverse calculus from endpoint-only pair tests](FTC-ENDPOINT-PAIR-TESTS.md). Same endpoint cut from weaker local receipts; a native example exposes the missing compatibility when intermediate values disagree.
