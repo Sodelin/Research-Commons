@@ -319,3 +319,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Closed-window calculus and positive obstructions](./CLOSED-WINDOW-CALCULUS-AND-POSITIVE-OBSTRUCTIONS.md): one integral supplies all subwindows, finite turn obstruction certificates, and exact fixed-panel distance (2026-12-14).
 
 - [Additive accumulation, optimal panels and the turn decision boundary](./ADDITIVE-ACCUMULATION-AND-OPTIMAL-PANELS.md): signed cocycle and uniqueness, least physical panel width, and the exact logical cost of total turn coverage (2026-12-14).
+
+- [The forward FTC from data, distinct panels and turn boundaries](./FTC-FROM-UNIFORM-DATA-AND-DISTINCT-PANELS.md): constructs the integral without a supplied primitive or integral, with finite optimization and three-outcome turn certification (2026-12-14).
