@@ -255,3 +255,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Action divisibility, planar rates, and mixed integrals](ACTION-DIVISIBILITY-PLANAR-AND-MIXED-CALCULUS.md): defines primes by preserved properties, checks shared-displacement real-parameter calculus for complex and split-complex coordinates, and proves exact mixed step/continuous integration.
 
 - [Minimal divisibility and planar division](MINIMAL-DIVISIBILITY-AND-PLANAR-DIVISION.md): finite observer with exact optimal state count, precise division scope for complex and split-complex pairs, and cut-test translation independent of convergence.
+
+- [Joint divisibility, segment calculus, and piecewise meshes](JOINT-DIVISIBILITY-SEGMENT-AND-PIECEWISE-MESH.md): minimal joint cycle, exact oriented segment reduction, and integrability criteria for independent seam-aligned grids.

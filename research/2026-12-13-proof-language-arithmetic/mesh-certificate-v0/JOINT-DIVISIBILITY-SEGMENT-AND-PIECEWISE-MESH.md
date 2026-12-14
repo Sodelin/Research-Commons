@@ -1,0 +1,13 @@
+# Joint divisibility, segment calculus, and independent piecewise meshes
+2026-12-14 15:15 UTC · Nolan Downard research program
+
+- [JointCycle.lean](JointCycle.lean) shows the minimum deterministic unary observer for conjunction of two positive divisibility tests has exactly the LCM in reachable states. It recovers both phases from the joint state; reachable phase pairs have unique indices in one joint lap and can be distinguished by a subsequent conjunction test. [JointSavings.lean](JointSavings.lean) proves the number of all product pairs is exactly the GCD times the minimal joint count. With nontrivial GCD, the home position in one cycle paired with one step in the other is a checked unreachable state. The theorem characterizes actual reachable pairs via their joint index, not a new full CRT test from a supplied compatibility equation.
+- [SegmentCell.lean](SegmentCell.lean) checks the exact oriented weighted displacement on an arbitrary rational segment with unrelated coordinate stocks. [SegmentFTC.lean](SegmentFTC.lean) uses dense path samples, uniform continuity of the two unweighted coordinates in the real parameter, and one Bar on the positive window to derive the completed two-coordinate accumulation derivative. Multiplying each sampled value by the fixed tangent preserves the needed uniformity, including zero tangent and split-complex singular tangents. This is not a general contour convergence theorem, holomorphicity claim, or Cauchy formula.
+- [PiecewiseMesh.lean](PiecewiseMesh.lean) treats arbitrary finite trees of seam-aligned rational windows: each piece may have a different rational data relation, scale, precision stage, and signed step perturbation. A supplied cut of the whole is equivalent to each unmixed piece having supplied Cauchy readings. Uniform continuity of each piece's own dense data is sufficient, without one common modulus, matching values at seams, a completed tag sampler, or Bar. Mixed strict tests translate even in divergent cases; if integrable, the exact seam addition identities follow. Grid cells crossing seams are not yet included.
+
+Independent stock Lean 4.19.0 replay (6caaee842e94) exit zero; all 40 displayed probes report no axiom dependencies. Mathematical premises and structural rules remain explicit.
+- JointCycle.lean: `13880b2eba88e9d430da6ffe8751b09a08680cf6856fbffd1560848766654309`
+- JointSavings.lean: `e5c90ea5465b357a42a3432c0a2223021a44b3854f8fd2e75b4451ab3e44fc37`
+- PiecewiseMesh.lean: `6006661bc9f0e284ede5755aef69b38a3c1c01f484cb4debd26cd497608eaace`
+- SegmentCell.lean: `811f52371b1d5e4610db3ce54840183a28d9b6b58f80aa32645ca50c92028de2`
+- SegmentFTC.lean: `3381667fa35b864ca12b6c73f8fada28e6eef55a91d802716659594e9feffc37`
