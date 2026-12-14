@@ -287,3 +287,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Completed circle polygons and compact minimal-state transition certificates](COMPLETED-CIRCLE-POLYGONS-AND-TRANSITION-CERTIFICATE.md)
 
 - [Constructive local circle inverse, exact quadrant-choice cost, and direct machine decoder](CONSTRUCTIVE-CIRCLE-INVERSE-AND-DIRECT-DECODER.md)
+
+- [Constructive whole-circle overlap atlas and exact radix stopping](CONSTRUCTIVE-CIRCLE-ATLAS-AND-EARLY-RADIX-STOP.md)
