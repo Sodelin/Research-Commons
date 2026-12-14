@@ -335,3 +335,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Finite budgets for superposed exceptions and counted proof search](./FINITE-EXCEPTION-BUDGETS-AND-QUERY-COUNTS.md): exact finite-subsum integral stability, counted same-effort turn search, and a sharp threshold counterstate (2026-12-14).
 
 - [Signed integral invariance and exact query barriers](./SIGNED-INVARIANCE-AND-EXACT-QUERY-BARRIERS.md): all-oriented subwindow invariance, a scoped quadratic oracle lower bound, and verified noisy threshold optimization (2026-12-14).
+
+- [Composable receipts and exact search reductions](./COMPOSABLE-RECEIPTS-AND-EXACT-SEARCH-REDUCTIONS.md): series and parallel receipt congruence, sorted angular pruning, and live threshold-state compression (2026-12-14).
