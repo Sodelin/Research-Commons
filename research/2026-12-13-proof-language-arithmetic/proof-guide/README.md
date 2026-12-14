@@ -41,3 +41,7 @@ These JSONL files store file paths, source hashes, replay status, resolved impor
 - **Why audit tactics instead of banning them blindly?** The existing [TacticDependencyControl](../binary-core-v0/tactic-free-six-pass/TacticDependencyControl.lean) compares default simp/omega, an explicit term, and simp restricted to that same term. Some tactics use broader lemmas than needed, but an explicit term can still mention an axiom-dependent library lemma. Recheck the exact theorem and its axiom list after each change. A useful order is to replace automatic instances or broad rewriting, minimize imported lemmas, audit explicit hypotheses, and only then simplify representation. Proof length alone is not a dependency metric.
 
 `#print axioms` does not list parameters, type-class evidence, induction/recursors, kernel rules, or unproved interpretation bridges. Removing a mathematical assumption requires a stronger statement with a proof or a countermodel explaining why not. A no-axiom printout is not a proof from no starting rules.
+
+## Follow-up
+
+[Theorem basis and compatible import profiles](THEOREM-BASIS.md): current finite reductions, verified wrappers, and four frozen import environments.

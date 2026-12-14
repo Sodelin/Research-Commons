@@ -22,7 +22,7 @@ theorem tagged_band (f : Nat → Int) (center E : Int) (off cap : Nat)
     simp only [span,tagged]
     rw [show Int.ofNat (c.1+span p)=Int.ofNat c.1+Int.ofNat (span p) from Int.natCast_add _ _]
     simp only [Int.add_mul]
-    omega
+    constructor <;> omega
 
 theorem both_orientations (f : Nat → Int) (center E : Int) (off cap : Nat)
     (p : List Cell) (h : valid cap p)
@@ -30,7 +30,7 @@ theorem both_orientations (f : Nat → Int) (center E : Int) (off cap : Nat)
     -(Int.ofNat (span p)*E) ≤ -tagged f off p + Int.ofNat (span p)*center ∧
     -tagged f off p + Int.ofNat (span p)*center ≤ Int.ofNat (span p)*E := by
   have a := tagged_band f center E off cap p h band
-  omega
+  constructor <;> omega
 
 #print axioms tagged_band
 #print axioms both_orientations

@@ -24,6 +24,15 @@ theorem atoms_split (f : Nat → Int) (off m n : Nat) :
   | succ n ih =>
     rw [Nat.add_succ,atoms,atoms,ih,Nat.add_assoc,Int.add_assoc]
 
+private theorem join {x y z w A B : Int}
+    (a : -A ≤ x-y ∧ x-y ≤ A) (b : -B ≤ z-w ∧ z-w ≤ B) :
+    -(A+B) ≤ x+z-(y+w) ∧ x+z-(y+w) ≤ A+B := by
+  have e : x+z-(y+w) = (x-y)+(z-w) := by
+    rw [←Int.sub_sub,←Int.add_sub_assoc (x-y),Int.sub_eq_add_neg (a:=x+z),
+      Int.sub_eq_add_neg (a:=x),Int.add_right_comm x z]
+  rw [e,Int.neg_add]
+  exact ⟨Int.add_le_add a.1 b.1,Int.add_le_add a.2 b.2⟩
+
 theorem against_constant (f : Nat → Int) (off n : Nat) (v E : Int)
     (h : ∀ j, j<n → -E≤v-f (off+j) ∧ v-f (off+j)≤E) :
     -(Int.ofNat n*E)≤Int.ofNat n*v-atoms f off n ∧
@@ -36,7 +45,7 @@ theorem against_constant (f : Nat → Int) (off n : Nat) (v E : Int)
     simp only [atoms]
     rw [show Int.ofNat (n+1)=Int.ofNat n+1 from Int.natCast_succ n]
     simp only [Int.add_mul,Int.one_mul]
-    omega
+    exact join p z
 
 def localBound (f : Nat → Int) (cap : Nat) (E : Int) : Prop :=
   ∀ x y, x≤y+cap → y≤x+cap → -E≤f x-f y ∧ f x-f y≤E
@@ -50,12 +59,14 @@ theorem against_atoms (f : Nat → Int) (cap : Nat) (E : Int)
   | cons c cs ih =>
     obtain ⟨ct,cw,rest⟩ := hc
     have p := against_constant f off c.1 (f (off+c.2)) E (fun j hj =>
-      h (off+c.2) (off+j) (by omega) (by omega))
+      h (off+c.2) (off+j) 
+        ((Nat.add_assoc off j cap).symm ▸ Nat.add_le_add_left (Nat.le_trans (Nat.le_trans ct cw) (Nat.le_add_left _ j)) off)
+        ((Nat.add_assoc off c.2 cap).symm ▸ Nat.add_le_add_left (Nat.le_trans (Nat.le_trans (Nat.le_of_lt hj) cw) (Nat.le_add_left _ c.2)) off))
     have r := ih (off+c.1) rest
     simp only [span,tagged,atoms_split]
     rw [show Int.ofNat (c.1+span cs)=Int.ofNat c.1+Int.ofNat (span cs) from Int.natCast_add _ _]
     simp only [Int.add_mul]
-    omega
+    exact join p r
 
 theorem independent_tagged_agreement (f : Nat → Int) (off P Q : Nat) (E F : Int)
     (hf : localBound f P E) (hg : localBound f Q F) (p q : List Cell)
@@ -66,7 +77,15 @@ theorem independent_tagged_agreement (f : Nat → Int) (off P Q : Nat) (E F : In
   have b := against_atoms f Q F hg q off hq
   rw [←extent] at b
   rw [Int.mul_add]
-  omega
+  have l := Int.neg_le_neg b.2
+  have u := Int.neg_le_neg b.1
+  rw [Int.neg_sub] at l
+  rw [Int.neg_sub,Int.neg_neg] at u
+  have i := Int.add_le_add a.1 l
+  have j := Int.add_le_add a.2 u
+  rw [←Int.add_sub_assoc, Int.sub_add_cancel] at i j
+  rw [Int.neg_add]
+  exact ⟨i,j⟩
 
 #print axioms against_atoms
 #print axioms independent_tagged_agreement
@@ -101,7 +120,7 @@ theorem tagged_scale (f g : Nat → Int) (k : Nat) (H : Int)
     rw [←Nat.mul_add,←Nat.mul_add,htail,readback,
       show Int.ofNat (k*c.1)=Int.ofNat k*Int.ofNat c.1 from Int.natCast_mul _ _,Int.mul_add]
     congr 1
-    ac_rfl
+    simp only [Int.mul_assoc,Int.mul_comm,Int.mul_left_comm]
 
 #print axioms scale_valid
 #print axioms tagged_scale

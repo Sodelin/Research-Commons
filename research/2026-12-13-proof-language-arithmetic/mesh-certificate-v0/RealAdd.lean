@@ -55,7 +55,7 @@ theorem close_add (k : Nat) (a b c d : Fraction)
   rw [Int.mul_comm B A,e₁,e₂] at hi
   change -(A*B)≤K*(B*cross a b)+K*(A*cross c d) ∧
     K*(B*cross a b)+K*(A*cross c d)≤A*B
-  omega
+  constructor <;> omega
 
 def addName (a b : Name) : Name where
   value n := fractionAdd (a.value n) (b.value n)

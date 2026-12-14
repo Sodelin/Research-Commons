@@ -39,7 +39,7 @@ theorem average_close (I : Input) (d x h k cap : Nat) (hd : 0<d)
     obtain ⟨l,r⟩ := near y a b
     have z := HH y c l r
     change -E ≤ H y-H c ∧ H y-H c ≤ E at z
-    omega)
+    constructor <;> omega)
   rw [toF,tagged_mul] at band
   change -(S*E)≤D*tagged f x p-S*(D*f c) ∧ D*tagged f x p-S*(D*f c)≤S*E at band
   have B0 : 0≤B := Int.ofNat_zero_le _
@@ -100,7 +100,7 @@ theorem short_secant (I : Input) (d x k cap : Nat) (hd : 0<d)
     close k (average I d x p hs) (I.value d c) := by
   apply average_close I d x (span p) k cap hd p hp hs c hc _ budget
   intro y a b
-  omega
+  constructor <;> omega
 
 theorem close_replace_center (k : Nat) (a b c : Fraction)
     (same : b.num*Int.ofNat c.den=c.num*Int.ofNat b.den)

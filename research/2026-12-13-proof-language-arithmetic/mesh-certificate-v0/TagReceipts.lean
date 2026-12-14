@@ -25,7 +25,7 @@ theorem sum_tag_band (F : Nat → Int) (center E : Int) (x : Nat) (p : List Cell
     simp only [span,tagged]
     rw [show Int.ofNat (a.1+span p)=Int.ofNat a.1+Int.ofNat (span p) from Int.natCast_add _ _]
     simp only [Int.add_mul]
-    omega
+    constructor <;> omega
 
 def rawSamplerSlope (f : Nat → Fraction) (d x : Nat) (p : List Cell)
     (hs : 0<span p) : Fraction :=
