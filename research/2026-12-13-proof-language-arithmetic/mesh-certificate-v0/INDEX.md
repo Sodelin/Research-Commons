@@ -139,3 +139,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Area and volume from signed boundary certificates](BOUNDARY-AREA-AND-VOLUME.md): six verified lanes yield exact support-weighted area, constructive product intervals, a perimeter/diameter collision, quantitative circle squeeze, static sector compatibility, and apex-independent volume. Ordinary completed circle area is still a separate interpretation.
 
 - [Compare disk meshes without a disk-area witness](CROSS-GRID-AREA.md): Lean derives a directed error bound from pairwise cross containment and shows why small individual gaps alone do not suffice.
+
+- [Circle mesh independence without disk area](CIRCLE-MESH-INDEPENDENCE.md): six-lane hand proof of circumference by arbitrary inscribed refinements, including a quadratic precision schedule and rounding counterexample; separate checked examples do not certify the global theorem.
