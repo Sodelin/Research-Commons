@@ -242,3 +242,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:10: [Adaptive guards and hidden-root fast paths](ADAPTIVE-GUARDS-AND-HIDDEN-ROOT-FAST-PATHS.md)
 
 - 22:15: [Sparse root scans and common-stock bisection](SPARSE-ROOT-SCANS-AND-COMMON-STOCK-BISECTION.md)
+
+- 22:20: [Executable refinement of the same named root](EXECUTABLE-REFINEMENT-OF-THE-SAME-NAMED-ROOT.md)
