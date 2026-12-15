@@ -1,0 +1,10 @@
+# Executable brackets, cover composition, and residue reads
+
+Lean 4.19.0 checkpoint, 2026-12-15 02:40 UTC. Four independently compiled modules and 28 printed declarations reporting no axiom dependencies.
+
+- [Executable brackets](SpikeUnbound.lean): given an executable locator, an outward search finds rational endpoints enclosing any represented point and produces a regular approximation tape. No initial numerical bounds are parameters. Alternatively two sound and complete explicit Boolean recognition streams for the strict rational comparisons supply the locator. Point-bound existence only justifies termination; no computational search-time bound or extraction from mere logical locatedness is claimed.
+- [Composing covers](SpikeTransit.lean): a cheap comparison from F to J followed by a cheap comparison from J to K gives a cheap comparison from F to K. The second comparison applies to every intermediate reading, so there is no selected global intermediate function or uniqueness assumption. Primitive recovery uses the original rich tags and the final secant charts; the intermediate graph needs neither integrability nor its own rich tags.
+- [Exact two-channel budgets](SpikeChannels.lean): the direct composition proof can double heights to fit a single contact per cell. Keeping the two channels separate instead retains the sum of their area debits. With independent strict slack, buffering still permits exact additive comparison on later meshes. No assertion that the sum is always an optimal bound.
+- [Exact residue-comparison queries](PowerCompare.lean): compare two weighted selections through a common witnessed residue for a positive divisor. Aggregate by physical bit in both expressions. Exactly the addresses whose aggregate weights disagree modulo the divisor must be read in the worst case, even adaptively, and a fixed order attains that count. Physical bits are independently selectable. This is a query count, not a runtime claim.
+
+[Independent Lean replay](EXECUTABLE-BRACKETS-COVER-COMPOSITION-AND-RESIDUE-READS-REPLAY.txt).

@@ -375,3 +375,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Cofinal feeds, clustered exceptions, and exact divisibility reads](COFINAL-READS-CHEAP-COVERS-AND-EXACT-DIVISIBILITY.md): derive regular approximants without a schedule, transfer cheap closed covers to clustered block unions, and compute the exact bit-query optimum for divisibility. [Independent replay](COFINAL-READS-CHEAP-COVERS-AND-EXACT-DIVISIBILITY-REPLAY.txt).
 
 - [Strict comparisons, weighted covers, and shared wiring](STRICT-COMPARISON-TAPES-WEIGHTED-COVERS-AND-SHARED-WIRING.md): executable tapes from verifiable comparisons, a common height bound derived from cover evidence, and exact shared-address divisibility cost. [Independent replay](STRICT-COMPARISON-TAPES-WEIGHTED-COVERS-AND-SHARED-WIRING-REPLAY.txt).
+
+- [Executable brackets, cover composition, and residue cost](EXECUTABLE-BRACKETS-COVER-COMPOSITION-AND-RESIDUE-READS.md): discover initial bounds, compose multivalued cover comparisons with separate additive budgets, and compute exact reads for comparing residues. [Independent replay](EXECUTABLE-BRACKETS-COVER-COMPOSITION-AND-RESIDUE-READS-REPLAY.txt).
