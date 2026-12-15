@@ -1,0 +1,15 @@
+# Quantitative completed readouts and checked arithmetic boundaries
+
+- `CompletedReadoutModulus1800.lean`: a rational cross-modulus lifts to independently represented readout families with explicit finite margin factors (four in the direct construction). Both coordinate families can be recoded by agreement, so the cut-band completion has a quantitative modulus too. These are sufficient factors, not claimed optimal. No global sampling trajectory or assigned output function is assumed.
+- `SharedGraphClosure1800.lean`: two dense tag graphs with a cross-modulus have one shared and unique graph-closure point at each represented input, in the precise sense that every joint input/output rectangle contains a genuine legal tag from each graph. This is stronger than agreement of separate coordinate projections.
+- `PolynomialSharpChart1755.lean`: installs the optimal fixed forward/inverse integer factors at the upper/lower derivative respectively, with the verified ceilings. This is chart geometry; it does not imply legal preimage density.
+- `MasonCommonFactorAlias1755.lean` and `MasonNegativeInventory1800.lean`: independent rational restocking preserves the actual canonical common polynomial coefficientwise and its whole compact factor inventory, including exponent counts. The executable selector retains the first emitted block among those of smallest degree. This does not assert irreducibility or unchanged raw quotients.
+
+- `SecantProduct1800.lean` constructs an exact product secant and width-error control for two certified charts, with local derivative obtained by the product of the inner derivative and outer derivative at the image. The sharp forward and inverse generic companions characterize fixed integer factors by the actual endpoint derivative when the relevant upper or lower secant cap is certified. The necessity tests use finite rational witnesses.
+- `MasonIncidenceModelCheck1800.lean` makes alias-respecting Boolean equivalence an exact finite executable test via mutual incidence subsumption. Either pruned incidence boundary, DNF or CNF, determines it. This is finer than equality of folded polynomial outputs and is not an exponential enumeration of all valuations.
+
+The polynomial specialization checks both sharp factors for a composition of two active nonnegative polynomial rosters on a strict positive rational interval with positive inner image. It multiplies the actual tangent values before rounding. The arithmetic rounding fixture is ceil(9/4)=3 < ceil(3/2)²=4. Neither chart geometry nor that fixture implies legal support.
+
+The actual tree auditors agree. A failed directional DNF check exposes an uncovered source clause and a concrete alias-respecting separating valuation. The factored-versus-atomic fixture again shows why raw polynomial equality cannot replace Boolean incidence equivalence.
+
+Independent Lean 4.19.0 replay: 11 modules exit 0, 41 probes. 20 report no axioms; 21 only `propext`. No prohibited proof placeholders or dependencies on classical choice or `Quot.sound` in these probes.
