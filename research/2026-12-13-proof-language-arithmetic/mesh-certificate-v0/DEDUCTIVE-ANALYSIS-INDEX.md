@@ -218,3 +218,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:10: [Automatic Bernstein reserves and representation limits](AUTOMATIC-BERNSTEIN-RESERVES-AND-LIMITS.md)
 
 - 21:15: [Adaptive rescaling and original quotient FTC](ADAPTIVE-RESCALING-AND-ORIGINAL-FTC.md)
+
+- 21:20: [Exact fixed-depth Bernstein rescaling](EXACT-FIXED-DEPTH-BERNSTEIN-RESCALING.md)
