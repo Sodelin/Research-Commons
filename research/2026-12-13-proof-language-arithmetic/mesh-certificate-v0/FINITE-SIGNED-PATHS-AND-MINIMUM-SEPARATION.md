@@ -1,0 +1,14 @@
+# Finite signed integral paths and minimum finite-pool separation
+
+- `SignedIntegralPaths1815.lean`: a finite path of increasing or decreasing chart edges with cofinal error and reverse local support needs only final target integrability. Each earlier integrability and endpoint reading is derived through the typed edge certificates. The exact directed integral transports all the way through. The parity of the chart declarations gives endpoint order, path append composes the actual inverse mapping, and equal represented endpoint spellings remain equal cut points. There is no orientation test on represented endpoints and no assumed intermediate integral or mesh.
+- `MixedJacobianIntegral1810.lean` and `ReversedJacobianIntegral1815.lean`: actual correlated Jacobians are verified for decreasing→increasing, double-decreasing, and increasing→decreasing at arbitrary directed represented endpoints. Each composite keeps the intermediate tag and ordinate together. Intermediate integrability is derived from the target and the stated legal support. Static chart directions set coordinate signs; lack of compatible legal tags is not inferred away.
+- `MasonFiniteSeparatorMinimum1815.lean`: exhaustive bounded search enumerates exactly the sublists of a specified finite support (counting them as 2^n). When a separation exists in that pool and direction, it returns a certified minimum-length support, not just an inclusion-minimal or greedy result. This does not give a minimum over arbitrary atoms, both directions jointly, or efficient runtime.
+
+The density projection module also derives the actual intermediate legal-tag density from a dense legal source pull and a pointwise alias projection. For all three mixed orientations the composed rooted proof thus needs only final target integrability and the actual compatible source density, alongside the chart and secant controls.
+
+The separator class companion projects any equivalent signed or padded spelling covered by the compact pool onto an actual sublist, without changing its valuation. The minimum therefore ranges over class subsets of that finite pool, not just literal spellings. The Euclidean optimum module separately supplies a factor-free Boolean test for a live greatest common divisor in stocked polynomial divisibility. It yields exact stocked quotient witnesses and maximality, not integer-content uniqueness or a claim of irreducibility.
+
+
+The actual small fixture has source 5∨(2∧3) against bottom. Greedy deletion keeps classes [2,3], but exhaustive search returns the singleton [5] in the same direction and compact pool. This kernel-checked boundary distinguishes preserved validity or local irredundancy from minimum cardinality.
+
+Independent Lean 4.19.0 replay: 8 modules exit 0, 37 probes. 31 no axioms and 6 only propext; no classical choice, Quot.sound or sorryAx.
