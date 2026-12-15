@@ -379,3 +379,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Executable brackets, cover composition, and residue cost](EXECUTABLE-BRACKETS-COVER-COMPOSITION-AND-RESIDUE-READS.md): discover initial bounds, compose multivalued cover comparisons with separate additive budgets, and compute exact reads for comparing residues. [Independent replay](EXECUTABLE-BRACKETS-COVER-COMPOSITION-AND-RESIDUE-READS-REPLAY.txt).
 
 - [Weak signals, chain budgets, and joint residue reads](WEAK-PULSES-EXACT-CHAIN-BUDGETS-AND-JOINT-RESIDUES.md): recover strict comparisons from weak pulses, preserve exact budgets across finite chains, and compute the exact joint bit cost. [Independent replay](WEAK-PULSES-EXACT-CHAIN-BUDGETS-AND-JOINT-RESIDUES-REPLAY.txt).
+
+- [Passive points, changing cover chains, and complete verdicts](PASSIVE-POINTS-CHANGING-CHAINS-AND-COMPLETE-READOUTS.md): construct points from reports alone, recover primitives from tolerance-dependent routes, and return full residue vectors without additional reads. [Independent replay](PASSIVE-POINTS-CHANGING-CHAINS-AND-COMPLETE-READOUTS-REPLAY.txt).
