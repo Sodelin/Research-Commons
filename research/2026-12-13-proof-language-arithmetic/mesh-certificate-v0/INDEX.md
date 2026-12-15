@@ -385,3 +385,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [One-pass consumers, necessary covers, and affine residues](ONE-PASS-POINTS-NECESSARY-COVERS-AND-AFFINE-READS.md): certify finite-prefix approximations, derive geometric threshold coverage with explicit witness status, and find exact reads around any satisfying assignment. [Independent replay](ONE-PASS-POINTS-NECESSARY-COVERS-AND-AFFINE-READS-REPLAY.txt).
 
 - [Resumable approximations, exact thresholds, and feasibility](RESUMABLE-APPROXIMATION-THRESHOLDS-AND-PARITY-CERTIFICATES.md): no rereads across finite requests, two-direction zero integral criterion with explicit survey evidence, and constrained arithmetic read compilation. [Independent replay](RESUMABLE-APPROXIMATION-THRESHOLDS-AND-PARITY-CERTIFICATES-REPLAY.txt).
+
+- [Sharp stopping, derived heights, and parity elimination](SHARP-STOPPING-DERIVED-HEIGHTS-AND-PARITY-ELIMINATION.md): exact midpoint stopping, boundedness recovered from a strict test, and elimination rather than assignment branching. [Independent replay](SHARP-STOPPING-DERIVED-HEIGHTS-AND-PARITY-ELIMINATION-REPLAY.txt).
