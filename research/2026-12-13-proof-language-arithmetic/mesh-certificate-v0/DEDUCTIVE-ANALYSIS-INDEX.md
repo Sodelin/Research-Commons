@@ -56,6 +56,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:00: [Independent root rosters and offset integrability](INDEPENDENT-ROOT-ROSTERS-AND-OFFSET-INTEGRABILITY.md)
 
+- 12:05: [Joint root inventories and calibrated prefixes](JOINT-ROOT-INVENTORIES-AND-CALIBRATED-PREFIXES.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
