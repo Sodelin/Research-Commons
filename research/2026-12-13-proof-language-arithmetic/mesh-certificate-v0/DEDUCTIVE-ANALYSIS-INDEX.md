@@ -252,3 +252,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:35: [Exact root counts from finite panel certificates](FINITE-ROOT-PANEL-EXACT-CARDINALITY.md)
 
 - 22:40: [Executable low-degree root-panel producers](EXECUTABLE-LOW-DEGREE-ROOT-PANEL-PRODUCERS.md)
+
+- 22:45: [Exact quadratic root-panel compiler](EXACT-QUADRATIC-ROOT-PANEL-COMPILER.md)
