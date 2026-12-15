@@ -176,3 +176,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 19:25: [Exact Horner Taylor bounds, offset room, and generated-grid root outcomes](EXACT-TAYLOR-ROOM-AND-GRID-ROOTS.md)
 
 - 19:30: [Explicit Taylor reserves, zero transfer on the same cut, and one-mesh orchestration](EXPLICIT-SCAN-RESERVES-AND-ZERO-TRANSFER.md)
+
+- 19:35: [One finite mesh gives an original denominator root or verified guard, given a checked multiplicity basis](FINITE-SQUAREFREE-ROOT-OR-GUARD.md)
