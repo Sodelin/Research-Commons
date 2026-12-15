@@ -184,3 +184,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 19:45: [Executable raw denominator checker returning verified tree, exact zero, or refinable support bracket](EXECUTABLE-RAW-DENOMINATOR-CHECKER.md)
 
 - 19:50: [Direct endpoint certificates, positive preflight, and normalized meshes](DIRECT-ENDPOINT-AND-NORMALIZED-MESH.md)
+
+- 19:55: [Equivalent guards, mesh-free squares, and even-power FTC](EQUIVALENT-GUARDS-AND-EVEN-POWER-FTC.md)
