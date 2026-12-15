@@ -77,80 +77,78 @@ private theorem cancel {a l r : Nat} (h : a+l=a+r) : l=r := by
 
 theorem full_depth {H : Nat} (t : Tree H) (a k : Nat)
     (h : Correct t a (capacity H)) (l : a≤k) (r : k≤a+capacity H) : t.cost k=H := by
-  induction H generalizing a k with
-  | zero => cases t; rfl
-  | succ H ih =>
+  induction t generalizing a k with
+  | @halt H v =>
+    have q := (h a (Nat.le_refl _) (Nat.le_add_right _ _)).symm.trans
+      (h (a+capacity H) (Nat.le_add_right _ _) (Nat.le_refl _))
+    have e : 0=capacity H := cancel q
+    have z := Nat.eq_zero_of_le_zero (Nat.le_trans (capacity_index H) (Nat.le_of_eq e.symm))
+    exact z.symm
+  | @ask H p yes no iy iy' =>
     let C := capacity H
     let D := capacity (H+1)
     have strict : C<D := Nat.lt_succ_of_le (Nat.le_add_right C C)
-    cases t with
-    | halt v =>
-      have q := (h a (Nat.le_refl _) (Nat.le_add_right _ _)).symm.trans
-        (h (a+D) (Nat.le_add_right _ _) (Nat.le_refl _))
-      have eq : 0=D := cancel q
-      exact False.elim (Nat.not_lt_zero C (eq.symm ▸ strict))
-    | ask p yes no =>
-      have nonleft : a≤p := by
-        apply Nat.le_of_not_lt
-        intro g
-        have hc : Correct no a D := by
-          intro j l u
-          have z := h j l u
-          change (if j≤p then yes.out j else no.out j)=j at z
-          rw [if_neg (Nat.not_le_of_lt (Nat.lt_of_lt_of_le g l))] at z
-          exact z
-        exact Nat.not_lt_of_ge (necessary no a D hc) strict
-      have nonright : p<a+D := by
-        apply Nat.lt_of_not_ge
-        intro g
-        have hc : Correct yes a D := by
-          intro j l u
-          have z := h j l u
-          change (if j≤p then yes.out j else no.out j)=j at z
-          rw [if_pos (Nat.le_trans u g)] at z
-          exact z
-        exact Nat.not_lt_of_ge (necessary yes a D hc) strict
-      let A := p-a
-      let B := a+D-(p+1)
-      have pa : a+A=p := width_exact nonleft
-      have pb : p+1+B=a+D := width_exact nonright
-      have total : A+B+1=D := by
-        apply cancel (a:=a)
-        calc
-          a+(A+B+1)=a+(A+1+B) := congrArg (Nat.add a) (Nat.add_right_comm A B 1)
-          _=(a+A+1)+B := (Nat.add_assoc a (A+1) B).symm.trans
-            (congrArg (fun z=>z+B) (Nat.add_assoc a A 1).symm)
-          _=p+1+B := by rw [pa]
-          _=a+D := pb
-      have y : Correct yes a A := by
-        intro j lo hi
-        have v := Nat.le_trans hi (Nat.le_of_eq pa)
-        have z := h j lo (Nat.le_trans v (Nat.le_of_lt nonright))
+    have nonleft : a≤p := by
+      apply Nat.le_of_not_lt
+      intro g
+      have hc : Correct no a D := by
+        intro j l u
+        have z := h j l u
         change (if j≤p then yes.out j else no.out j)=j at z
-        rw [if_pos v] at z
+        rw [if_neg (Nat.not_le_of_lt (Nat.lt_of_lt_of_le g l))] at z
         exact z
-      have n : Correct no (p+1) B := by
-        intro j lo hi
-        have z := h j (Nat.le_trans nonleft (Nat.le_trans (Nat.le_succ _) lo))
-          (Nat.le_trans hi (Nat.le_of_eq pb))
+      exact Nat.not_lt_of_ge (necessary no a D hc) strict
+    have nonright : p<a+D := by
+      apply Nat.lt_of_not_ge
+      intro g
+      have hc : Correct yes a D := by
+        intro j l u
+        have z := h j l u
         change (if j≤p then yes.out j else no.out j)=j at z
-        rw [if_neg (Nat.not_le_of_lt lo)] at z
+        rw [if_pos (Nat.le_trans u g)] at z
         exact z
-      have cA := necessary yes a A y
-      have cB := necessary no (p+1) B n
-      have mass : A+B=C+C := Nat.succ.inj total
-      have aA : A=C := Nat.le_antisymm cA (Nat.le_of_not_lt (fun q=>
-        Nat.not_lt_of_ge (Nat.le_of_eq mass.symm) (Nat.add_lt_add_of_lt_of_le q cB)))
-      have aB : B=C := Nat.le_antisymm cB (Nat.le_of_not_lt (fun q=>
-        Nat.not_lt_of_ge (Nat.le_of_eq mass.symm) (Nat.add_lt_add_of_le_of_lt cA q)))
-      change (if k≤p then yes.cost k+1 else no.cost k+1)=H+1
-      by_cases v : k≤p
-      · rw [if_pos v]
-        exact congrArg Nat.succ (ih yes a k (Eq.mp (congrArg (Correct yes a) aA) y) l
-          (Nat.le_trans v (Nat.le_of_eq ((congrArg (Nat.add a) aA).symm.trans pa).symm)))
-      rw [if_neg v]
-      exact congrArg Nat.succ (ih no (p+1) k (Eq.mp (congrArg (Correct no (p+1)) aB) n) (Nat.lt_of_not_ge v)
-        (Nat.le_trans r (Nat.le_of_eq (pb.symm.trans (congrArg (Nat.add (p+1)) aB)))))
+      exact Nat.not_lt_of_ge (necessary yes a D hc) strict
+    let A := p-a
+    let B := a+D-(p+1)
+    have pa : a+A=p := width_exact nonleft
+    have pb : p+1+B=a+D := width_exact nonright
+    have total : A+B+1=D := by
+      apply cancel (a:=a)
+      calc
+        a+(A+B+1)=a+(A+1+B) := congrArg (Nat.add a) (Nat.add_right_comm A B 1)
+        _=(a+A+1)+B := (Nat.add_assoc a (A+1) B).symm.trans
+          (congrArg (fun z=>z+B) (Nat.add_assoc a A 1).symm)
+        _=p+1+B := by rw [pa]
+        _=a+D := pb
+    have y : Correct yes a A := by
+      intro j lo hi
+      have v := Nat.le_trans hi (Nat.le_of_eq pa)
+      have z := h j lo (Nat.le_trans v (Nat.le_of_lt nonright))
+      change (if j≤p then yes.out j else no.out j)=j at z
+      rw [if_pos v] at z
+      exact z
+    have n : Correct no (p+1) B := by
+      intro j lo hi
+      have z := h j (Nat.le_trans nonleft (Nat.le_trans (Nat.le_succ _) lo))
+        (Nat.le_trans hi (Nat.le_of_eq pb))
+      change (if j≤p then yes.out j else no.out j)=j at z
+      rw [if_neg (Nat.not_le_of_lt lo)] at z
+      exact z
+    have cA := necessary yes a A y
+    have cB := necessary no (p+1) B n
+    have mass : A+B=C+C := Nat.succ.inj total
+    have aA : A=C := Nat.le_antisymm cA (Nat.le_of_not_lt (fun q=>
+      Nat.not_lt_of_ge (Nat.le_of_eq mass.symm) (Nat.add_lt_add_of_lt_of_le q cB)))
+    have aB : B=C := Nat.le_antisymm cB (Nat.le_of_not_lt (fun q=>
+      Nat.not_lt_of_ge (Nat.le_of_eq mass.symm) (Nat.add_lt_add_of_le_of_lt cA q)))
+    change (if k≤p then yes.cost k+1 else no.cost k+1)=H+1
+    by_cases v : k≤p
+    · rw [if_pos v]
+      exact congrArg Nat.succ (iy a k (Eq.mp (congrArg (Correct yes a) aA) y) l
+        (Nat.le_trans v (Nat.le_of_eq ((congrArg (Nat.add a) aA).symm.trans pa).symm)))
+    rw [if_neg v]
+    exact congrArg Nat.succ (iy' (p+1) k (Eq.mp (congrArg (Correct no (p+1)) aB) n) (Nat.lt_of_not_ge v)
+      (Nat.le_trans r (Nat.le_of_eq (pb.symm.trans (congrArg (Nat.add (p+1)) aB)))))
 
 theorem receipts_full_depth {H : Nat} (t : Tree H) (xs : List Entry)
     (u : Upper xs=some (Lower xs+capacity H))
