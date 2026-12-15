@@ -260,3 +260,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:55: [Exact root counts at zero seams](EXACT-ROOT-COUNTS-AT-ZERO-SEAMS.md)
 
 - 23:05: [Automatic value-or-derivative root panels](AUTOMATIC-VALUE-OR-DERIVATIVE-ROOT-PANELS.md)
+
+- 23:10: [Total exact root isolation for rational polynomials](TOTAL-EXACT-ROOT-ISOLATION-FOR-RATIONAL-POLYNOMIALS.md)
