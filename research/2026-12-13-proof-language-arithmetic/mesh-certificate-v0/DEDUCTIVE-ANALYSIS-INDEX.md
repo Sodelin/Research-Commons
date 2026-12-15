@@ -192,3 +192,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:05: [Bounded midpoint root search and exact numerator checking](BOUNDED-MIDPOINT-AND-EXACT-NUMERATOR.md)
 
 - 20:10: [Adaptive quadratic Bernstein checks and ordinary quotient FTC](ADAPTIVE-QUADRATIC-BERNSTEIN-FTC.md)
+
+- 20:15: [Arbitrary rational windows, signed bounds, and equal endpoints](RATIONAL-WINDOW-AND-SIGNED-DENOMINATOR-CHECKS.md)
