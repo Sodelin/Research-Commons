@@ -18,6 +18,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:25: [Completed vector readouts, sparse seam ledgers, and all optimal cutoff profiles](VECTOR-READOUTS-AND-SPARSE-SEAM-LEDGERS.md)
 
+- 10:30: [Rational linear readouts, seam refinement, and weighted query certificates](LINEAR-READOUTS-AND-SAFE-REFINEMENT.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
