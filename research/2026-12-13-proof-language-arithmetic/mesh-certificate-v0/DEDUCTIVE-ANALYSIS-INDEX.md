@@ -164,3 +164,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 18:55: [Exact cellwise retagging, automatic positive guards and symmetric absorption](CELLWISE-RETAGGING-AND-SYMMETRIC-ABSORPTION.md)
 
 - 19:00: [Squarefree guard transfer, exact quotient support, and even-root regressions](SQUAREFREE-GUARD-TRANSFER-AND-EVEN-ROOT.md)
+
+- 19:05: [Stocked Bézout identities, local sign brackets, and squarefree verifier equivalence](STOCKED-BEZOUT-AND-SQUAREFREE-VERIFIERS.md)

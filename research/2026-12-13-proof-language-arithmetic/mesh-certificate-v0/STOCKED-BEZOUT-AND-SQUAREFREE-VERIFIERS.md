@@ -1,0 +1,9 @@
+# Stocked Bézout identities and squarefree verifier equivalence
+
+- `MasonSupportBezout1900.lean`: the exact support computed from the checked pairwise groups is squarefree, with a nonzero-stock identity for the support and its derivative. Both probes are axiom-free.
+- `MasonGuardEval1905.lean`: literal rational quotient receipts give exact evaluated multiplication for every integer input, including negative denominator stocks by using a positive squared stock. The actual support-power quotient transfers the pointwise margin at those inputs. The corresponding arbitrary-rational evaluation bridge is not yet included.
+- `SquarefreeVerifierEquivalence1905.lean`: if the two stock divisibility identities are already available as evaluated identities on a rational window, the two reciprocal verifier-existence statements are equivalent. Polynomial cofactor bounds are derived, not extra supplied premises. Both probes use propext only. This interface is not yet automatic for arbitrary stock rows because the integer evaluation bridge does not cover rational windows.
+- `BezoutTaylorReserve1905.lean`: at a given evaluation, if the absolute Bézout contribution US is at most one half, known size L of V forces a derivative margin 1/(2L). An integer-scaled Taylor receipt whose slope term dominates the center and both signed remainders forces opposite signs without first choosing the slope direction. These are local implications, not a complete grid scan.
+- `PellOppositeSigns1905.lean`: for every positive accuracy scale, there are ordered rational samples in [1,2] that are that close and show opposite signs for x²−2. Squaring hides both signs; the positive squared numerators are equal, not necessarily the rational values. No completed real root is assumed in this bracket result.
+
+Each included source independently replayed to exit 0 in Lean 4.19.0. No general root decision or automatic arbitrary-rational guard generation is claimed.
