@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 05:40 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 05:45 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -443,3 +443,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Constructive covers and signed crop optima](CONSTRUCTIVE-COVERS-AND-SIGNED-CROP-OPTIMA.md): arbitrary rational affine reverse recovery, endpoint-independent optimal cut gains, and the exact circuit-versus-ambient dual gap. [Independent replay](CONSTRUCTIVE-COVERS-AND-SIGNED-CROP-OPTIMA-REPLAY.txt).
 
 - [Ranked covers and stronger certificates](RANKED-COVERS-AND-STRONGER-CERTIFICATES.md): square-primitive reverse recovery, exact one-cut optimizer switch, and a complete cache-free lower checker. [Independent replay](RANKED-COVERS-AND-STRONGER-CERTIFICATES-REPLAY.txt).
+
+- [Polynomial recovery and finite envelopes](POLYNOMIAL-RECOVERY-AND-FINITE-ENVELOPES.md): arbitrary rational quadratic recovery, exact all-budget crop switch, and the minimum universal probe roster. [Independent replay](POLYNOMIAL-RECOVERY-AND-FINITE-ENVELOPES-REPLAY.txt).
