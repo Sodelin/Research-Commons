@@ -230,3 +230,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:40: [Pruned FTC certificates and local margins](PRUNED-FTC-CERTIFICATES-AND-LOCAL-MARGINS.md)
 
 - 21:45: [Named separation and completed quotient FTC](NAMED-SEPARATION-AND-COMPLETED-FTC.md)
+
+- 21:50: [Pointwise apartness, explicit compactness, and Pell zero](POINTWISE-APARTNESS-COMPACTNESS-AND-PELL-ZERO.md)
