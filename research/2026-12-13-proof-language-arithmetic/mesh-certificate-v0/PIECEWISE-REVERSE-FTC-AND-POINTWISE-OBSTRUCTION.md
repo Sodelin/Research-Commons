@@ -1,0 +1,8 @@
+# Piecewise reverse calculus and the rational pointwise obstruction
+
+Five modules replayed with Lean 4.19.0 (commit 6caaee842e94), exit 0.
+
+- PiecewiseRankCancellation: each leaf of any finite strict rational seam tree chooses its own dense eligible tags and its own common minimum radius per precision. Independent ordinary integrability on each leaf glues into ambient integrability, and actual mesh samples identify exact rational increments across arbitrary seams. Represented-endpoint recovery retains the two endpoint convergence conditions. No matching derivative values at seams.
+- PointwiseReverseObstruction0910: the zero derivative graph is ordinarily integrable; a primitive that jumps at the irrational square root of two passes the local derivative test at every rational point for every precision. There is nevertheless no mesh for the actual local derivative law at precision 2, even if every radius may be chosen freely. The one-unit primitive increment contradicts the mesh allowance of at most half a unit. Unlike the previous prescribed-gauge obstruction, this rules out changing the qualifying radius to rescue the mesh. The countermodel inherits propext and Quot.sound.
+- LedgerGaugeRigidity: two rational node ledgers have the same adjacent increments if and only if all their visited nodes differ by one shared shift. Two exact ledgers on the same table satisfy this; a checked two-cell example shows that the same total and allowed finite errors do not suffice.
+- SpikeCutoffBasis and SpikeCutoffConfluence: retain at most two original receipts without changing the fitting cutoff set, including contradictions. Recompress merged bundles to two. Semantic merge is commutative, associative and idempotent; literal list identity is not needed.
