@@ -182,3 +182,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 19:40: [Raw rational polynomial guard-or-root dichotomy and executable components](RAW-RATIONAL-GUARD-OR-ROOT.md)
 
 - 19:45: [Executable raw denominator checker returning verified tree, exact zero, or refinable support bracket](EXECUTABLE-RAW-DENOMINATOR-CHECKER.md)
+
+- 19:50: [Direct endpoint certificates, positive preflight, and normalized meshes](DIRECT-ENDPOINT-AND-NORMALIZED-MESH.md)
