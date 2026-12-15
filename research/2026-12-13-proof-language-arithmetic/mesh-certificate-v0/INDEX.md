@@ -383,3 +383,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Passive points, changing cover chains, and complete verdicts](PASSIVE-POINTS-CHANGING-CHAINS-AND-COMPLETE-READOUTS.md): construct points from reports alone, recover primitives from tolerance-dependent routes, and return full residue vectors without additional reads. [Independent replay](PASSIVE-POINTS-CHANGING-CHAINS-AND-COMPLETE-READOUTS-REPLAY.txt).
 
 - [One-pass consumers, necessary covers, and affine residues](ONE-PASS-POINTS-NECESSARY-COVERS-AND-AFFINE-READS.md): certify finite-prefix approximations, derive geometric threshold coverage with explicit witness status, and find exact reads around any satisfying assignment. [Independent replay](ONE-PASS-POINTS-NECESSARY-COVERS-AND-AFFINE-READS-REPLAY.txt).
+
+- [Resumable approximations, exact thresholds, and feasibility](RESUMABLE-APPROXIMATION-THRESHOLDS-AND-PARITY-CERTIFICATES.md): no rereads across finite requests, two-direction zero integral criterion with explicit survey evidence, and constrained arithmetic read compilation. [Independent replay](RESUMABLE-APPROXIMATION-THRESHOLDS-AND-PARITY-CERTIFICATES-REPLAY.txt).

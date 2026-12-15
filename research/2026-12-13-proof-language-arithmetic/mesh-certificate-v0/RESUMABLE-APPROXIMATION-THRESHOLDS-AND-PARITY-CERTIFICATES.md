@@ -1,0 +1,9 @@
+# Resumable approximation, exact thresholds, and feasibility certificates
+
+Lean 4.19.0 checkpoint, 2026-12-15 03:05 UTC. Five independently compiled modules; all 35 printed declarations report no axiom dependencies.
+
+- [Resumable approximation](SpikeResume.lean) and [finite request lists](SpikeServe.lean): keep two optional rational extrema and one cursor. A new precision request proceeds from that cursor; already adequate requests consume no new reports. The final cursor is the least one at or past the starting cursor that meets every requested threshold, so order and repetitions make no difference. This is fixed register count, not fixed bit memory or a bound on how fast new evidence arrives.
+- [Finite threshold covers](SpikeThreshold.lean) and [exact zero criterion](SpikeZeroTest.lean): for a bounded nonnegative graph with rich tags on a positive interval, finite cheap closed covers for the strict superlevel set at each reciprocal threshold suffice for an ordinary integral of zero. Necessity additionally uses cofinal finite sweeps carrying high-hit or absence evidence. Hence exact equivalence under that evidence, with no hit oracle required in the sufficiency direction. Signed cancellation is outside scope.
+- [Feasibility and optimal reads](PowerCertify.lean): for a finite mixed positive-modulus affine conjunction, an executable search on the support returns either a satisfying row or an impossibility proof, then selects the exact optimal physical read policy. The preprocessing can take exponential time. Separately, same-modulus row addition preserves solutions with the pivot retained, and an explicit derived zero-left nonzero-constant row certifies impossibility without exhaustive search. A three-way parity contradiction is checked as a fixture; no verified Gaussian elimination algorithm is claimed.
+
+[Independent Lean replay](RESUMABLE-APPROXIMATION-THRESHOLDS-AND-PARITY-CERTIFICATES-REPLAY.txt).
