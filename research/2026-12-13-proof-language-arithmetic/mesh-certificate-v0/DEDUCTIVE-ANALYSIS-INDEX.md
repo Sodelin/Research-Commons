@@ -58,6 +58,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:05: [Joint root inventories and calibrated prefixes](JOINT-ROOT-INVENTORIES-AND-CALIBRATED-PREFIXES.md)
 
+- 12:10: [Centered multiplicity and exact calibration](CENTERED-MULTIPLICITY-AND-EXACT-CALIBRATION.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
