@@ -34,6 +34,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:05: [One-anchor prefix determinacy, exact middle repair, and minimum query nodes](ONE-ANCHOR-PREFIXES-AND-MINIMUM-NODES.md)
 
+- 11:10: [Dense prefix tests with the endpoint obstruction and exact congruence glue](DENSE-PREFIXES-AND-CONGRUENCE-GLUE.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
