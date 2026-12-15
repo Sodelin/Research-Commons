@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 06:10 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 06:15 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -455,3 +455,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Guarded reciprocal recovery and projected replay](GUARDED-RECIPROCAL-RECOVERY-AND-PROJECTION.md): explicit pole-free recovery, quotient secant algebra, arbitrary ladder threshold, and literal proof-mask preservation. [Independent replay](GUARDED-RECIPROCAL-RECOVERY-AND-PROJECTION-REPLAY.txt).
 
 - [Guarded rational-function recovery and exact classifications](GUARDED-RATIONAL-FUNCTION-RECOVERY.md): arbitrary polynomial quotients, complete peak-ladder optimizer classification, and literal live checker projection.
+
+- [Named quotient readouts and exact finite decisions](NAMED-QUOTIENT-AND-EXACT-READOUT.md): quotient and slope at represented real points, exact rational optimizer, and incremental projected cache audit.

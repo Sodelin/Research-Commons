@@ -1,0 +1,10 @@
+# Named quotient readouts and exact finite decisions
+
+December 15, 2026, 06:15 UTC. Independently replayed in Lean 4.19.0.
+
+- [NamedQuotient](NamedQuotient.lean) constructs supplied, Cauchy, continuous quotient values and diagonal slope readings at every centered name in the certified window, including boundary points. It uses all sufficiently accurate in-window rational approximations, not a sampler. Equivalent names give agreeing readings; direct pointwise values agree if the original name is eventually in the window. The value construction also accepts a successful finite guard certificate.
+- [JointTailTransfer](JointTailTransfer.lean) separately handles two independently arriving rational tails that eventually stay in the window, and transports their divided quotient slope across changes of either name. [QuotientNamedCut](QuotientNamedCut.lean) gives the actual cut and checks equivalence under renaming. The cut equivalence lemma itself has no added Lean axioms; construction through the current host cut library uses propext and Quot.sound.
+- [SpikeLadderSelect](SpikeLadderSelect.lean) supplies a rational two-readout optimizer, with deterministic keep at ties. The order-free least upper bound holds on represented inputs; attaining it is equivalent to comparability of the two threshold readouts. Arbitrarily near-optimal Boolean choice is existential, not an executable exact real comparator.
+- [PowerPanelAudit](PowerPanelAudit.lean) checks one reduced cache layer at a time, preserving the original earliest failure and deterministic chosen shortest mask. An accepted failure uses exactly its prefix of layers; later layers remain unused. The original mask has weight at most panel rank plus one.
+
+No represented-real integral or real reverse FTC is claimed here. The quotient extension still needs the stated in-window or centered-name conditions and a certified denominator margin. The [Lean log](named-quotient-and-exact-readout.log) distinguishes these conditions from extra axioms.
