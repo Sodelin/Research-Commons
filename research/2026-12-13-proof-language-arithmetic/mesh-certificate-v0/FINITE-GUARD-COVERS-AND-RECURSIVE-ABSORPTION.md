@@ -1,0 +1,8 @@
+# Finite guard covers, independent primitive receipts and recursive absorption
+
+- `FiniteMarginCover1845.lean` turns a finite rational interval cover, with independently certified signed denominator bounds on each cell, into one common positive scale and a checked tree for the original quotient. Cells do not become artificial seams. With compatible dense tags the original directed FTC holds at arbitrary represented endpoints. Coverage and positive separation are essential: independently fitting finite point samples does not imply this cover.
+- `HybridPrimitiveBridge1845.lean` compares a checked normalized quotient tree with an independently controlled secant primitive. A common compatible dense observation graph certifies agreement of their directed primitive differences at all represented endpoints. No equality of the formulas or agreement on all off-graph derivative readouts is assumed.
+- `MasonRecursiveAbsorption1845.lean` applies oriented syntactic absorption recursively to arbitrary meet/join expression trees. Generate DNF from the simplified trees while preserving the original compact atom universe. It returns an original certified minimum separator, or equivalence; tied witnesses may change. This claims no total runtime bound.
+- `MasonRationalCommonFactor1845.lean` transports both rational polynomial GCD and LCM through multiplication by an arbitrary common factor, using exact reciprocal quotient receipts up to associates. Normalizing the resulting product restores coefficientwise equality, including signed stocks and the zero branch. It does not identify unnormalized products literally.
+
+All four files independently replayed in Lean 4.19.0. Six probes are axiom-free and nine use only propext; none uses choice, Quot.sound or sorryAx.
