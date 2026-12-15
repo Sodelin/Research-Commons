@@ -202,3 +202,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:30: [Raw cubic quotient FTC and exact rational rebase](RAW-CUBIC-FTC-AND-RATIONAL-REBASE.md)
 
 - 20:35: [Signed cubic FTC and generic Bernstein margins](SIGNED-CUBIC-FTC-AND-GENERIC-BERNSTEIN-MARGINS.md)
+
+- 20:40: [All-degree subdivision and signed polynomial controller](ALL-DEGREE-SUBDIVISION-AND-SIGNED-POLY-RUNNER.md)
