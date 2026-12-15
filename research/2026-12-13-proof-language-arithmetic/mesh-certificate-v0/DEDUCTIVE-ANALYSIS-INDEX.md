@@ -166,3 +166,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 19:00: [Squarefree guard transfer, exact quotient support, and even-root regressions](SQUAREFREE-GUARD-TRANSFER-AND-EVEN-ROOT.md)
 
 - 19:05: [Stocked Bézout identities, local sign brackets, and squarefree verifier equivalence](STOCKED-BEZOUT-AND-SQUAREFREE-VERIFIERS.md)
+
+- 19:10: [Arbitrary rational evaluation, finite fixed-scale guard checks, and the completed even root](RATIONAL-EVALUATION-AND-FIXED-SCALE-SCAN.md)

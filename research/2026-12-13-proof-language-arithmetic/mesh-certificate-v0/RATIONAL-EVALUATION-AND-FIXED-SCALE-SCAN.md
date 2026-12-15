@@ -1,0 +1,8 @@
+# Rational evaluation and the fixed-scale guard decision
+
+- `MasonGuardRational1910.lean`: every literal rational quotient receipt evaluates to exact multiplication at **arbitrary rational inputs**, using the actual Horner evaluator and positive squared encodings for signed denominator stocks. The normalized support-power/packet interface still has to be connected to the full interval verifier.
+- `FixedScaleGuardScan1910.lean`: the modulus produces a finite typed grid at a requested positive scale n. Checking only its left samples suffices: acceptance proves the relaxed guard 2n throughout the window, and rejection returns a concrete sampled point failing the requested stronger guard n. The constant one-half rejects at n=1 despite satisfying the relaxed bound 2 everywhere. Thus rejection neither decides root existence nor disproves every acceptable guard. No unbounded scale-search claim.
+- `PellCompletedEvenRoot1910.lean` and `PellSideCompletion1910.lean`: the actual rational evaluator readouts of x²−2 and (x²−2)² agree with zero at the same certified irrational Pell cut. Both sign-restricted Pell reading families are cuts and agree with that cut. This realizes the specific root, not a general intermediate-value theorem.
+- `RationalSignTransport1910.lean`: a signed separation at least one reciprocal precision unit preserves the strict sign under a smaller exact rational readout error. Opposite signs transport independently without common denominator stock or a chosen direction. Three probes use propext only.
+
+All included files independently replayed in Lean 4.19.0. Public sources and this note distinguish sample failure, a fixed-scale acceptance certificate, and a represented zero.
