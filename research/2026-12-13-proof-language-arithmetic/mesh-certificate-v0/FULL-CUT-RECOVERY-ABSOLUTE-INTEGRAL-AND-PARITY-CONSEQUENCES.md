@@ -1,0 +1,9 @@
+# Full cut recovery, the absolute integral, and parity consequences
+
+Lean 4.19.0 checkpoint, 2026-12-15 03:40 UTC. Four modules independently compiled; all 25 printed declarations report no axiom dependencies.
+
+- [All-precision address policies](SpikeUniversal.lean): a deterministic adaptive query policy supports total correct answers for every positive accuracy exactly when, on every accepted input, the observed wire is itself accepted and gives all the original strict rational comparisons. This is information preservation, not all-address coverage. [A guarded policy](SpikeLatch.lean) can keep querying one address after a confirmed exact tie, and still succeed on every accepted input. The tape construction makes fresh runs for each target; no shared-state multi-request claim.
+- [Absolute integral inequality](SpikeTriangle.lean): a graph that provides a legal ordinate dominating the absolute value of each source reading at the same site gives an upper integral bound for the magnitude of the source integral. For the absolute-value image, both integrals exist and the inequality holds on every positive represented subwindow of an integrable source. No global selection, sign decision, or uniqueness at a tag.
+- [Executable parity consequences](PowerEntails.lean): one augmented elimination either finds a premise-satisfying row rejecting the proposed consequence, returns an exact XOR derivation from original rows, or gives a premise-only contradiction. Entailment is equivalent to the latter two possibilities; they need not be mutually exclusive. If the premises have a satisfying assignment, entailment is exactly original-row XOR derivability. Each proof mask has one bit per original premise.
+
+[Independent Lean replay](FULL-CUT-RECOVERY-ABSOLUTE-INTEGRAL-AND-PARITY-CONSEQUENCES-REPLAY.txt).

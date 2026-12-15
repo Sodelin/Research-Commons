@@ -395,3 +395,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Address coverage, Lipschitz transport, and XOR certificates](ADDRESS-COVERAGE-LIPSCHITZ-TRANSPORT-AND-XOR-CERTIFICATES.md): exact fixed-address criterion and adaptive obstruction, sampler-free signed transport, and complete independent inconsistency certificates. [Replay](ADDRESS-COVERAGE-LIPSCHITZ-TRANSPORT-AND-XOR-CERTIFICATES-REPLAY.txt).
 
 - [Exact adaptive feasibility, cut transforms, and one-pass certificates](EXACT-ADAPTIVE-FEASIBILITY-CUT-TRANSFORMS-AND-ONE-PASS-CERTIFICATES.md): optimal stopping for a prescribed policy, constructive absolute value and clipping, and single-run parity explanations. [Independent replay](EXACT-ADAPTIVE-FEASIBILITY-CUT-TRANSFORMS-AND-ONE-PASS-CERTIFICATES-REPLAY.txt).
+
+- [Full cut recovery, the absolute integral, and parity consequences](FULL-CUT-RECOVERY-ABSOLUTE-INTEGRAL-AND-PARITY-CONSEQUENCES.md): exact all-precision address criterion, constructively derived integral dominance, and executable consequence checking. [Independent replay](FULL-CUT-RECOVERY-ABSOLUTE-INTEGRAL-AND-PARITY-CONSEQUENCES-REPLAY.txt).
