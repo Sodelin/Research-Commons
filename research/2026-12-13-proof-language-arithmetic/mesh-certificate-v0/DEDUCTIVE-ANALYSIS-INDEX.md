@@ -208,3 +208,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:45: [All-degree raw Bernstein conversion and ordinary quotient FTC](ALL-DEGREE-RAW-BERNSTEIN-CONVERSION.md)
 
 - 20:50: [All-degree raw compilation on rational windows](ALL-DEGREE-RATIONAL-WINDOW-FTC.md)
+
+- 20:55: [Materialized Bernstein checker and deep quartic replay](MATERIALIZED-BERNSTEIN-CHECKER-AND-DEEP-REPLAY.md)
