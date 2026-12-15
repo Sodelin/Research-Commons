@@ -1,0 +1,11 @@
+# Ranked finite covers and stronger independent certificates
+
+This checkpoint builds on [finite covers and signed crop optima](CONSTRUCTIVE-COVERS-AND-SIGNED-CROP-OPTIMA.md).
+
+- [FiniteRankedCover.lean](FiniteRankedCover.lean) constructs a finite uniform cover for every ordered rational interval, arbitrary requested precision, and an independently chosen chart rank. This supplies a narrower precision-dependent gauge without any Bar or Locate hypothesis. Existence is checked in Lean's proposition layer, not exported as a runnable roster builder.
+
+- [SquareTiltFTC.lean](SquareTiltFTC.lean) produces the atlas and verifies ordinary reverse recovery for the square primitive with double-coordinate ordinate, on every ordered rational interval, including sign crossings and zero width. Rational spellings may vary independently. The exact secant is the sum of its two endpoints. Its discrepancy from the doubled value of either endpoint is bounded by the width, which fixes the finite chart rank. This is one nonlinear construction, not a proof for arbitrary differentiable functions.
+- [SpikeCropSwitch.lean](SpikeCropSwitch.lean): on every represented endpoint greater than one-half and no greater than three-fifths, the globally best value with at most one cut is attained at one-quarter below twenty-one fortieths and at one-half above it. At exactly twenty-one fortieths both distinct cuts attain the best value. The comparison covers arbitrary represented divisions, but does not exclude additional tied optimizers or classify higher budgets.
+- [PowerProbeCover.lean](PowerProbeCover.lean) gives an executable cache-free lower checker: every positional subset up to a specified budget must fit at least one supplied assignment. Acceptance rules out a contradiction at that budget; for arbitrary binary systems a finite accepted family exists exactly when there is no such affordable contradiction. This is propositional completeness, not an efficient synthesis or polynomial bound. Four assignments certify the missing lower bound in the prior three-versus-two example.
+
+[Independent replay](RANKED-COVERS-AND-STRONGER-CERTIFICATES-REPLAY.txt) records exact source hashes, the compiler, twenty axiom-free theorem checks, and executable certificate probes.
