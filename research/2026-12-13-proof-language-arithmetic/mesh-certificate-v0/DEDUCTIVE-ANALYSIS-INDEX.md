@@ -150,3 +150,5 @@ The documents below link to precise declarations and hypotheses in this director
 | 18:15 | [Finite signed paths and minimum separation](FINITE-SIGNED-PATHS-AND-MINIMUM-SEPARATION.md) | Arbitrary finite chart orientation and integral transport; correlated Jacobian support projection; exact finite-pool minimum and stocked GCD decision. |
 | 18:20 | [Chart-free secant FTC and whole-tree minimum](CHART-FREE-SECANT-FTC-AND-WHOLE-TREE-MINIMUM.md) | Controlled secants recover represented primitive increments without monotonicity; deterministic Jacobian paths; both-direction exact Boolean minimum and raw rational LCM. |
 | 18:25 | [Direction-free chart-free FTC and DNF minimum](DIRECTION-FREE-CHART-FREE-FTC-AND-DNF-MINIMUM.md) | Arbitrary directed real endpoint increments from checked secants; signed square and cubic; total rational LCM fold; shorter exact Boolean candidate search. |
+
+- 18:30: [Signed polynomial FTC, common-graph primitive uniqueness, total rational GCD fold, and exact DNF pruning](SIGNED-POLYNOMIAL-FTC-AND-CERTIFICATE-PRUNING.md)
