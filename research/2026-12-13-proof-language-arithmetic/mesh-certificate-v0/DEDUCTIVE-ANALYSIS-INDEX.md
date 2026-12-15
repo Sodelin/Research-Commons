@@ -22,6 +22,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:35: [Two-direction contour comparison, local chart coverage, and weighted query synthesis](DUAL-READOUTS-AND-LOCAL-COVERS.md)
 
+- 10:40: [Finite lamp panels, the uniform infinite obstruction, and approximate seam calculus](FINITE-PANELS-AND-APPROXIMATE-CALCULUS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.

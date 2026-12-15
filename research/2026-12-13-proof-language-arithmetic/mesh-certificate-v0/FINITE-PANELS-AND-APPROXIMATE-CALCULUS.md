@@ -1,0 +1,10 @@
+# Finite panels, uniform tail control, and approximate seam calculus
+
+Lean 4.19.0, four independently replayed modules. All 25 named probes report no axiom dependencies.
+
+- `FinitePanelReadout1040`: for any finite panel of observations, separately verified coordinate agreements combine to one common cutoff without a global selector. Two internally stable, supplied banks agree on a given panel exactly when arbitrarily late pairs are arbitrarily close on it. An infinite bank need not have a common cutoff: a single lit coordinate moving outward eventually leaves every finite panel, but the whole bank still differs from the all-dark bank at every depth. With decidable coordinate equality, global agreement is equivalent to coordinatewise agreement plus uniform tail control outside an accuracy-dependent finite panel.
+- `ApproximateSeamCalculus`: independently varying certified quotient charts and uniform same-tag ordinate approximations suffice to derive ambient integrability instead of assuming it. Ambient tag density and cofinal chart accuracy remain hypotheses. Rational-span integrals also admit a supplied, potentially nonrational named target without assuming its Cauchy law independently. The represented-endpoint theorem uses the rational-valued span target route; the broader named target route is proved on rational spans only.
+- `LedgerPaddingRebaseChain`: any finite chain of genuinely linked reference transfers can be collapsed to one aggregate Boolean row test. It is equivalent to a complete relational replay, including intermediate rational aliases. The result is independent of the actual supplied path.
+- `SpikeCutoffRationalClean`: compile arbitrary finite nonnegative rational candidate weights using a positive product stock, with no lcm, reduction to lowest terms, or external choice of common denominator. Cross-multiplied costs and rankings agree for all positive common stock representations, so the executable weighted optimum is rationally valid.
+
+See the [proof index](DEDUCTIVE-ANALYSIS-INDEX.md).
