@@ -196,3 +196,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:15: [Arbitrary rational windows, signed bounds, and equal endpoints](RATIONAL-WINDOW-AND-SIGNED-DENOMINATOR-CHECKS.md)
 
 - 20:20: [Negative quadratic denominators and point FTC](NEGATIVE-QUADRATIC-AND-POINT-FTC.md)
+
+- 20:25: [Signed quadratic controller and cubic Bernstein bounds](SIGNED-QUADRATIC-CONTROLLER-AND-CUBIC-BOUNDS.md)
