@@ -272,3 +272,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 23:30: [Actual rational poles and removable extensions](ACTUAL-RATIONAL-POLES-AND-REMOVABLE-EXTENSIONS.md)
 
 - 23:35: [Local rational extension and no finite pole limit](LOCAL-RATIONAL-EXTENSION-AND-NO-FINITE-POLE-LIMIT.md)
+
+- 23:40: [Exact singularity classification at known polynomial roots](EXACT-SINGULARITY-CLASSIFICATION-AT-KNOWN-ROOTS.md)
