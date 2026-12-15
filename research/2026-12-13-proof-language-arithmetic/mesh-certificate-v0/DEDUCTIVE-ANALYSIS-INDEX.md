@@ -24,6 +24,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:40: [Finite lamp panels, the uniform infinite obstruction, and approximate seam calculus](FINITE-PANELS-AND-APPROXIMATE-CALCULUS.md)
 
+- 10:45: [Named represented integrals, lamp totals and signed-tail control](NAMED-INTERVALS-AND-SIGNED-TAILS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
