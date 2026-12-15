@@ -32,6 +32,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:00: [Rational determinacy of represented integrals and direct optimal reconstruction](RATIONAL-DETERMINACY-AND-BACKPOINTERS.md)
 
+- 11:05: [One-anchor prefix determinacy, exact middle repair, and minimum query nodes](ONE-ANCHOR-PREFIXES-AND-MINIMUM-NODES.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
