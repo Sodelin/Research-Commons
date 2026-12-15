@@ -349,3 +349,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Independent tags and exact early exit](INDEPENDENT-TAGS-AND-EXACT-EARLY-EXIT.md): same cells without common sample tags, sentinel-based coordinate ingestion, and reduced dominance comparisons. [Independent replay](INDEPENDENT-TAGS-AND-EXACT-EARLY-EXIT-REPLAY.txt).
 
 - [Retagging and single-pass limits](RETAGGING-AND-SINGLE-PASS-LIMITS.md): a sharp mixed-partition criterion, one-pass coordinate ingestion, and the exact lower bound for singleton donor queries. [Independent replay](RETAGGING-AND-SINGLE-PASS-LIMITS-REPLAY.txt).
+
+- [Cross-partition converse and exact work](CROSS-PARTITION-CONVERSE-AND-EXACT-WORK.md): the independent-tag integral exists iff both marginals do, with shorter bank accounting and an exact partial-query bound. [Independent replay](CROSS-PARTITION-CONVERSE-AND-EXACT-WORK-REPLAY.txt).
