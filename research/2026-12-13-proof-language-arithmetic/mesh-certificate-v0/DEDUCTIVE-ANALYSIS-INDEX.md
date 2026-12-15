@@ -264,3 +264,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 23:10: [Total exact root isolation for rational polynomials](TOTAL-EXACT-ROOT-ISOLATION-FOR-RATIONAL-POLYNOMIALS.md)
 
 - 23:15: [Exact multiplicity layers for named roots](EXACT-MULTIPLICITY-LAYERS-FOR-NAMED-ROOTS.md)
+
+- 23:20: [Intrinsic derivative order of named roots](INTRINSIC-DERIVATIVE-ORDER-OF-NAMED-ROOTS.md)
