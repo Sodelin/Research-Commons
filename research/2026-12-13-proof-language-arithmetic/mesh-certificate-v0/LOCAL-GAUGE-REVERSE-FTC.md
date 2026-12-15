@@ -1,0 +1,7 @@
+# Local gauges for reverse calculus and exact cutoff information
+
+Lean 4.19.0, commit 6caaee842e94; all three exits 0. All 16 named probes have no axiom dependencies.
+
+- LocalGaugeCancellation: given ordinary integrability, local two-endpoint secant checks at arbitrary admitted tags, and one compatible mesh for each requested precision, fineness and rational subinterval, derives exact rational integral/increment identities. The conditional represented-endpoint theorem further requires convergence of primitive values on the two specific endpoint approaches. No common derivative radius, all-mesh estimate, or selector. Existence of compatible finite meshes is still an input.
+- PairedDriftFTC: for the exact unit-slope graph, any stage-supplied common integer drift cancels over a finite mesh. The two marginal endpoint families for increasing drift are each non-Cauchy, but the paired increment determines the ordinary cut exactly. This does not say arbitrary correlated families admit a joint remainder.
+- SpikeCutoffInformation: among all compatible monotone cutoff models, a finite receipt list pins the exact cutoff iff it records a win at the cutoff and, except at zero, a nonwin at its predecessor. Without either needed witness, an adjacent cutoff has the same receipts. This is an information theorem about the model class and not a realizability claim for one fixed ladder.
