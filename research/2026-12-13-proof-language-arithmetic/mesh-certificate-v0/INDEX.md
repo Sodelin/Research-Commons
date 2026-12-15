@@ -411,3 +411,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [An alternating integral and irreducible proofs](AN-ALTERNATING-INTEGRAL-AND-IRREDUCIBLE-PROOFS.md): actual finite nonattainment, exact constant areas, global adaptive matrix principle, and deletion-minimal parity circuits. [Independent replay](AN-ALTERNATING-INTEGRAL-AND-IRREDUCIBLE-PROOFS-REPLAY.txt).
 
 - [Exact wave readings and global decision limits](EXACT-WAVE-READINGS-AND-GLOBAL-DECISION-FLOOR.md): exact finite shell blocks, normalized absolute mass, two-color equivalence, and shortest XOR refutations. [Independent replay](EXACT-WAVE-READINGS-AND-GLOBAL-DECISION-FLOOR-REPLAY.txt).
+
+- [Exact wave total and shared-coordinate proof budgets](EXACT-WAVE-TOTAL-AND-SHARED-COORDINATE-COSTS.md): absolute integral one third, strict finite nonattainment, sticky-stream limits, and exact support pricing across shared coordinates. [Independent replay](EXACT-WAVE-TOTAL-AND-SHARED-COORDINATE-COSTS-REPLAY.txt).
