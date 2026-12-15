@@ -270,3 +270,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 23:25: [Exact reduced quotient admission for calculus](EXACT-REDUCED-QUOTIENT-FTC-ADMISSION.md)
 
 - 23:30: [Actual rational poles and removable extensions](ACTUAL-RATIONAL-POLES-AND-REMOVABLE-EXTENSIONS.md)
+
+- 23:35: [Local rational extension and no finite pole limit](LOCAL-RATIONAL-EXTENSION-AND-NO-FINITE-POLE-LIMIT.md)
