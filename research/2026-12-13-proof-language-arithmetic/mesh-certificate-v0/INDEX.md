@@ -389,3 +389,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Sharp stopping, derived heights, and parity elimination](SHARP-STOPPING-DERIVED-HEIGHTS-AND-PARITY-ELIMINATION.md): exact midpoint stopping, boundedness recovered from a strict test, and elimination rather than assignment branching. [Independent replay](SHARP-STOPPING-DERIVED-HEIGHTS-AND-PARITY-ELIMINATION-REPLAY.txt).
 
 - [Completion lower bounds, signed caps, and packed parity](COMPLETION-LOWER-BOUNDS-SIGNED-CAPS-AND-PACKED-PARITY.md): parity row packing, sharp stopping for deterministic accepted-input protocols, and boundedness derived without nonnegativity. [Independent replay](COMPLETION-LOWER-BOUNDS-SIGNED-CAPS-AND-PACKED-PARITY-REPLAY.txt).
+
+- [Indexed lower bounds, signed oscillation, and packed solver](INDEXED-LOWER-BOUNDS-SIGNED-OSCILLATION-AND-PACKED-SOLVER.md): arbitrary-address transcript bounds, exact signed integrability via finite packings, and full Boolean-row parity elimination. [Independent replay](INDEXED-LOWER-BOUNDS-SIGNED-OSCILLATION-AND-PACKED-SOLVER-REPLAY.txt).
