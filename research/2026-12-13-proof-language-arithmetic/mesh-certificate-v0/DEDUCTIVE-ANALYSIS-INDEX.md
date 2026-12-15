@@ -74,6 +74,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:45: [Finite Wronskian factor packs and rate budgets](FINITE-WRONSKIAN-FACTOR-PACKS-AND-RATE-BUDGETS.md)
 
+- 12:50: [Nonunit factor stocks and monotone overlap sweep](NONUNIT-FACTOR-STOCKS-AND-MONOTONE-OVERLAP-SWEEP.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
