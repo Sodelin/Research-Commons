@@ -1,0 +1,10 @@
+# Address coverage, Lipschitz transport, and XOR certificates
+
+Lean 4.19.0 checkpoint, 2026-12-15 03:30 UTC.
+
+- [Fixed query schedules](SpikeSchedule.lean) and [adaptive obstruction](SpikeRouter.lean): a fixed address schedule supports a total correct readout of accepted streams exactly when every address is eventually visited. The executable construction does not take an inverse schedule or a bound on delays. For adaptive policies, coverage along an all-blank run is necessary but not sufficient: an accepted input causes the verified counterexample to loop on one address and miss the needed upper reading, even though its blank run visits everything.
+- [Gap transfer](SpikeLipschitz.lean) and [postcomposition](SpikePost.lean): when every output reading lifts at that very site to an input reading through a relation with a positive integer gap bound, integrability of the signed input yields integrability of the output exactly when legal output tags are dense. The output bound is derived and witnessed packings are pulled back with a scaled threshold and budget. No global sampler or uniqueness at a site is assumed.
+- [Independent parity certificate checker](PowerMask.lean): for an arbitrary roster of packed binary equations, a selection mask is accepted exactly by its checked length and approved contradiction row shape: zero coefficients and odd right-hand side. Soundness is proved without replaying elimination. A mask's XOR combination commutes with row addition; the checker does not infer infeasibility from a failed candidate.
+- [Constructive certificate extraction](PowerProvenance.lean): every infeasible packed binary system yields an independently checkable original-row mask. Elimination with one-hot source masks and XOR provenance returns the contradiction; its mask has one Boolean per original equation. The independent checker recombines only the original rows, without reproducing search. No minimum-support or runtime claim.
+
+Six modules independently compiled on Lean 4.19.0; all 45 printed declarations have no reported axiom dependencies. [Replay](ADDRESS-COVERAGE-LIPSCHITZ-TRANSPORT-AND-XOR-CERTIFICATES-REPLAY.txt).

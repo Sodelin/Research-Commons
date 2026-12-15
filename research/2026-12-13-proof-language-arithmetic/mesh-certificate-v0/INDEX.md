@@ -391,3 +391,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Completion lower bounds, signed caps, and packed parity](COMPLETION-LOWER-BOUNDS-SIGNED-CAPS-AND-PACKED-PARITY.md): parity row packing, sharp stopping for deterministic accepted-input protocols, and boundedness derived without nonnegativity. [Independent replay](COMPLETION-LOWER-BOUNDS-SIGNED-CAPS-AND-PACKED-PARITY-REPLAY.txt).
 
 - [Indexed lower bounds, signed oscillation, and packed solver](INDEXED-LOWER-BOUNDS-SIGNED-OSCILLATION-AND-PACKED-SOLVER.md): arbitrary-address transcript bounds, exact signed integrability via finite packings, and full Boolean-row parity elimination. [Independent replay](INDEXED-LOWER-BOUNDS-SIGNED-OSCILLATION-AND-PACKED-SOLVER-REPLAY.txt).
+
+- [Address coverage, Lipschitz transport, and XOR certificates](ADDRESS-COVERAGE-LIPSCHITZ-TRANSPORT-AND-XOR-CERTIFICATES.md): exact fixed-address criterion and adaptive obstruction, sampler-free signed transport, and complete independent inconsistency certificates. [Replay](ADDRESS-COVERAGE-LIPSCHITZ-TRANSPORT-AND-XOR-CERTIFICATES-REPLAY.txt).
