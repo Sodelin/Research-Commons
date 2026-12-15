@@ -60,6 +60,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:10: [Centered multiplicity and exact calibration](CENTERED-MULTIPLICITY-AND-EXACT-CALIBRATION.md)
 
+- 12:15: [Integer evaluation witnesses, local Wronskians, and cofinal meshes](INTEGER-WITNESSES-WRONSKIANS-AND-COFINAL-MESHES.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
