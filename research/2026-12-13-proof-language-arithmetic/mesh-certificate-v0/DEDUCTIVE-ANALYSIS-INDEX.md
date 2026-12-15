@@ -238,3 +238,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:00: [Named-root decision for rational polynomials without compactness](POLYNOMIAL-NAMED-ROOT-DECISION-WITHOUT-COMPACTNESS.md)
 
 - 22:05: [Tiered polynomial decision and the old mesh cost](TIERED-POLYNOMIAL-DECISION-AND-MESH-COST.md)
+
+- 22:10: [Adaptive guards and hidden-root fast paths](ADAPTIVE-GUARDS-AND-HIDDEN-ROOT-FAST-PATHS.md)
