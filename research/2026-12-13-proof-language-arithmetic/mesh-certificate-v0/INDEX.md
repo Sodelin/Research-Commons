@@ -401,3 +401,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Resumable adaptive reading, finite variation, and parity receipts](RESUMABLE-ADAPTIVE-READING-PARTITION-VARIATION-AND-PARITY-RECEIPTS.md): exact policy-state reuse, two-sided finite partition comparison, and proof composition without elimination. [Independent replay](RESUMABLE-ADAPTIVE-READING-PARTITION-VARIATION-AND-PARITY-RECEIPTS-REPLAY.txt).
 
 - [Hard address deadlines, variation, and certified parity bases](HARD-ADDRESS-DEADLINES-VARIATION-AND-CERTIFIED-PARITY-BASES.md): constructive forced address visits, exact finite-partition least upper bound, and certified row compression. [Independent replay](HARD-ADDRESS-DEADLINES-VARIATION-AND-CERTIFIED-PARITY-BASES-REPLAY.txt).
+
+- [Global adaptive tests, finite attainment, and minimal parity](GLOBAL-ADAPTIVE-TEST-FINITE-ATTAINMENT-AND-MINIMAL-PARITY.md): isolated-beacon completeness, exact finite variation attainment, and minimum parity presentation size. [Independent replay](GLOBAL-ADAPTIVE-TEST-FINITE-ATTAINMENT-AND-MINIMAL-PARITY-REPLAY.txt).
