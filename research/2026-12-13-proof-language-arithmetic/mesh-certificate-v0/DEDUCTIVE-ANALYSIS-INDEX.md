@@ -52,6 +52,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:50: [Executable root packing, normalized splice trees, and tolerant anchors](SYNTHETIC-ROOT-PACKING-AND-TOLERANT-ANCHORS.md)
 
+- 11:55: [Weighted root chains, integer convolution, and shared anchor offsets](WEIGHTED-ROOT-CHAINS-AND-SHARED-ANCHOR-OFFSETS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
