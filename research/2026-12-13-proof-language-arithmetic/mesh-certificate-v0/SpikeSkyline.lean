@@ -85,7 +85,7 @@ theorem free : Profile field origin stop := by
   obtain ⟨s,c,w⟩ := Dust.singleton origin (unit hi) (positive 0) k hk
   exact ⟨s,fun T t => c _ (high_site (positive 0) t.2),w⟩
 
-theorem no_cap (d : Value) : ¬Ceiling field origin stop d := by
+theorem no_cap (p : 0<d.v) : ¬Ceiling field origin stop d := by
   intro z
   let a := atom (stage d.v.toNat)
   have h := z origin (rat a) ⟨fun _ t => t,fun _ u => to_right span u⟩
@@ -99,8 +99,8 @@ theorem no_cap (d : Value) : ¬Ceiling field origin stop d := by
 
 theorem not_zero : ¬Zero field origin stop := by
   intro z
-  obtain ⟨d,_,c⟩ := z.cap nonneg
-  exact no_cap d c
+  obtain ⟨_,p,c⟩ := z.cap nonneg
+  exact no_cap p c
 
 -- Even cofinal surveys exist: the first positive-width leaf sees
 -- the endpoint itself; every later leaf starts strictly to its right.
