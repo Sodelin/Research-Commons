@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 06:00 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 06:05 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -451,3 +451,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [General cubic recovery and panel rank](GENERAL-CUBIC-RECOVERY-AND-PANEL-RANK.md): actual cubic finite atlases, verified all-degree Horner secants, exact switch margin, and independent-panel probe rank. [Independent replay](GENERAL-CUBIC-RECOVERY-AND-PANEL-RANK-REPLAY.txt).
 
 - [All-degree rational polynomial recovery](ALL-DEGREE-RATIONAL-POLYNOMIAL-RECOVERY.md): ordinary reverse recovery from coefficient lists and the coefficient derivative, arbitrary-shell division envelope, and exact proof-search projection. [Independent replay](ALL-DEGREE-RATIONAL-POLYNOMIAL-RECOVERY-REPLAY.txt).
+
+- [Guarded reciprocal recovery and projected replay](GUARDED-RECIPROCAL-RECOVERY-AND-PROJECTION.md): explicit pole-free recovery, quotient secant algebra, arbitrary ladder threshold, and literal proof-mask preservation. [Independent replay](GUARDED-RECIPROCAL-RECOVERY-AND-PROJECTION-REPLAY.txt).
