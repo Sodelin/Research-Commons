@@ -214,3 +214,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:00: [Eager raw and triangle FTC runner](EAGER-RAW-AND-TRIANGLE-FTC-RUNNER.md)
 
 - 21:05: [Compact signed raw FTC runner](COMPACT-SIGNED-RAW-FTC-RUNNER.md)
+
+- 21:10: [Automatic Bernstein reserves and representation limits](AUTOMATIC-BERNSTEIN-RESERVES-AND-LIMITS.md)
