@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 06:20 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 06:25 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -459,3 +459,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Named quotient readouts and exact finite decisions](NAMED-QUOTIENT-AND-EXACT-READOUT.md): quotient and slope at represented real points, exact rational optimizer, and incremental projected cache audit.
 
 - [Quotient rule on represented intervals](QUOTIENT-RULE-ON-REPRESENTED-INTERVALS.md): quotient-rule integration on represented subintervals, rational reverse recovery, and axiom-free value and slope cuts.
+
+- [Reverse FTC at represented real endpoints](REAL-QUOTIENT-ENDPOINT-RECOVERY.md): exact guarded quotient endpoint recovery, reusable uniform mesh transfer, smaller audit receipts, and selector sharpness.
