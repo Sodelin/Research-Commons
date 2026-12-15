@@ -204,3 +204,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:35: [Signed cubic FTC and generic Bernstein margins](SIGNED-CUBIC-FTC-AND-GENERIC-BERNSTEIN-MARGINS.md)
 
 - 20:40: [All-degree subdivision and signed polynomial controller](ALL-DEGREE-SUBDIVISION-AND-SIGNED-POLY-RUNNER.md)
+
+- 20:45: [All-degree raw Bernstein conversion and ordinary quotient FTC](ALL-DEGREE-RAW-BERNSTEIN-CONVERSION.md)
