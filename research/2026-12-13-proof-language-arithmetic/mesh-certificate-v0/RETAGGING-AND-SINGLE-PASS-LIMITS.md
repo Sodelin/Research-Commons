@@ -1,0 +1,9 @@
+# When paired convergence transfers, and what one pass can know
+
+**A fixed partition is enough to isolate one graph.** Holding the other graph’s tags fixed isolates each marginal on an individual mesh. Across fine meshes that differ, a persistent marginal gap would force an oppositely signed gap for every admissible retagging of the other graph. For already supplied paired readings, a one-sided no-uniform-separation test is exactly what is needed to infer convergence of both marginals; a dense integrable subgraph on one side is sufficient. This does not yet derive the mixed-partition comparison from density alone.
+
+**Build the reusable coordinate bank as the tape comes in.** For every terminating source the pass reads through the first end marker, validates coordinates as they arrive and merges full adjacent roots without fetching their leaves. It no longer materializes and rereads a coordinate transcript. It preserves acceptance and the complete old solver report for arbitrary query levels. Nonempty input of N entries takes N plus one polls; carry merges plus surviving roots equal N, final sealing adds twice the certified bank depth in forks, and coordinate lookup uses that depth. A spine-only metrics traversal remains. These are operation counts, not wall time or integer bit costs.
+
+**Know when the arithmetic scan cannot get shorter.** For m identical credit-two requests and n arbitrary credit-one-or-two donors, with one or more requests and at least as many donors, the exact worst case is n singleton donor queries. Direct and reverse decisions both reduce to the same threshold. The lower bound covers deterministic decision trees starting without summaries; a scan attains it. It does not preclude saved metadata or faster special cases.
+
+[Independent Lean replay](RETAGGING-AND-SINGLE-PASS-LIMITS-REPLAY.txt): six modules, 33 no-axiom probes.
