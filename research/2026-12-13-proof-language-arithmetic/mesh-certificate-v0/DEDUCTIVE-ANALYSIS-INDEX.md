@@ -234,3 +234,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:50: [Pointwise apartness, explicit compactness, and Pell zero](POINTWISE-APARTNESS-COMPACTNESS-AND-PELL-ZERO.md)
 
 - 21:55: [Dyadic compactness and the classical decision boundary](DYADIC-COMPACTNESS-AND-CLASSICAL-BOUNDARY.md)
+
+- 22:00: [Named-root decision for rational polynomials without compactness](POLYNOMIAL-NAMED-ROOT-DECISION-WITHOUT-COMPACTNESS.md)
