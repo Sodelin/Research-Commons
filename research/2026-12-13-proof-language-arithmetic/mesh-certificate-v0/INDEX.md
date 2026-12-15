@@ -405,3 +405,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Global adaptive tests, finite attainment, and minimal parity](GLOBAL-ADAPTIVE-TEST-FINITE-ATTAINMENT-AND-MINIMAL-PARITY.md): isolated-beacon completeness, exact finite variation attainment, and minimum parity presentation size. [Independent replay](GLOBAL-ADAPTIVE-TEST-FINITE-ATTAINMENT-AND-MINIMAL-PARITY-REPLAY.txt).
 
 - [Persistent mixed variation and exact information limits](PERSISTENT-MIX-AND-EXACT-INFORMATION-LIMITS.md): exact signed-mass defect, finite nonattainment criterion, adaptive omniscience boundary, and minimum consistent or inconsistent parity presentations. [Independent replay](PERSISTENT-MIX-AND-EXACT-INFORMATION-LIMITS-REPLAY.txt).
+
+- [Signed subwindows and minimal source explanations](SIGNED-SUBWINDOWS-AND-MINIMAL-SOURCE-EXPLANATIONS.md): exact local sign criterion, dyadic shell transfer, weaker adaptive decision prices, and sharp original-row contradiction support. [Independent replay](SIGNED-SUBWINDOWS-AND-MINIMAL-SOURCE-EXPLANATIONS-REPLAY.txt).
