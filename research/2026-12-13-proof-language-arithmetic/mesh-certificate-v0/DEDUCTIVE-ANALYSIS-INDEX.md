@@ -80,6 +80,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 13:00: [Checked nonlinear Mason and exact first overlap](CHECKED-NONLINEAR-MASON-AND-EXACT-FIRST-OVERLAP.md)
 
+- 13:05: [Raw Mason checker and root-free derivative factors](RAW-MASON-CHECKER-AND-ROOT-FREE-DERIVATIVE-FACTORS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
