@@ -198,3 +198,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:20: [Negative quadratic denominators and point FTC](NEGATIVE-QUADRATIC-AND-POINT-FTC.md)
 
 - 20:25: [Signed quadratic controller and cubic Bernstein bounds](SIGNED-QUADRATIC-CONTROLLER-AND-CUBIC-BOUNDS.md)
+
+- 20:30: [Raw cubic quotient FTC and exact rational rebase](RAW-CUBIC-FTC-AND-RATIONAL-REBASE.md)
