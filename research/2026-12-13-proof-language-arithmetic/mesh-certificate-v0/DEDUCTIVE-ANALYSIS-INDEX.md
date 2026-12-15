@@ -240,3 +240,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:05: [Tiered polynomial decision and the old mesh cost](TIERED-POLYNOMIAL-DECISION-AND-MESH-COST.md)
 
 - 22:10: [Adaptive guards and hidden-root fast paths](ADAPTIVE-GUARDS-AND-HIDDEN-ROOT-FAST-PATHS.md)
+
+- 22:15: [Sparse root scans and common-stock bisection](SPARSE-ROOT-SCANS-AND-COMMON-STOCK-BISECTION.md)
