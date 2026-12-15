@@ -423,3 +423,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Optimal dyadic seams and exact mixed scheduling](OPTIMAL-DYADIC-SEAMS-AND-EXACT-MIXED-SCHEDULING.md): unique seam-only optimum, sharp corrected latency, and incremental minimum-syndrome update. [Independent replay](OPTIMAL-DYADIC-SEAMS-AND-EXACT-MIXED-SCHEDULING-REPLAY.txt).
 
 - [Arbitrary two-cell optimum and verified syndrome cache](ARBITRARY-TWO-CELL-OPTIMUM-AND-VERIFIED-SYNDROME-CACHE.md): exact optimal split even off dyadic seams, supported strict derivative, materialized parity cache, and uniform separator equivalence. [Independent replay](ARBITRARY-TWO-CELL-OPTIMUM-AND-VERIFIED-SYNDROME-CACHE-REPLAY.txt).
+
+- [All finite partitions, exact tolerance, and sparse certificates](PRIMITIVE-PREFIX-BOUNDS-AND-SPARSE-CERTIFICATES.md): global finite-budget optimum for the constructed wave, exact rational tolerance, sparse parity cache, and exact stream-assembly principle. [Independent replay](PRIMITIVE-PREFIX-BOUNDS-AND-SPARSE-CERTIFICATES-REPLAY.txt).
