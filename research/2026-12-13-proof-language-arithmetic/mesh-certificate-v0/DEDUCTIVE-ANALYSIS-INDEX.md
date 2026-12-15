@@ -210,3 +210,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:50: [All-degree raw compilation on rational windows](ALL-DEGREE-RATIONAL-WINDOW-FTC.md)
 
 - 20:55: [Materialized Bernstein checker and deep quartic replay](MATERIALIZED-BERNSTEIN-CHECKER-AND-DEEP-REPLAY.md)
+
+- 21:00: [Eager raw and triangle FTC runner](EAGER-RAW-AND-TRIANGLE-FTC-RUNNER.md)
