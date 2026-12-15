@@ -190,3 +190,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:00: [Mesh-free quotient FTC and hidden midpoint roots](MESH-FREE-FTC-AND-HIDDEN-MIDPOINT-ROOTS.md)
 
 - 20:05: [Bounded midpoint root search and exact numerator checking](BOUNDED-MIDPOINT-AND-EXACT-NUMERATOR.md)
+
+- 20:10: [Adaptive quadratic Bernstein checks and ordinary quotient FTC](ADAPTIVE-QUADRATIC-BERNSTEIN-FTC.md)
