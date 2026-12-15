@@ -250,3 +250,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:30: [Exact census of two irrational roots](EXACT-CENSUS-OF-TWO-IRRATIONAL-ROOTS.md)
 
 - 22:35: [Exact root counts from finite panel certificates](FINITE-ROOT-PANEL-EXACT-CARDINALITY.md)
+
+- 22:40: [Executable low-degree root-panel producers](EXECUTABLE-LOW-DEGREE-ROOT-PANEL-PRODUCERS.md)
