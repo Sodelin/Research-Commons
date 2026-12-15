@@ -44,6 +44,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:30: [Cofinal endpoint tests, zero-cell deletion, exact recentering and composite co-ownership](COFINAL-ENDPOINT-SPOKES-AND-RECENTERING.md)
 
+- 11:35: [Approximate endpoint receipts, normalized partitions and exact secants](APPROXIMATE-ENDPOINTS-AND-EXACT-SECANTS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
