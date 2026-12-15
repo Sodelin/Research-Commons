@@ -228,3 +228,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:35: [Unscaled quotient FTC and exact rational-margin criterion](UNSCALED-FTC-AND-EXACT-RATIONAL-MARGIN.md)
 
 - 21:40: [Pruned FTC certificates and local margins](PRUNED-FTC-CERTIFICATES-AND-LOCAL-MARGINS.md)
+
+- 21:45: [Named separation and completed quotient FTC](NAMED-SEPARATION-AND-COMPLETED-FTC.md)
