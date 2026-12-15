@@ -27,3 +27,5 @@ LEAN_PATH=. lean MeshBodyTransport.lean
 ```
 
 The Lean replay uses stock 4.19.0. The intrinsic Body results and matching doubled convention print no named axioms. The Body-to-wire theorem uses propext and Quot.sound, not Choice or sorryAx; typed terms and inductive definitions are the still-explicit starting rules. Bounded native agreement gives test evidence, while the generic verification theorem applies to the unbounded Nat token model. No tested example or new abstraction promises that an open number-theory problem has certificates at every input.
+
+- 22:30: [Exact census of two irrational roots](EXACT-CENSUS-OF-TWO-IRRATIONAL-ROOTS.md)
