@@ -1,0 +1,8 @@
+# Squarefree guard transfer and distinguishing regressions
+
+- `MasonSquarefreeSupport1900.lean` derives literal rational quotient receipts S | Q and Q | S^d from an existing checked multiplicity basis, with S the ordered product of its squarefree groups and d at least their count. The quotient stocks retain exact rational representations; no degree-minimal exponent is asserted.
+- `SquarefreeGuardTransfer1900.lean` consumes an exact evaluated identity S^d=QH, a positive margin for S and an upper bound for H, and calculates a reciprocal verifier for Q. This handles unreduced rational aliases. The bridge from coefficient-level stock receipt to that evaluator and production of a margin for S are separate obligations.
+- `PellEvenRootGuard1900.lean` checks that (x²−2)² is strictly positive at every represented rational on [1,2] and any finite sample roster passes at some scale, but every proposed reciprocal guard and every verification tree is rejected on the whole interval. Hence sign change of the original polynomial is not a valid requirement for detecting a guard failure.
+- `PositiveNearMiss1900.lean` checks the distinct case (x−1/2)²+2^−20: the exact positive margin is derived by completing the square, and the actual rational verifier accepts some certificate on every ordered rational window. This uses neither raw same-sign samples nor nonnegative monomial coefficients.
+
+Independently replayed in Lean 4.19.0. The first, third, and fourth modules use propext and Quot.sound in their probes; both transfer probes use propext only. No complete decision procedure for root/guard existence is claimed.

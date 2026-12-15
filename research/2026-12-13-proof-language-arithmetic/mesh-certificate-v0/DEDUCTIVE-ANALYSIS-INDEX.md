@@ -162,3 +162,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 18:50: [Alias tag transport, coherent signs, stable Boolean rewrites and fold scaling](ALIAS-TAGS-SIGNED-GUARDS-AND-STABLE-FOLDS.md)
 
 - 18:55: [Exact cellwise retagging, automatic positive guards and symmetric absorption](CELLWISE-RETAGGING-AND-SYMMETRIC-ABSORPTION.md)
+
+- 19:00: [Squarefree guard transfer, exact quotient support, and even-root regressions](SQUAREFREE-GUARD-TRANSFER-AND-EVEN-ROOT.md)
