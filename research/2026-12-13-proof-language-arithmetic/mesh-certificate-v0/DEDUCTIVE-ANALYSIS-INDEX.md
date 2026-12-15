@@ -1,0 +1,21 @@
+# Deductive analysis proof index
+
+The documents below link to precise declarations and hypotheses in this directory. Times are UTC on December 15, 2026 and identify checkpoint passes, not proof dependencies.
+
+- 09:25: [Dependency audit, including local continuity, mesh existence, and represented transfer](REVERSE-FTC-DEPENDENCY-MAP.md)
+- 09:35: [One precision controls chart receipts without bar induction; hybrid local cover](ONE-PRECISION-AND-HYBRID-CERTIFICATES.md)
+- 09:40: [Exact rational readout forces joint Cauchy convergence](JOINT-ENDPOINT-CONVERGENCE-AND-GAUGE-ZONES.md)
+- 09:45: [Entire guarded rational quotient class; generated charts and endpoint cuts](DERIVED-ROSTERS-AND-ENDPOINT-CUTS.md)
+- 09:50: [Finite independently checked quotient pieces; kinks permitted](PIECEWISE-QUOTIENTS-AND-OPTIMAL-PLANS.md)
+- 09:55: [Derive seam shifts; relation certificate instead of selected readout function](SEAM-NORMALIZATION-AND-RELATIONAL-READOUTS.md)
+- 10:00: [Arbitrary subinterval seam correction; grouping independence; exact receipt composition](FINITE-SEAM-RECEIPTS-AND-GLOBAL-JUMPS.md)
+- 10:05: [Checked complex-field paths; prefix test for individual jumps](CONTOUR-AGREEMENT-AND-SEAM-DETECTION.md)
+- 10:10: [Generic independently certified planar readings; executable checks](POLYGON-RECEIPT-COMPARISON-AND-EXECUTABLE-SEAMS.md)
+
+## Where the assumptions sit
+
+- **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
+- **Whole-class proofs:** for guarded rational polynomial quotients, accepted nonvanishing certificates supply the quotient modulus, which supplies checked rosters at all precisions. For their finite piecewise combinations, each leaf is independently checked and exact constant shifts remove raw seam incompatibility from the integral. This is not a theorem for arbitrary differentiable primitives.
+- **Planar contours:** the general receipt comparison allows different paths, fields and signed algebras, but assumes supplied local coordinate receipts and smoothness in the discrete polygonal model. The existing guarded complex-field checker supplies validity in its specific case. General analytic continuation, arbitrary continuous contours and a general Cauchy integral theorem are not claimed.
+- **Induction and Lean assumptions:** when named probes report no axiom dependencies, they still use the Lean kernel and the data definitions they import. Several finite tree results use structural induction on explicit constructed evidence; no ambient bar-induction principle is imposed in the chart route.
+- **Companion work:** native ledger padding concerns comparisons of actual supplied splice tables; cutoff trees optimize logical queries for bounded feasible states. Neither substitutes for the analytic chart-coverage obligation.
