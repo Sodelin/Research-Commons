@@ -54,6 +54,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:55: [Weighted root chains, integer convolution, and shared anchor offsets](WEIGHTED-ROOT-CHAINS-AND-SHARED-ANCHOR-OFFSETS.md)
 
+- 12:00: [Independent root rosters and offset integrability](INDEPENDENT-ROOT-ROSTERS-AND-OFFSET-INTEGRABILITY.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
