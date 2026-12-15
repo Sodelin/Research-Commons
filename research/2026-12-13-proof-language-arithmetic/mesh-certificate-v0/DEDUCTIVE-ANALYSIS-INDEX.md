@@ -36,6 +36,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:10: [Dense prefix tests with the endpoint obstruction and exact congruence glue](DENSE-PREFIXES-AND-CONGRUENCE-GLUE.md)
 
+- 11:15: [Terminal repair for dense prefixes, unique divisor ownership, and finite congruence inventories](TAIL-REPAIR-AND-FINITE-RESIDUE-INVENTORIES.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
