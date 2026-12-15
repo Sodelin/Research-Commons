@@ -64,6 +64,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:20: [Global Wronskian and sparse calibration](GLOBAL-WRONSKIAN-AND-SPARSE-CALIBRATION.md)
 
+- 12:25: [Three-owner Wronskian budget and dense components](THREE-OWNER-WRONSKIAN-BUDGET-AND-DENSE-COMPONENTS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
