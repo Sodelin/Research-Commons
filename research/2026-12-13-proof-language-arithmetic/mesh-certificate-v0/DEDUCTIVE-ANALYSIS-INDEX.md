@@ -236,3 +236,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:55: [Dyadic compactness and the classical decision boundary](DYADIC-COMPACTNESS-AND-CLASSICAL-BOUNDARY.md)
 
 - 22:00: [Named-root decision for rational polynomials without compactness](POLYNOMIAL-NAMED-ROOT-DECISION-WITHOUT-COMPACTNESS.md)
+
+- 22:05: [Tiered polynomial decision and the old mesh cost](TIERED-POLYNOMIAL-DECISION-AND-MESH-COST.md)
