@@ -244,3 +244,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:15: [Sparse root scans and common-stock bisection](SPARSE-ROOT-SCANS-AND-COMMON-STOCK-BISECTION.md)
 
 - 22:20: [Executable refinement of the same named root](EXECUTABLE-REFINEMENT-OF-THE-SAME-NAMED-ROOT.md)
+
+- 22:25: [Certified isolation of named polynomial roots](CERTIFIED-ISOLATION-OF-NAMED-POLYNOMIAL-ROOTS.md)
