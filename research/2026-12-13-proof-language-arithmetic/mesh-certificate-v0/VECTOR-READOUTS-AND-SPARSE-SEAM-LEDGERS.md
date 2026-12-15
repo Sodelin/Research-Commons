@@ -1,0 +1,11 @@
+# Completed vector readouts and sparse seam ledgers
+
+Lean 4.19.0, six independently replayed modules. All 34 named checks report no axiom dependencies.
+
+- `PolygonSparseEndpoint1025` proves that, once a path's own independent reads stabilize and actual reads remain available, arbitrarily late samples approaching a claimed rational vector determine the exact endpoint receipt. For smooth checked polygons, availability and internal stability are derived; the claim still needs the arbitrarily late witnessed samples.
+- `VectorRelationalLimit1025` removes that rational-target restriction: two arbitrary vector readout families with internal Cauchy control and supply have the same represented result if and only if cofinally witnessed paired readings are arbitrarily close. Vector agreement is equivalent to both coordinate agreements without an independent pairing or product assumption. For a smooth checked polygon one side is its actual finitely sampled contour, and the other may be any supplied stable vector family. Both strict coordinate cut tests then agree; no arbitrary real contour or theorem about existence of a rational limit is claimed.
+- `SeamLedger` computes the ordered list of nonzero signed seam corrections. A submitted ledger validates exactly up to entrywise rational recoding of coordinates and amounts, with no added, missing, or rearranged nonzero entries. It computes the exact correction for all rational subintervals and yields the represented readout for certified guarded quotient trees.
+- `LedgerPaddingEquiv` separates geometric linkability from equality of readouts: a linked zero route exists exactly when a genuinely linked physical padding route exists and the readouts agree. It preserves signed threshold tests without fixing a quotient representative, and makes no universal reachability claim.
+- `SpikeCutoffTightDepth` and `SpikeCutoffShortCount` classify all correct uniform-average minimizers over a nonempty bounded candidate interval, even with nominal height larger than necessary: every reached path uses H−1 or H queries and exactly 2^H−n paths are shorter, with the height-zero case handled directly. Conversely those two conditions force the optimum. H is the least sufficient height and n is candidate count; no nonuniform-prior claim.
+
+See the [proof index](DEDUCTIVE-ANALYSIS-INDEX.md).

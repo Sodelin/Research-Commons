@@ -16,6 +16,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:20: [Contour comparison without a supplied potential, signed seam diagnosis, and global uniform query optimality](RELATIONAL-CONTOUR-AND-GLOBAL-QUERY-OPTIMUM.md)
 
+- 10:25: [Completed vector readouts, sparse seam ledgers, and all optimal cutoff profiles](VECTOR-READOUTS-AND-SPARSE-SEAM-LEDGERS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
