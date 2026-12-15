@@ -419,3 +419,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Exact geometric deficit and matching syndromes](EXACT-GEOMETRIC-DEFICIT-AND-MATCHING-SYNDROMES.md): exact aligned partition error, sharp single-hit window, and arbitrary-width contradiction budgets. [Independent replay](EXACT-GEOMETRIC-DEFICIT-AND-MATCHING-SYNDROMES-REPLAY.txt).
 
 - [Exact aligned tolerance and sharp bounded search](EXACT-ALIGNED-TOLERANCE-AND-SHARP-BOUNDED-SEARCH.md): executable optimal aligned depth, local shell snapping, sharp repeated latency, and cheapest syndrome representatives. [Independent replay](EXACT-ALIGNED-TOLERANCE-AND-SHARP-BOUNDED-SEARCH-REPLAY.txt).
+
+- [Optimal dyadic seams and exact mixed scheduling](OPTIMAL-DYADIC-SEAMS-AND-EXACT-MIXED-SCHEDULING.md): unique seam-only optimum, sharp corrected latency, and incremental minimum-syndrome update. [Independent replay](OPTIMAL-DYADIC-SEAMS-AND-EXACT-MIXED-SCHEDULING-REPLAY.txt).
