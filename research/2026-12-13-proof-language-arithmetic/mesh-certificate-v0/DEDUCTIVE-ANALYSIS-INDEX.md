@@ -222,3 +222,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:20: [Exact fixed-depth Bernstein rescaling](EXACT-FIXED-DEPTH-BERNSTEIN-RESCALING.md)
 
 - 21:25: [Signed direct rescaling and zero obstructions](SIGNED-DIRECT-RESCALING-AND-ZERO-OBSTRUCTIONS.md)
+
+- 21:30: [Quantitative depth from a uniform signed margin](QUANTITATIVE-POSITIVE-MARGIN-DEPTH.md)
