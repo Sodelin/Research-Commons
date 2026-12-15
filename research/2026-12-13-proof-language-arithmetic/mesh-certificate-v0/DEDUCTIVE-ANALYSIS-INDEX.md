@@ -224,3 +224,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:25: [Signed direct rescaling and zero obstructions](SIGNED-DIRECT-RESCALING-AND-ZERO-OBSTRUCTIONS.md)
 
 - 21:30: [Quantitative depth from a uniform signed margin](QUANTITATIVE-POSITIVE-MARGIN-DEPTH.md)
+
+- 21:35: [Unscaled quotient FTC and exact rational-margin criterion](UNSCALED-FTC-AND-EXACT-RATIONAL-MARGIN.md)
