@@ -343,3 +343,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Local-limit repair and bounded reuse](LOCAL-LIMIT-REPAIR-AND-BOUNDED-REUSE.md): preserves integrals while repairing common tags, bounds turn-search classification and extraction, and verifies recursive threshold caching. [Lean replay receipt](LOCAL-LIMIT-REPAIR-AND-BOUNDED-REUSE-RECEIPT.md).
 
 - [Oscillation limits and exact access](OSCILLATION-LIMITS-AND-EXACT-ACCESS.md): canonical local limit without a selected sampler, exact sum criterion, balanced addressing, and cross-width threshold reuse. [Lean replay receipt](OSCILLATION-LIMITS-AND-EXACT-ACCESS-RECEIPT.md).
+
+- [Shared limits and frozen coordinate inputs](COMMON-LIMITS-AND-FROZEN-COORDINATES.md): certified common sites and a reusable tape read, with [independent replay](COMMON-LIMITS-AND-FROZEN-COORDINATES-REPLAY.txt).
