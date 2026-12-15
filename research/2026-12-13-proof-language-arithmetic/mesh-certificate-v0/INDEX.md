@@ -417,3 +417,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Exact signed wave and one-bit proof costs](EXACT-SIGNED-WAVE-AND-ONE-BIT-PROOF-COST.md): signed total one fifth, both clipped masses, optimal cofinal scheduling, and exact separator pricing. [Independent replay](EXACT-SIGNED-WAVE-AND-ONE-BIT-PROOF-COST-REPLAY.txt).
 
 - [Exact geometric deficit and matching syndromes](EXACT-GEOMETRIC-DEFICIT-AND-MATCHING-SYNDROMES.md): exact aligned partition error, sharp single-hit window, and arbitrary-width contradiction budgets. [Independent replay](EXACT-GEOMETRIC-DEFICIT-AND-MATCHING-SYNDROMES-REPLAY.txt).
+
+- [Exact aligned tolerance and sharp bounded search](EXACT-ALIGNED-TOLERANCE-AND-SHARP-BOUNDED-SEARCH.md): executable optimal aligned depth, local shell snapping, sharp repeated latency, and cheapest syndrome representatives. [Independent replay](EXACT-ALIGNED-TOLERANCE-AND-SHARP-BOUNDED-SEARCH-REPLAY.txt).
