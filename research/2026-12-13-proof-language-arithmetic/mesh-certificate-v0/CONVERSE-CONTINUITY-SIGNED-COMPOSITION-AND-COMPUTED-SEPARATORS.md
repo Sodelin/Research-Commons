@@ -1,0 +1,12 @@
+# Converse continuity, signed secant composition, and computed separation
+
+- `ReadoutModulusConverse1805.lean`: for two dense, pointwise-thin graphs, the cut-band completed cross-modulus exists exactly when their rational cross-modulus exists. The converse recovers actual legal rational ordinates before transferring precision; it does not assume separate uniform self-moduli. Integrability is equivalent, and if one graph is integrable their exact intrinsic integrals agree at arbitrary directed represented endpoints. No sampler or global output-choice axiom is introduced.
+- `SignedSecantComposition1805.lean`: when the inner chart is decreasing, the outer secant is taken over the actual swapped image endpoints; the signed product still gives the exact directed increment and the diagonal chain rule. The checked width-error budget is inherited from the existing local controls, not from assumed legal tag supply.
+- `MasonMinimumReportedFactor1800.lean`: for an actual failed live coprimality test, a minimum-degree nonconstant emitted sparse block is selected. It carries exact integer quotient receipts for both actual numerator rows. The minimum is over reported same-multiplicity blocks; it does not assert global irreducibility.
+- `MasonComputedSeparator1805.lean`: the actual finite tree checker computes either certified equivalence or a specific alias-respecting separating valuation in the correct direction. The failing clause is the first uncovered occurrence in the relevant scan, not a globally shortest counterexample. No classical choice or quotient soundness is needed.
+
+The signed chart companion checks increasing-after-decreasing, decreasing-after-increasing, and decreasing-after-decreasing. The represented endpoint theorems express reversal or preservation without selecting an orientation at a represented input. Exact cofactor cross-identities follow by cancellation if the common divisor is nonzero and agrees coefficientwise across stock aliases; the raw integer numerator quotients themselves can differ.
+
+An independent verifier accepts a separator by evaluating the original two Boolean trees, not by rerunning the normal-form compiler or factor arithmetic. Any accepted payload rules out equivalence for both independent checks.
+
+Independent Lean 4.19.0 replay: seven modules exit 0. 33 declaration probes: 20 report no axioms, 13 only `propext`; no classical choice, `Quot.sound` or `sorryAx`.
