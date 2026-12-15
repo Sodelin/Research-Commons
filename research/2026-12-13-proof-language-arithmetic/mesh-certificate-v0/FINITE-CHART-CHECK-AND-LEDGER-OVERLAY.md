@@ -1,0 +1,7 @@
+# Finite chart checks and graph independence
+
+- LatticeGaugeCheck implements a terminating Boolean scan over the supplied open rational charts at all vertices of a finite lattice. Neighboring charts bridge the half-cell; passing the vertex check suffices to construct actual tagged meshes and recover exact rational increments. This replaces the universal bisection Bar with supplied locally sound finite rosters for every precision and subinterval. Their geometry is checked; their analytical soundness and the existence of such rosters are not decided by the scan.
+- PrimitiveGraphIndependence0930: two ordinary-integrable graphs with compatible samples of one represented primitive give identical strict integral cut tests even with no common tags or ordinates. Reverse transport here retains Bar. The forward derivative limit for both graphs uses only the two integrability proofs, compatible samples and the single represented primitive law at that center, with no Bar.
+- LedgerOverlayBridge compares actual distinct tagged meshes directly. If their ordinates agree on every positive geometric overlap, the sums agree exactly, and the two local error certificates then give strict agreement of their endpoint increments at the requested precision, with no common table or tag selection. This is sufficient and not claimed necessary.
+
+No gap in general compactness is hidden by successful checking of a supplied finite roster. See the [reverse FTC dependency map](REVERSE-FTC-DEPENDENCY-MAP.md).
