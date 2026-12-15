@@ -353,3 +353,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Cross-partition converse and exact work](CROSS-PARTITION-CONVERSE-AND-EXACT-WORK.md): the independent-tag integral exists iff both marginals do, with shorter bank accounting and an exact partial-query bound. [Independent replay](CROSS-PARTITION-CONVERSE-AND-EXACT-WORK-REPLAY.txt).
 
 - [Cell-rectangle criterion and batch budget](CELL-RECTANGLE-CRITERION-AND-BATCH-BUDGET.md): single-partition and ordered-cell tests for mixed-partition convergence, exact rate transport, and the cost of batched donor queries. [Independent replay](CELL-RECTANGLE-CRITERION-AND-BATCH-BUDGET-REPLAY.txt).
+
+- [Monotone readings and one budget](MONOTONE-READINGS-AND-ONE-BUDGET.md): bounded multivalued monotone integrability, one total budget for finite subinterval selections, and the exact promised donor-gap cost. [Independent replay](MONOTONE-READINGS-AND-ONE-BUDGET-REPLAY.txt).
