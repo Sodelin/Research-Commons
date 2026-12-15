@@ -363,3 +363,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Two-sided samples and primitive recovery](TWO-SIDED-SAMPLES-AND-PRIMITIVE-RECOVERY.md): strict derivative criterion for monotone readings, one good legal tag per cell for primitive recovery, and exact finite positional-query depth. [Independent replay](TWO-SIDED-SAMPLES-AND-PRIMITIVE-RECOVERY-REPLAY.txt).
 
 - [Anchored slopes and derived integrability](ANCHORED-SLOPES-AND-DERIVED-INTEGRABILITY.md): ordinary one-fixed-endpoint monotone differentiation, derivation of Ready under uniform secant control, and exact fixed-coordinate separation. [Independent replay](ANCHORED-SLOPES-AND-DERIVED-INTEGRABILITY-REPLAY.txt).
+
+- [One-sided cuts and local covers](ONE-SIDED-CUTS-AND-LOCAL-COVERS.md): monotone jump tests, finite-cover primitive recovery, and an exact exponential adaptive-query separation. [Independent replay](ONE-SIDED-CUTS-AND-LOCAL-COVERS-REPLAY.txt).
