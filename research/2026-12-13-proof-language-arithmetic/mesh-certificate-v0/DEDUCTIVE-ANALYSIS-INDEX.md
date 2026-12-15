@@ -256,3 +256,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:45: [Exact quadratic root-panel compiler](EXACT-QUADRATIC-ROOT-PANEL-COMPILER.md)
 
 - 22:50: [Exact root counts on certified cubic wings](EXACT-ROOT-COUNTS-ON-CERTIFIED-CUBIC-WINGS.md)
+
+- 22:55: [Exact root counts at zero seams](EXACT-ROOT-COUNTS-AT-ZERO-SEAMS.md)
