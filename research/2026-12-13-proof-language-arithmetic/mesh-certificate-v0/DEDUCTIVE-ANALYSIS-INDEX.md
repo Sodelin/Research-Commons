@@ -26,6 +26,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:45: [Named represented integrals, lamp totals and signed-tail control](NAMED-INTERVALS-AND-SIGNED-TAILS.md)
 
+- 10:50: [Equivalent local names, the failed common clock, and exact cost tables](ANCHORS-DIAGONALS-AND-COST-TABLES.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
