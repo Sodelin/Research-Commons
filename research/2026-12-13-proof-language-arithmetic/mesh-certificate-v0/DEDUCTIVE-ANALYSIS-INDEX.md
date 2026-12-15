@@ -246,3 +246,7 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:20: [Executable refinement of the same named root](EXECUTABLE-REFINEMENT-OF-THE-SAME-NAMED-ROOT.md)
 
 - 22:25: [Certified isolation of named polynomial roots](CERTIFIED-ISOLATION-OF-NAMED-POLYNOMIAL-ROOTS.md)
+
+- 22:30: [Exact census of two irrational roots](EXACT-CENSUS-OF-TWO-IRRATIONAL-ROOTS.md)
+
+- 22:35: [Exact root counts from finite panel certificates](FINITE-ROOT-PANEL-EXACT-CARDINALITY.md)
