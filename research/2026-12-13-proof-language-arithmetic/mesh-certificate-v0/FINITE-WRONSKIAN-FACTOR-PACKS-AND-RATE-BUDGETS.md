@@ -1,0 +1,8 @@
+# Finite Wronskian factor packs and rate budgets
+
+- [MasonFinitePacking1245.lean](MasonFinitePacking1245.lean) combines independently certified polynomial divisors using explicitly supplied finite polynomial Bézout witnesses. The constructed cofactor remains a finite integer row, not a formal power series that could bypass a polynomial degree bound. Exact leaf degrees add across the pack and fit the degree of the nonzero Wronskian. Concrete factor powers from any of the three additively related owners transfer to the same row. Not included: finding such Bézout witnesses for arbitrary polynomials, factoring the input, or general Mason–Stothers without the finite receipts.
+- [MasonRationalFactorAlias.lean](MasonRationalFactorAlias.lean) proves the converse to the division-free rational-root certificate: any nonzero stock giving Kp=(dX−n)q certifies the cleared root when d is nonzero. Cross-equivalent numerator and denominator pairs yield the same root test.
+- [LedgerOverlapCount.lean](LedgerOverlapCount.lean) gives the sharp geometric bound n+m−1 on positive overlap pairs via the injective index rank i+j. Interlaced two-cell meshes attain it. This does not change the existing nested-check runtime.
+- [TiledRateBudget.lean](TiledRateBudget.lean) proves quantitative splicing for already integrable graphs: if each local rational subspan has error at most M times its width, every rational subspan of a finite tiling has the same rate, independently of its number of bands. This is an exact bilateral limit-order bound, not a runtime cutoff or yet a represented-real subspan rate.
+
+Lean 4.19.0 independently replayed four files: 24 named probes, none with axiom dependencies.

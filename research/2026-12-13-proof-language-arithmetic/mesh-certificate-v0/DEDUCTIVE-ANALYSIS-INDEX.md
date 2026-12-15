@@ -72,6 +72,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:40: [Arbitrary polynomial factors and local tilings](ARBITRARY-POLYNOMIAL-FACTORS-AND-LOCAL-TILINGS.md)
 
+- 12:45: [Finite Wronskian factor packs and rate budgets](FINITE-WRONSKIAN-FACTOR-PACKS-AND-RATE-BUDGETS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
