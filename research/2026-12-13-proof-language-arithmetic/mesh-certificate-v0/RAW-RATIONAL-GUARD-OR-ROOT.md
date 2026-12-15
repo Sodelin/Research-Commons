@@ -1,0 +1,10 @@
+# Raw rational polynomial dichotomy and first executable pieces
+
+- `MasonBasisCoverage1940.lean` verifies that the actual multiplicity computation returns a typed basis exactly for nonzero coefficient rows. Failure means every coefficient is zero, including padded zero representations; nonzero constants produce an empty factor basis. The coverage classifier is executable and its main audit probes are axiom-free.
+- `MasonConstantDenominator1940.lean` checks a reciprocal guard on any ordered window for a nonzero constant and proves every potential guard rejects the zero polynomial.
+- `MasonRawFiniteDecision1940.lean` composes the verified basis classifier with the finite scan. Every raw signed rational polynomial row on an ordered rational window reaches a proved reciprocal guard or a bounded represented zero, with a direct exact rational witness for the identically zero case. The caller does not supply a basis.
+- `GuardRootExclusive1940.lean` and `MasonRawExclusive1940.lean` prove these two outcomes are exhaustive and mutually exclusive. An exact rational zero is a special bounded represented zero, not a third disjoint class. The integrated probes use only propext and Quot.sound.
+- `ExecutableLeafScan1940.lean` returns actual endpoint or bracket data from a supplied typed grid, with verified soundness and completeness for leaf events. `ExecutableLeafFixture1940.lean` runs the scanner on one concrete grid: x²−2 produces a bracket, its square produces no leaf event, and x−1 produces an endpoint zero. The square is intentionally scanned without first stripping repeated factors.
+- `ComputedGuardBudget1940.lean` implements explicit numeric derivation of a candidate scale with positive computed stocks and a verified cofactor bound. The proof that the complete scan works specifically at that executable scale is still to be connected.
+
+All included files independently replayed in Lean 4.19.0. The raw-input theorem is an exact logical decision in Prop, not yet one executable function returning the original-denominator guard or a represented-root witness. The executable classifier and leaf scan are verified components of that next step.
