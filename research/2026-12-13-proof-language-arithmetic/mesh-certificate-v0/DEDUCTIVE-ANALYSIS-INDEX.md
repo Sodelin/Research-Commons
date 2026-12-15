@@ -30,6 +30,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:55: [Represented seam additivity, moving correction receipts, and optimal tree reconstruction](REPRESENTED-SEAM-COMPOSITION-AND-QUERY-REBUILD.md)
 
+- 11:00: [Rational determinacy of represented integrals and direct optimal reconstruction](RATIONAL-DETERMINACY-AND-BACKPOINTERS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
