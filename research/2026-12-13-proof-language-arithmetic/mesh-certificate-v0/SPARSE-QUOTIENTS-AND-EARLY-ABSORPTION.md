@@ -1,0 +1,8 @@
+# Sparse quotient observations and early absorption
+
+- `SparseQuotientDirected1840.lean`: rational exactness transfers to any in-band subgraph of an already checked normalized quotient tree. This does not establish any integrability without a supply of meshes. Add legal density and the sparse graph gives an integral, with the same directed primitive increment on any represented pair, including coincident or reversed endpoints. Both probes are axiom-free.
+- `FiniteGuardSamplingBoundary1840.lean`: any finite set of nonzero rational encodings admits a shared positive scale. For the denominator (x^2-2) on ([1,2]), every finite roster passes at some scale, but no fixed scale passes throughout the rational window. This is a precise barrier to replacing the interval guard by mere finite fitted margin checks. Both probes use `propext` and `Quot.sound`.
+- `MasonRationalLatticeAbsorption1840.lean`: both rational GCD and LCM absorption laws reduce to the normalized input via literal quotient receipts. Independent signed stock, associates and zero are included; normalization is needed for literal rational coefficient equality. Three probes use only `propext`.
+- `MasonEarlyAbsorption1840.lean`: for `(p ∧ U) ∨ p` versus arbitrary second tree, compile the first tree to `p` before DNF expansion; keep the original class universe. This preserves the precise selected minimum witness, including ties, and generates exactly one row on the left plus the pruned rows on the right. The original atom-universe pass still reads `U`; no total runtime estimate. Truth probe is axiom-free; four others use only `propext`.
+
+Independently replayed with Lean 4.19.0. No probe uses choice or sorryAx.

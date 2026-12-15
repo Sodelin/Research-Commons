@@ -154,3 +154,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 18:30: [Signed polynomial FTC, common-graph primitive uniqueness, total rational GCD fold, and exact DNF pruning](SIGNED-POLYNOMIAL-FTC-AND-CERTIFICATE-PRUNING.md)
 
 - 18:35: [Signed quotient FTC, rational GCD invariance and exponential verifier-probe separation](SIGNED-QUOTIENT-FTC-AND-ABSORPTION-GAP.md)
+
+- 18:40: [Sparse directed quotient calculus, the finite guard barrier and early exact absorption](SPARSE-QUOTIENTS-AND-EARLY-ABSORPTION.md)
