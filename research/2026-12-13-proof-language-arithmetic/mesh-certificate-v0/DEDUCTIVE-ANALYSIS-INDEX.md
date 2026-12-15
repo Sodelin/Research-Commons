@@ -206,3 +206,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:40: [All-degree subdivision and signed polynomial controller](ALL-DEGREE-SUBDIVISION-AND-SIGNED-POLY-RUNNER.md)
 
 - 20:45: [All-degree raw Bernstein conversion and ordinary quotient FTC](ALL-DEGREE-RAW-BERNSTEIN-CONVERSION.md)
+
+- 20:50: [All-degree raw compilation on rational windows](ALL-DEGREE-RATIONAL-WINDOW-FTC.md)
