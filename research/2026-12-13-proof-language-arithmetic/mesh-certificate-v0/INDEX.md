@@ -415,3 +415,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Exact wave total and shared-coordinate proof budgets](EXACT-WAVE-TOTAL-AND-SHARED-COORDINATE-COSTS.md): absolute integral one third, strict finite nonattainment, sticky-stream limits, and exact support pricing across shared coordinates. [Independent replay](EXACT-WAVE-TOTAL-AND-SHARED-COORDINATE-COSTS-REPLAY.txt).
 
 - [Exact signed wave and one-bit proof costs](EXACT-SIGNED-WAVE-AND-ONE-BIT-PROOF-COST.md): signed total one fifth, both clipped masses, optimal cofinal scheduling, and exact separator pricing. [Independent replay](EXACT-SIGNED-WAVE-AND-ONE-BIT-PROOF-COST-REPLAY.txt).
+
+- [Exact geometric deficit and matching syndromes](EXACT-GEOMETRIC-DEFICIT-AND-MATCHING-SYNDROMES.md): exact aligned partition error, sharp single-hit window, and arbitrary-width contradiction budgets. [Independent replay](EXACT-GEOMETRIC-DEFICIT-AND-MATCHING-SYNDROMES-REPLAY.txt).
