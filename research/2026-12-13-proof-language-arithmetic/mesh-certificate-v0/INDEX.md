@@ -359,3 +359,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Endpoint stairs and primitive tests](ENDPOINT-STAIRS-AND-PRIMITIVE-TESTS.md): exact integral cuts from monotone endpoint sums, local primitive recovery, and derived query prices for arbitrary count promises. [Independent replay](ENDPOINT-STAIRS-AND-PRIMITIVE-TESTS-REPLAY.txt).
 
 - [Derivative from dense readings and local witnesses](DERIVATIVE-FROM-DENSE-READINGS-AND-LOCAL-WITNESSES.md): strict derivative determined by a dense subgraph, converse primitive tests with actual tags, and a decisive positional promise. [Independent replay](DERIVATIVE-FROM-DENSE-READINGS-AND-LOCAL-WITNESSES-REPLAY.txt).
+
+- [Two-sided samples and primitive recovery](TWO-SIDED-SAMPLES-AND-PRIMITIVE-RECOVERY.md): strict derivative criterion for monotone readings, one good legal tag per cell for primitive recovery, and exact finite positional-query depth. [Independent replay](TWO-SIDED-SAMPLES-AND-PRIMITIVE-RECOVERY-REPLAY.txt).
