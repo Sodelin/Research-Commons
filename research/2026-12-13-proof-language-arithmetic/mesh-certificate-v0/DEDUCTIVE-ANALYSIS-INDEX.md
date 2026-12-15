@@ -50,6 +50,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:45: [Mixed dense anchor recovery and the polynomial Wronskian degree budget](MIXED-ANCHORS-AND-WRONSKIAN-DEGREE-BUDGET.md)
 
+- 11:50: [Executable root packing, normalized splice trees, and tolerant anchors](SYNTHETIC-ROOT-PACKING-AND-TOLERANT-ANCHORS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
