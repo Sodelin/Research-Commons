@@ -200,3 +200,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:25: [Signed quadratic controller and cubic Bernstein bounds](SIGNED-QUADRATIC-CONTROLLER-AND-CUBIC-BOUNDS.md)
 
 - 20:30: [Raw cubic quotient FTC and exact rational rebase](RAW-CUBIC-FTC-AND-RATIONAL-REBASE.md)
+
+- 20:35: [Signed cubic FTC and generic Bernstein margins](SIGNED-CUBIC-FTC-AND-GENERIC-BERNSTEIN-MARGINS.md)
