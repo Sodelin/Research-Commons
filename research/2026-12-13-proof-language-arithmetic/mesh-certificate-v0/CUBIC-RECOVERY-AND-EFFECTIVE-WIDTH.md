@@ -1,0 +1,10 @@
+# Cubic recovery, exact optimizer lists, and effective width
+
+This checkpoint builds on [polynomial recovery and finite envelopes](POLYNOMIAL-RECOVERY-AND-FINITE-ENVELOPES.md).
+
+- [CubicIdentity.lean](CubicIdentity.lean) gives the exact rational secant identity for the cube primitive. [CubicTiltFTC.lean](CubicTiltFTC.lean) uses a symmetric endpoint majorant to construct finite comparison covers at each precision and derive ordinary reverse recovery for that monomial on every ordered rational interval, including width zero. This is an actual nonconstant local-error scale, not an assumed atlas.
+- [CubicPolynomialIdentity.lean](CubicPolynomialIdentity.lean) independently proves the exact secant identity for every rational cubic with arbitrary coefficients. [FiniteModulusSum.lean](FiniteModulusSum.lean) merges two local source moduli for a sum. The full atlas for arbitrary cubic coefficients is not claimed in this packet.
+- [SpikeCropLast.lean](SpikeCropLast.lean) and [SpikeCropClass.lean](SpikeCropClass.lean) classify optimal cut positions over the prior lower crop range with a positive finite budget. In the full-budget class the original two candidate lists are the only optimizers: exactly one list away from the switch and exactly two lists at it, identifying semantically equal coordinates and ignoring the grouping tree. A smaller budget cannot tie. The constructive comparison for smaller budgets is stated with double-negated strictness where that is what Lean proves.
+- [PowerProbePanel.lean](PowerProbePanel.lean) shows that reusable probes for systems determined by a fixed binary panel must cover the reachable joint panel answers, not all underlying assignments. For a panel with m questions and a lift for every m-bit answer, the exact minimum is two to the m. Two overlapping parity comparisons of three bits require four probes rather than eight. This packet makes no numerical rank claim for arbitrary non-surjective panels beyond their reachable-answer criterion.
+
+[Independent replay](CUBIC-RECOVERY-AND-EFFECTIVE-WIDTH-REPLAY.txt) records exact bytes, compiler version, 24 axiom-free theorem checks, and regressions.
