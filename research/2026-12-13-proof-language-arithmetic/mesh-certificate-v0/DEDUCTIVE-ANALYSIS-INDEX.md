@@ -186,3 +186,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 19:50: [Direct endpoint certificates, positive preflight, and normalized meshes](DIRECT-ENDPOINT-AND-NORMALIZED-MESH.md)
 
 - 19:55: [Equivalent guards, mesh-free squares, and even-power FTC](EQUIVALENT-GUARDS-AND-EVEN-POWER-FTC.md)
+
+- 20:00: [Mesh-free quotient FTC and hidden midpoint roots](MESH-FREE-FTC-AND-HIDDEN-MIDPOINT-ROOTS.md)
