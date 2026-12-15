@@ -397,3 +397,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Exact adaptive feasibility, cut transforms, and one-pass certificates](EXACT-ADAPTIVE-FEASIBILITY-CUT-TRANSFORMS-AND-ONE-PASS-CERTIFICATES.md): optimal stopping for a prescribed policy, constructive absolute value and clipping, and single-run parity explanations. [Independent replay](EXACT-ADAPTIVE-FEASIBILITY-CUT-TRANSFORMS-AND-ONE-PASS-CERTIFICATES-REPLAY.txt).
 
 - [Full cut recovery, the absolute integral, and parity consequences](FULL-CUT-RECOVERY-ABSOLUTE-INTEGRAL-AND-PARITY-CONSEQUENCES.md): exact all-precision address criterion, constructively derived integral dominance, and executable consequence checking. [Independent replay](FULL-CUT-RECOVERY-ABSOLUTE-INTEGRAL-AND-PARITY-CONSEQUENCES-REPLAY.txt).
+
+- [Resumable adaptive reading, finite variation, and parity receipts](RESUMABLE-ADAPTIVE-READING-PARTITION-VARIATION-AND-PARITY-RECEIPTS.md): exact policy-state reuse, two-sided finite partition comparison, and proof composition without elimination. [Independent replay](RESUMABLE-ADAPTIVE-READING-PARTITION-VARIATION-AND-PARITY-RECEIPTS-REPLAY.txt).
