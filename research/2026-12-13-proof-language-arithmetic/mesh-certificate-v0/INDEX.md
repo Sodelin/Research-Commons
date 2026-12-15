@@ -407,3 +407,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Persistent mixed variation and exact information limits](PERSISTENT-MIX-AND-EXACT-INFORMATION-LIMITS.md): exact signed-mass defect, finite nonattainment criterion, adaptive omniscience boundary, and minimum consistent or inconsistent parity presentations. [Independent replay](PERSISTENT-MIX-AND-EXACT-INFORMATION-LIMITS-REPLAY.txt).
 
 - [Signed subwindows and minimal source explanations](SIGNED-SUBWINDOWS-AND-MINIMAL-SOURCE-EXPLANATIONS.md): exact local sign criterion, dyadic shell transfer, weaker adaptive decision prices, and sharp original-row contradiction support. [Independent replay](SIGNED-SUBWINDOWS-AND-MINIMAL-SOURCE-EXPLANATIONS-REPLAY.txt).
+
+- [An alternating integral and irreducible proofs](AN-ALTERNATING-INTEGRAL-AND-IRREDUCIBLE-PROOFS.md): actual finite nonattainment, exact constant areas, global adaptive matrix principle, and deletion-minimal parity circuits. [Independent replay](AN-ALTERNATING-INTEGRAL-AND-IRREDUCIBLE-PROOFS-REPLAY.txt).

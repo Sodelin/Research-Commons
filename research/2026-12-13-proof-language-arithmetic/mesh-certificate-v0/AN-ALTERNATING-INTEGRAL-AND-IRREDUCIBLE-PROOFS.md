@@ -1,0 +1,10 @@
+# An alternating integral and irreducible proofs
+
+Nolan Downard and Dot research continuation, 2026-12-15 04:15 UTC.
+
+- [SpikeDyadicStairs](SpikeDyadicStairs.lean) constructs a genuine integrable alternating field as the difference of two bounded monotone stair fields. Its legal readings lie inside open shells; it does not assign a value at the seams or at zero. [SpikeDyadicWave](SpikeDyadicWave.lean) verifies that on every represented interval from zero to a positive endpoint at most one, the absolute integral is the supremum of finite partition variation, but every individual finite partition is strictly below it.
+- [SpikeConstantSigns](SpikeConstantSigns.lean) derives strict integral signs from the sign of a common rational ordinate on rational windows. [SpikeConstantExact](SpikeConstantExact.lean) derives the full rational area as a cut identity; legal tags may be sparse, and equality of ordinate representations is semantic. Each result retains the explicit Ready hypothesis.
+- [SpikeMatrix](SpikeMatrix.lean), [SpikeRows](SpikeRows.lean), and [SpikeBallot](SpikeBallot.lean) price global cover-or-live: it is equivalent to the Boolean-matrix principle that either every row has a true entry or there are false entries in arbitrarily late columns. One fixed fair relay already gives necessity. These alternatives need not be exclusive, and this does not assert independence or equivalence to another principle.
+- [PowerCircuit](PowerCircuit.lean) characterizes a deletion-minimal irreducible contradiction by its unique all-selected mask. After any deletion the survivors allow an assignment, force the removed row's opposite, and require every survivor in its direct XOR proof. Deletion minimality is distinct from finding a globally shortest contradictory sublist.
+
+[Independent Lean replay](AN-ALTERNATING-INTEGRAL-AND-IRREDUCIBLE-PROOFS-REPLAY.txt). The alternating example is for the represented, partially defined relational field and the ordinary integral in this language, not a new full FTC.
