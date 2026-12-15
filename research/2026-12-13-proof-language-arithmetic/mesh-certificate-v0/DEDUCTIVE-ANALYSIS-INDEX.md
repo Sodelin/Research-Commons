@@ -160,3 +160,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 18:45: [Finite margin covers, hybrid primitive uniqueness, recursive absorption and normalized scaling](FINITE-GUARD-COVERS-AND-RECURSIVE-ABSORPTION.md)
 
 - 18:50: [Alias tag transport, coherent signs, stable Boolean rewrites and fold scaling](ALIAS-TAGS-SIGNED-GUARDS-AND-STABLE-FOLDS.md)
+
+- 18:55: [Exact cellwise retagging, automatic positive guards and symmetric absorption](CELLWISE-RETAGGING-AND-SYMMETRIC-ABSORPTION.md)
