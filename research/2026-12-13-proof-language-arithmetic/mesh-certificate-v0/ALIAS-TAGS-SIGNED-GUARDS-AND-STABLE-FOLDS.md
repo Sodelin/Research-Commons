@@ -1,0 +1,8 @@
+# Alias tags, coherent signed guards, and stable folds
+
+- `AliasTagPrimitiveBridge1850.lean`: independently represented but rationally equal tag values transport every finite sum up to exact rational recoding. Exact interval receipts carry along one-way retagging without any density assumption. Two checked quotient trees agree in all directed represented primitive increments when they supply a dense overlap up to this recoding; literal graph overlap is unnecessary. The two new probes are axiom-free.
+- `GuardConverse1850.lean`: assuming the checked connected scan and the supplied near-value control, signed separation is uniform across the entire window, with one orientation and the same margin scale. The proof merges neighboring cells through their shared seam, where opposite separated signs would contradict each other. It does not infer the guard from finitely sampled nonzero values or construct a compactness principle. The probe uses propext and Quot.sound.
+- `MasonRationalFoldFactor1850.lean`: scaling commutes with arbitrary finite rational polynomial GCD folds up to exact mutual divisibility. The analogous LCM property holds exactly when the list is nonempty or the multiplier divides the unit. The empty-list zero example is checked; no factorization or literal raw equality is claimed. Four probes use only propext.
+- `MasonAbsorptionStability1850.lean`: recursive absorption is syntactically idempotent and never increases DNF clause count, for all nested expressions. This quantifies over the full rewrite input class and does not claim optimal global normalization or a total runtime bound. Both new probes and the imported checker probe use only propext.
+
+Lean 4.19.0 independently replayed each file.
