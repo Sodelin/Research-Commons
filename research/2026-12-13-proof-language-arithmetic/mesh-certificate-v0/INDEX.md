@@ -355,3 +355,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Cell-rectangle criterion and batch budget](CELL-RECTANGLE-CRITERION-AND-BATCH-BUDGET.md): single-partition and ordered-cell tests for mixed-partition convergence, exact rate transport, and the cost of batched donor queries. [Independent replay](CELL-RECTANGLE-CRITERION-AND-BATCH-BUDGET-REPLAY.txt).
 
 - [Monotone readings and one budget](MONOTONE-READINGS-AND-ONE-BUDGET.md): bounded multivalued monotone integrability, one total budget for finite subinterval selections, and the exact promised donor-gap cost. [Independent replay](MONOTONE-READINGS-AND-ONE-BUDGET-REPLAY.txt).
+
+- [Endpoint stairs and primitive tests](ENDPOINT-STAIRS-AND-PRIMITIVE-TESTS.md): exact integral cuts from monotone endpoint sums, local primitive recovery, and derived query prices for arbitrary count promises. [Independent replay](ENDPOINT-STAIRS-AND-PRIMITIVE-TESTS-REPLAY.txt).
