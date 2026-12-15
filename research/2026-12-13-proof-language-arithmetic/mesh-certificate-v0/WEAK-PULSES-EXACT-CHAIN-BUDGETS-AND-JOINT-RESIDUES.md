@@ -1,0 +1,9 @@
+# Weak comparison signals, chain budgets, and joint residue reads
+
+Lean 4.19.0 checkpoint, 2026-12-15 02:45 UTC. Three independently compiled source modules; all 25 printed declarations report no axiom dependencies.
+
+- [Weak comparison signals](SpikePulse.lean): each ordered pair has two weakly sound channels; only one of them must eventually signal. Equality signals and silence in either particular channel are allowed. Querying a smaller interior pair turns any received weak comparison into a strict locator for the original pair, sufficient to construct an approximation tape. There is no per-threshold Boolean decision or time bound. The exact binary-step derivative cost is still computational LPO for the resulting class.
+- [Finite comparison chains](SpikeRoster.lean): every finite chain of graph-cover comparisons, including an empty chain, composes with the exact sum of separately tracked debits. One strict overall area margin suffices to buffer the chain and compare all later meshes. There is no selected map of intermediate readings. The least common rate is a property of the submitted positive rate requirements, not a lower bound on the actual rate of convergence.
+- [Joint residue reads](PowerJoint.lean): for any finite conjunction of shared-bit weighted residue comparisons, possibly using different positive moduli, the exact worst-case adaptive and fixed read cost is the size of the union of the individual disagreeing physical addresses. A single fixed scan caches each relevant bit once. The proof applies to independently selectable physical bits; the lower bound uses rejection after one flip from the all-off input. No claim about decoder runtime or an arbitrary Boolean combination.
+
+[Independent replay](WEAK-PULSES-EXACT-CHAIN-BUDGETS-AND-JOINT-RESIDUES-REPLAY.txt).

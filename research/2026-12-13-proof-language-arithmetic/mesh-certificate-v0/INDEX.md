@@ -377,3 +377,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Strict comparisons, weighted covers, and shared wiring](STRICT-COMPARISON-TAPES-WEIGHTED-COVERS-AND-SHARED-WIRING.md): executable tapes from verifiable comparisons, a common height bound derived from cover evidence, and exact shared-address divisibility cost. [Independent replay](STRICT-COMPARISON-TAPES-WEIGHTED-COVERS-AND-SHARED-WIRING-REPLAY.txt).
 
 - [Executable brackets, cover composition, and residue cost](EXECUTABLE-BRACKETS-COVER-COMPOSITION-AND-RESIDUE-READS.md): discover initial bounds, compose multivalued cover comparisons with separate additive budgets, and compute exact reads for comparing residues. [Independent replay](EXECUTABLE-BRACKETS-COVER-COMPOSITION-AND-RESIDUE-READS-REPLAY.txt).
+
+- [Weak signals, chain budgets, and joint residue reads](WEAK-PULSES-EXACT-CHAIN-BUDGETS-AND-JOINT-RESIDUES.md): recover strict comparisons from weak pulses, preserve exact budgets across finite chains, and compute the exact joint bit cost. [Independent replay](WEAK-PULSES-EXACT-CHAIN-BUDGETS-AND-JOINT-RESIDUES-REPLAY.txt).
