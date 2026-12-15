@@ -1,0 +1,9 @@
+# Hard address deadlines, variation, and certified parity bases
+
+Lean 4.19.0 checkpoint, 2026-12-15 03:55 UTC. Five independently compiled modules; all 34 printed declarations report no axiom dependencies.
+
+- [Challenge completions](SpikeChallenge.lean) and [finite deadlines](SpikeDeadline.lean): a universal adaptive policy, challenged at an address using an accepted compatible tied continuation, either visits the address or has sufficient observed evidence before the finite stopping bound. When two strictly apart represented points stay compatible with every observation on the original trajectory, every address must be visited. The executable first-hit search follows only the original trajectory; the challenge is used in its termination proof.
+- [Variation loss](SpikeVariationLoss.lean) and [sharpness](SpikeVariationSup.lean): the integral of the absolute-value image is the least upper bound of the absolute subinterval-integral sums over finite represented partitions. For every strict rational lower test on that integral, *every* sufficiently fine represented partition has a variation sum above the test. The proof keeps one finite common error budget while reusing actual tagged scores and does not make a global sign decision. No finite attainment, arbitrary-set supremum axiom, or measure-theoretic extension is claimed.
+- [Certified parity basis](PowerBasis.lean): for a feasible packed binary affine system, the greedy compiler retains independent original coefficient rows, spans all original equations and preserves every solution. Each dropped row is witnessed by a direct XOR receipt and each decision is independently checked. Inconsistent input yields an original-row contradiction mask. No rank formula or runtime claim.
+
+[Independent Lean replay](HARD-ADDRESS-DEADLINES-VARIATION-AND-CERTIFIED-PARITY-BASES-REPLAY.txt).
