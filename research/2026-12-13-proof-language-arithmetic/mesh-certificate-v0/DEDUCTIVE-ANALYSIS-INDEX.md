@@ -254,3 +254,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 22:40: [Executable low-degree root-panel producers](EXECUTABLE-LOW-DEGREE-ROOT-PANEL-PRODUCERS.md)
 
 - 22:45: [Exact quadratic root-panel compiler](EXACT-QUADRATIC-ROOT-PANEL-COMPILER.md)
+
+- 22:50: [Exact root counts on certified cubic wings](EXACT-ROOT-COUNTS-ON-CERTIFIED-CUBIC-WINGS.md)
