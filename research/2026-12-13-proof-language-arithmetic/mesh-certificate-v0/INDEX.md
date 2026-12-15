@@ -409,3 +409,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Signed subwindows and minimal source explanations](SIGNED-SUBWINDOWS-AND-MINIMAL-SOURCE-EXPLANATIONS.md): exact local sign criterion, dyadic shell transfer, weaker adaptive decision prices, and sharp original-row contradiction support. [Independent replay](SIGNED-SUBWINDOWS-AND-MINIMAL-SOURCE-EXPLANATIONS-REPLAY.txt).
 
 - [An alternating integral and irreducible proofs](AN-ALTERNATING-INTEGRAL-AND-IRREDUCIBLE-PROOFS.md): actual finite nonattainment, exact constant areas, global adaptive matrix principle, and deletion-minimal parity circuits. [Independent replay](AN-ALTERNATING-INTEGRAL-AND-IRREDUCIBLE-PROOFS-REPLAY.txt).
+
+- [Exact wave readings and global decision limits](EXACT-WAVE-READINGS-AND-GLOBAL-DECISION-FLOOR.md): exact finite shell blocks, normalized absolute mass, two-color equivalence, and shortest XOR refutations. [Independent replay](EXACT-WAVE-READINGS-AND-GLOBAL-DECISION-FLOOR-REPLAY.txt).
