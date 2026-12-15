@@ -232,3 +232,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 21:45: [Named separation and completed quotient FTC](NAMED-SEPARATION-AND-COMPLETED-FTC.md)
 
 - 21:50: [Pointwise apartness, explicit compactness, and Pell zero](POINTWISE-APARTNESS-COMPACTNESS-AND-PELL-ZERO.md)
+
+- 21:55: [Dyadic compactness and the classical decision boundary](DYADIC-COMPACTNESS-AND-CLASSICAL-BOUNDARY.md)
