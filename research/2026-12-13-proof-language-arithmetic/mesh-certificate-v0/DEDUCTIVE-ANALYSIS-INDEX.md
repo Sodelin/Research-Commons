@@ -68,6 +68,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:30: [Certified splits and piecewise calibration](CERTIFIED-SPLITS-AND-PIECEWISE-CALIBRATION.md)
 
+- 12:35: [Certified integer-split Mason inequality and cofinal tilings](CERTIFIED-INTEGER-SPLIT-MASON-AND-COFINAL-TILINGS.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
