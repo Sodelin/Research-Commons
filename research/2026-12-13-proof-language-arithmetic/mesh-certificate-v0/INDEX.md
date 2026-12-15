@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 05:25 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 05:30 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -437,3 +437,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Nonvacuous slopes and incremental conflicts](NONVACUOUS-SLOPES-AND-INCREMENTAL-CONFLICTS.md): exact domain of the derivative test, sharp clip and extension threshold, and one-store live contradiction detection. [Independent replay](NONVACUOUS-SLOPES-AND-INCREMENTAL-CONFLICTS-REPLAY.txt).
 
 - [Cofinal derivative transfer and local replay](COFINAL-DERIVATIVE-TRANSFER-AND-LOCAL-REPLAY.md): shared-span slope transfer, anchored uniqueness, sharp actual crop threshold, and a stitchable live audit. [Independent replay](COFINAL-DERIVATIVE-TRANSFER-AND-LOCAL-REPLAY-REPLAY.txt).
+
+- [Common readouts, finite reverse recovery, and cache-free certificates](COMMON-READOUTS-AND-FINITE-RECOVERY.md): shared integral and derivative reads, explicit finite reverse-calculus covers, unique threshold cuts, and independent lower proof certificates. [Independent replay](COMMON-READOUTS-AND-FINITE-RECOVERY-REPLAY.txt).
