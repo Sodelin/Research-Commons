@@ -1,0 +1,9 @@
+# Exact adaptive feasibility, cut transforms, and one-pass certificates
+
+Lean 4.19.0 checkpoint, 2026-12-15 03:35 UTC. Three independently compiled modules; all 42 printed declarations report no axiom dependencies.
+
+- [Adaptive feasibility](SpikePolicy.lean): a deterministic address policy admits a total correct stopping implementation at strict error radius 1/k exactly when every accepted input eventually yields both queried extrema with gap below 2/k. The executable wrapper keeps running extrema, follows the prescribed addresses until it answers, and stops no later than any other correct implementation following that policy. The policy's own stop field is not used to prescribe when the wrapper must stop. No runtime or query bound uniform across inputs.
+- [Cut lattice transforms](SpikeLattice.lean): on arbitrary completed ordinates, construct maximum directly from lower and upper tests, and minimum by reflection. Absolute value is a maximum with sign reversal. Maximum and minimum preserve the common Lipschitz factor, hence absolute value and ordered clamping have factor one. The corresponding image graphs, which can include equivalent recodings, preserve ordinary integrability without choosing a representation or deciding the sign of a completed ordinate.
+- [One-pass parity certificates](PowerOnce.lean): a single augmented packed elimination run returns either a satisfying row or an independently verifiable mask of original equations proving contradiction. The earlier solver is only used in erased correctness arguments. Each current matrix has m(n+1) logical entries with m² additional provenance entries, exclusive of pivots, recursion stack and other memory; no peak-memory or timing claim.
+
+[Independent Lean replay](EXACT-ADAPTIVE-FEASIBILITY-CUT-TRANSFORMS-AND-ONE-PASS-CERTIFICATES-REPLAY.txt).

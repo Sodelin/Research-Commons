@@ -393,3 +393,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Indexed lower bounds, signed oscillation, and packed solver](INDEXED-LOWER-BOUNDS-SIGNED-OSCILLATION-AND-PACKED-SOLVER.md): arbitrary-address transcript bounds, exact signed integrability via finite packings, and full Boolean-row parity elimination. [Independent replay](INDEXED-LOWER-BOUNDS-SIGNED-OSCILLATION-AND-PACKED-SOLVER-REPLAY.txt).
 
 - [Address coverage, Lipschitz transport, and XOR certificates](ADDRESS-COVERAGE-LIPSCHITZ-TRANSPORT-AND-XOR-CERTIFICATES.md): exact fixed-address criterion and adaptive obstruction, sampler-free signed transport, and complete independent inconsistency certificates. [Replay](ADDRESS-COVERAGE-LIPSCHITZ-TRANSPORT-AND-XOR-CERTIFICATES-REPLAY.txt).
+
+- [Exact adaptive feasibility, cut transforms, and one-pass certificates](EXACT-ADAPTIVE-FEASIBILITY-CUT-TRANSFORMS-AND-ONE-PASS-CERTIFICATES.md): optimal stopping for a prescribed policy, constructive absolute value and clipping, and single-run parity explanations. [Independent replay](EXACT-ADAPTIVE-FEASIBILITY-CUT-TRANSFORMS-AND-ONE-PASS-CERTIFICATES-REPLAY.txt).
