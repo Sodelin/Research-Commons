@@ -274,3 +274,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 23:35: [Local rational extension and no finite pole limit](LOCAL-RATIONAL-EXTENSION-AND-NO-FINITE-POLE-LIMIT.md)
 
 - 23:40: [Exact singularity classification at known polynomial roots](EXACT-SINGULARITY-CLASSIFICATION-AT-KNOWN-ROOTS.md)
+
+- 23:45: [Exact pole and removable-hole catalogs](EXACT-POLE-AND-HOLE-CATALOGS.md)
