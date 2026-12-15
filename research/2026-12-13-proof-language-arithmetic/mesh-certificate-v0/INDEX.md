@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 06:40 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 06:45 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -467,3 +467,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Both directions of the FTC from compatible secants](FUNDAMENTAL-THEOREM-FROM-SECANTS.md): exact represented endpoint recovery and interior differentiation with no additional bound or continuity input.
 
 - [Canonical secants and a piecewise quadratic test](CANONICAL-SECANTS-AND-PIECEWISE-TEST.md): rational endpoint reconstruction, near/separated modulus split, exact truncated square, and two finite selector improvements.
+
+- [The fundamental theorem for a piecewise quadratic across zero](TRUNCATED-SQUARE-FUNDAMENTAL-THEOREM.md): unconditional piecewise instance, reusable local admission criterion, ladder saturation and exact compressed pricing.
