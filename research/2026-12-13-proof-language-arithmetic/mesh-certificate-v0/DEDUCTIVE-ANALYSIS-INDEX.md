@@ -28,6 +28,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:50: [Equivalent local names, the failed common clock, and exact cost tables](ANCHORS-DIAGONALS-AND-COST-TABLES.md)
 
+- 10:55: [Represented seam additivity, moving correction receipts, and optimal tree reconstruction](REPRESENTED-SEAM-COMPOSITION-AND-QUERY-REBUILD.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
