@@ -357,3 +357,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Monotone readings and one budget](MONOTONE-READINGS-AND-ONE-BUDGET.md): bounded multivalued monotone integrability, one total budget for finite subinterval selections, and the exact promised donor-gap cost. [Independent replay](MONOTONE-READINGS-AND-ONE-BUDGET-REPLAY.txt).
 
 - [Endpoint stairs and primitive tests](ENDPOINT-STAIRS-AND-PRIMITIVE-TESTS.md): exact integral cuts from monotone endpoint sums, local primitive recovery, and derived query prices for arbitrary count promises. [Independent replay](ENDPOINT-STAIRS-AND-PRIMITIVE-TESTS-REPLAY.txt).
+
+- [Derivative from dense readings and local witnesses](DERIVATIVE-FROM-DENSE-READINGS-AND-LOCAL-WITNESSES.md): strict derivative determined by a dense subgraph, converse primitive tests with actual tags, and a decisive positional promise. [Independent replay](DERIVATIVE-FROM-DENSE-READINGS-AND-LOCAL-WITNESSES-REPLAY.txt).
