@@ -361,3 +361,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Derivative from dense readings and local witnesses](DERIVATIVE-FROM-DENSE-READINGS-AND-LOCAL-WITNESSES.md): strict derivative determined by a dense subgraph, converse primitive tests with actual tags, and a decisive positional promise. [Independent replay](DERIVATIVE-FROM-DENSE-READINGS-AND-LOCAL-WITNESSES-REPLAY.txt).
 
 - [Two-sided samples and primitive recovery](TWO-SIDED-SAMPLES-AND-PRIMITIVE-RECOVERY.md): strict derivative criterion for monotone readings, one good legal tag per cell for primitive recovery, and exact finite positional-query depth. [Independent replay](TWO-SIDED-SAMPLES-AND-PRIMITIVE-RECOVERY-REPLAY.txt).
+
+- [Anchored slopes and derived integrability](ANCHORED-SLOPES-AND-DERIVED-INTEGRABILITY.md): ordinary one-fixed-endpoint monotone differentiation, derivation of Ready under uniform secant control, and exact fixed-coordinate separation. [Independent replay](ANCHORED-SLOPES-AND-DERIVED-INTEGRABILITY-REPLAY.txt).
