@@ -365,3 +365,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Anchored slopes and derived integrability](ANCHORED-SLOPES-AND-DERIVED-INTEGRABILITY.md): ordinary one-fixed-endpoint monotone differentiation, derivation of Ready under uniform secant control, and exact fixed-coordinate separation. [Independent replay](ANCHORED-SLOPES-AND-DERIVED-INTEGRABILITY-REPLAY.txt).
 
 - [One-sided cuts and local covers](ONE-SIDED-CUTS-AND-LOCAL-COVERS.md): monotone jump tests, finite-cover primitive recovery, and an exact exponential adaptive-query separation. [Independent replay](ONE-SIDED-CUTS-AND-LOCAL-COVERS-REPLAY.txt).
+
+- [One-sided derivatives and fading exceptions](ONE-SIDED-DERIVATIVES-AND-FADING-EXCEPTIONS.md): separate monotone side limits, finite or fading exceptional-site recovery, and sharp adaptive-to-fixed query separation. [Independent replay](ONE-SIDED-DERIVATIVES-AND-FADING-EXCEPTIONS-REPLAY.txt).
