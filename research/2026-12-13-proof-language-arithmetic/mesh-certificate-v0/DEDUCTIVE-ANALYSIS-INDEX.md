@@ -14,6 +14,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 10:15: [Cofinal contour comparisons, earliest seam failures, and optimal total bounded cutoff cost](COFINAL-CONTOUR-AND-EARLIEST-SEAM.md)
 
+- 10:20: [Contour comparison without a supplied potential, signed seam diagnosis, and global uniform query optimality](RELATIONAL-CONTOUR-AND-GLOBAL-QUERY-OPTIMUM.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
