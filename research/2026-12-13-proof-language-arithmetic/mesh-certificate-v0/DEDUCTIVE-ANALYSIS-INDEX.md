@@ -194,3 +194,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 20:10: [Adaptive quadratic Bernstein checks and ordinary quotient FTC](ADAPTIVE-QUADRATIC-BERNSTEIN-FTC.md)
 
 - 20:15: [Arbitrary rational windows, signed bounds, and equal endpoints](RATIONAL-WINDOW-AND-SIGNED-DENOMINATOR-CHECKS.md)
+
+- 20:20: [Negative quadratic denominators and point FTC](NEGATIVE-QUADRATIC-AND-POINT-FTC.md)
