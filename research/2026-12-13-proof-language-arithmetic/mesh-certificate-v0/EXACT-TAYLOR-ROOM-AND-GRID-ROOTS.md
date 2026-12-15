@@ -1,0 +1,8 @@
+# Exact Taylor remainders, room for offsets, and grid root outcomes
+
+- `SignedHornerTaylor1925.lean` gives the actual first-order Taylor expansion for arbitrary signed Horner polynomials and a computed quadratic error bound. It specializes to two equal-sized rational offsets, with the same linear term in opposite directions, without requiring equal denominator stocks. All three probes are axiom-free.
+- `QuantitativeEndpointRoom1925.lean` derives room for those offsets from certified endpoint magnitudes, a sufficiently small value at the candidate center, and the local modulus. Endpoint signs need not agree or differ. `EndpointOffsetNoQuot1925.lean` eliminates Quot.sound from the strict offset and program bridges via explicit doubled inequalities.
+- `MasonSupportZero1925.lean` verifies that the checked squarefree support and original denominator vanish at exactly the same rational inputs, with literal rational stock witnesses, and that uniform reciprocal margins transfer at explicit scales. `MasonRootFiber1925.lean` verifies invariance across input aliases and alternative checked multiplicity bases, without claiming sign agreement after squaring.
+- `GridRootOutcome1925.lean` turns a certified generated-grid leaf event into an exact rational zero or an evaluator cut agreeing with zero. Both orientations are handled directly; descending cells use the reflected evaluator internally and certify the original evaluator at the cut.
+
+Lean 4.19.0 independently checked all six files. A single finite root-or-guard decision still needs an integrated proof that the derived numerical thresholds trigger a guard or a sign event. The rational zero-transfer theorem does not by itself identify the original denominator's value at an arbitrary irrational cut.

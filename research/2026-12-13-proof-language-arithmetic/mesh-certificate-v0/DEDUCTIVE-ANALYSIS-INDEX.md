@@ -172,3 +172,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 19:15: [Signed mesh detection, bracket-root interface and rational packet guard compilation](SIGNED-GRID-DETECTION-AND-ROOT-BRACKETS.md)
 
 - 19:20: [Explicit bisection, rational Bézout evaluation, and the actual support scan bridge](EXPLICIT-BISECTION-AND-SUPPORT-SCAN.md)
+
+- 19:25: [Exact Horner Taylor bounds, offset room, and generated-grid root outcomes](EXACT-TAYLOR-ROOM-AND-GRID-ROOTS.md)
