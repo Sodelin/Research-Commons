@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 05:50 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 05:55 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -447,3 +447,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Polynomial recovery and finite envelopes](POLYNOMIAL-RECOVERY-AND-FINITE-ENVELOPES.md): arbitrary rational quadratic recovery, exact all-budget crop switch, and the minimum universal probe roster. [Independent replay](POLYNOMIAL-RECOVERY-AND-FINITE-ENVELOPES-REPLAY.txt).
 
 - [Cubic recovery, exact optimizer lists, and effective width](CUBIC-RECOVERY-AND-EFFECTIVE-WIDTH.md): monomial finite-cover recovery, exact rational cubic secants, exhaustive switch optimizer lists, and panel-dependent probe compression. [Independent replay](CUBIC-RECOVERY-AND-EFFECTIVE-WIDTH-REPLAY.txt).
+
+- [General cubic recovery and panel rank](GENERAL-CUBIC-RECOVERY-AND-PANEL-RANK.md): actual cubic finite atlases, verified all-degree Horner secants, exact switch margin, and independent-panel probe rank. [Independent replay](GENERAL-CUBIC-RECOVERY-AND-PANEL-RANK-REPLAY.txt).
