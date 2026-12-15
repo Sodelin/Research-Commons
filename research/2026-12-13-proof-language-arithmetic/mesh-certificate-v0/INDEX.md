@@ -351,3 +351,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Retagging and single-pass limits](RETAGGING-AND-SINGLE-PASS-LIMITS.md): a sharp mixed-partition criterion, one-pass coordinate ingestion, and the exact lower bound for singleton donor queries. [Independent replay](RETAGGING-AND-SINGLE-PASS-LIMITS-REPLAY.txt).
 
 - [Cross-partition converse and exact work](CROSS-PARTITION-CONVERSE-AND-EXACT-WORK.md): the independent-tag integral exists iff both marginals do, with shorter bank accounting and an exact partial-query bound. [Independent replay](CROSS-PARTITION-CONVERSE-AND-EXACT-WORK-REPLAY.txt).
+
+- [Cell-rectangle criterion and batch budget](CELL-RECTANGLE-CRITERION-AND-BATCH-BUDGET.md): single-partition and ordered-cell tests for mixed-partition convergence, exact rate transport, and the cost of batched donor queries. [Independent replay](CELL-RECTANGLE-CRITERION-AND-BATCH-BUDGET-REPLAY.txt).
