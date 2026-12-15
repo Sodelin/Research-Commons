@@ -12,6 +12,8 @@ The documents below link to precise declarations and hypotheses in this director
 - 10:05: [Checked complex-field paths; prefix test for individual jumps](CONTOUR-AGREEMENT-AND-SEAM-DETECTION.md)
 - 10:10: [Generic independently certified planar readings; executable checks](POLYGON-RECEIPT-COMPARISON-AND-EXECUTABLE-SEAMS.md)
 
+- 10:15: [Cofinal contour comparisons, earliest seam failures, and optimal total bounded cutoff cost](COFINAL-CONTOUR-AND-EARLIEST-SEAM.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
