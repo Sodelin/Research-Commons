@@ -276,3 +276,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 23:40: [Exact singularity classification at known polynomial roots](EXACT-SINGULARITY-CLASSIFICATION-AT-KNOWN-ROOTS.md)
 
 - 23:45: [Exact pole and removable-hole catalogs](EXACT-POLE-AND-HOLE-CATALOGS.md)
+
+- 23:50: [Intrinsic algebraic pole orders after cancellation](INTRINSIC-POLE-ORDERS-AFTER-CANCELLATION.md)
