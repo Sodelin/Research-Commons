@@ -78,6 +78,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 12:55: [Certified nonlinear radical and monotone sweep checker](CERTIFIED-NONLINEAR-RADICAL-AND-LINEAR-SWEEP-CHECKER.md)
 
+- 13:00: [Checked nonlinear Mason and exact first overlap](CHECKED-NONLINEAR-MASON-AND-EXACT-FIRST-OVERLAP.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.

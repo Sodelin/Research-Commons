@@ -1,0 +1,8 @@
+# Checked nonlinear Mason certificates and exact first overlap
+
+- [MasonCompletedProduct1300.lean](MasonCompletedProduct1300.lean) derives the previously supplied radical accounting equation from one complete coefficient identity for A·B·C and the actual grouped factor product, up to a nonzero scalar. [MasonCertificateCheck1300.lean](MasonCertificateCheck1300.lean) makes the addition and product identities executable, treating trailing zero padding as irrelevant. [MasonNonlinearFixture1300.lean](MasonNonlinearFixture1300.lean) checks an actual nonlinear example: (X²−1)²+4X²=(X²+1)², with degree 4 and certified radical degree 5. Exact factor-owner data, degree and stock Bézout certificates are still inputs, not inferred from arbitrary polynomials.
+- [MasonCrossStockProducts.lean](MasonCrossStockProducts.lean) constructively combines finite cross-factor Bézout matrices into whole-product witnesses, and derives all cross lines for distinct rational linear powers. [MasonClearedSourceBezout1300.lean](MasonClearedSourceBezout1300.lean) transports a certificate from cleared products back to the represented source.
+- [SignedTagComparison.lean](SignedTagComparison.lean) establishes precise one-sided integral order from same-tag ordinate domination, first for genuine finite meshes and then for represented intervals. Both ambient integrals are assumed; no reverse matching or selector is required.
+- [LedgerSweepFirst.lean](LedgerSweepFirst.lean) verifies the sweep emits overlaps in strictly increasing rank and preserves the same first genuine bad pair as the former nested search, not just the same accepted/rejected Boolean.
+
+Lean 4.19.0 independently replayed seven files: 18 named probes, none with axiom dependencies.
