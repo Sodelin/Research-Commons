@@ -46,6 +46,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:35: [Approximate endpoint receipts, normalized partitions and exact secants](APPROXIMATE-ENDPOINTS-AND-EXACT-SECANTS.md)
 
+- 11:40: [First Wronskian disagreements, ordinary integer derivatives, and the endpoint-spoke obstruction](LOCAL-WRONSKIANS-AND-SPOKE-OBSTRUCTION.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
