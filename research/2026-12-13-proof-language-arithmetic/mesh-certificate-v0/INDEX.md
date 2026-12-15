@@ -345,3 +345,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Oscillation limits and exact access](OSCILLATION-LIMITS-AND-EXACT-ACCESS.md): canonical local limit without a selected sampler, exact sum criterion, balanced addressing, and cross-width threshold reuse. [Lean replay receipt](OSCILLATION-LIMITS-AND-EXACT-ACCESS-RECEIPT.md).
 
 - [Shared limits and frozen coordinate inputs](COMMON-LIMITS-AND-FROZEN-COORDINATES.md): certified common sites and a reusable tape read, with [independent replay](COMMON-LIMITS-AND-FROZEN-COORDINATES-REPLAY.txt).
+
+- [Independent tags and exact early exit](INDEPENDENT-TAGS-AND-EXACT-EARLY-EXIT.md): same cells without common sample tags, sentinel-based coordinate ingestion, and reduced dominance comparisons. [Independent replay](INDEPENDENT-TAGS-AND-EXACT-EARLY-EXIT-REPLAY.txt).
