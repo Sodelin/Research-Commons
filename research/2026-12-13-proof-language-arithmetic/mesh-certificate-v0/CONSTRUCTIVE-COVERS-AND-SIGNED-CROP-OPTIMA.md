@@ -1,0 +1,12 @@
+# Constructive finite covers and signed crop optima
+
+This checkpoint applies the [finite reverse-recovery interface](COMMON-READOUTS-AND-FINITE-RECOVERY.md) to actual readouts.
+
+- [FiniteUniformCover.lean](FiniteUniformCover.lean) proves that every ordered rational window admits a finite uniform gauge-ball cover at any positive precision index. The proof uses bounded rational subdivisions and finite concatenation. It does not invoke bar induction, the general Locate rule, or a real center selector. The current interface is a Lean proposition asserting existence, not a compiled cover-producing program.
+- [AffineTiltFTC.lean](AffineTiltFTC.lean) supplies the atlas, comparison tests, primitive data, endpoint convergence, and oscillation conditions for arbitrary rational affine readouts and constant rational derivative, including signed slopes and zero-width ordered rational intervals. It derives the ordinary reverse recovery rather than taking an atlas as input. Constructing such an atlas for arbitrary differentiable primitives remains open.
+- [SpikeSignedCrop.lean](SpikeSignedCrop.lean) and [SpikeCropPrice.lean](SpikeCropPrice.lean) prove that every represented crop endpoint from three-fifths through one has the same unique optimal cut positions at each finite budget, quantified over arbitrary represented divisions. At three-fifths the signed total can be zero. Changing the outer endpoint shifts the baseline score according to the affine law; the gain from adding each next dyadic cut is exactly unchanged.
+- [PowerDualCircuit.lean](PowerDualCircuit.lean) proves tight independent lower certificates for circuits considered as their own binary row systems: a minimal inconsistent system is inconsistent and admits a full-length disjoint test family, and conversely. It is a propositional existence theorem, not an executable dual-witness extractor or a claim for every larger system containing a circuit.
+
+- [PowerDualGap.lean](PowerDualGap.lean) gives an exact, kernel-checked obstruction to extending circuit tightness to arbitrary ambient rows. The first failing prefix in the example needs three row occurrences for a contradiction, yet at most two disjoint tests exist. Two are achieved; this lower-bound method is not complete for arbitrary prefixes.
+
+[Independent replay](CONSTRUCTIVE-COVERS-AND-SIGNED-CROP-OPTIMA-REPLAY.txt) records exact source hashes, compiler and verification output. The old, unrelated `PowerTight.lean` remains unchanged.
