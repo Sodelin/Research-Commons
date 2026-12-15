@@ -373,3 +373,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Closed bands, exact side costs, and query deficit](CLOSED-BANDS-EXACT-SIDE-COST-AND-QUERY-DEFICIT.md): derived buffers, strict non-fading example, computational derivative equivalence, and exact near-saturation accounting. [Independent replay](CLOSED-BANDS-EXACT-SIDE-COST-AND-QUERY-DEFICIT-REPLAY.txt).
 
 - [Cofinal feeds, clustered exceptions, and exact divisibility reads](COFINAL-READS-CHEAP-COVERS-AND-EXACT-DIVISIBILITY.md): derive regular approximants without a schedule, transfer cheap closed covers to clustered block unions, and compute the exact bit-query optimum for divisibility. [Independent replay](COFINAL-READS-CHEAP-COVERS-AND-EXACT-DIVISIBILITY-REPLAY.txt).
+
+- [Strict comparisons, weighted covers, and shared wiring](STRICT-COMPARISON-TAPES-WEIGHTED-COVERS-AND-SHARED-WIRING.md): executable tapes from verifiable comparisons, a common height bound derived from cover evidence, and exact shared-address divisibility cost. [Independent replay](STRICT-COMPARISON-TAPES-WEIGHTED-COVERS-AND-SHARED-WIRING-REPLAY.txt).
