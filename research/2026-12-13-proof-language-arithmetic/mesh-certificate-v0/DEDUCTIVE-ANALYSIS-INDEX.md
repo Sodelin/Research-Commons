@@ -168,3 +168,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 19:05: [Stocked Bézout identities, local sign brackets, and squarefree verifier equivalence](STOCKED-BEZOUT-AND-SQUAREFREE-VERIFIERS.md)
 
 - 19:10: [Arbitrary rational evaluation, finite fixed-scale guard checks, and the completed even root](RATIONAL-EVALUATION-AND-FIXED-SCALE-SCAN.md)
+
+- 19:15: [Signed mesh detection, bracket-root interface and rational packet guard compilation](SIGNED-GRID-DETECTION-AND-ROOT-BRACKETS.md)

@@ -1,0 +1,8 @@
+# Signed-grid detection and root brackets
+
+- `MasonGuardPacket1915.lean`: at every rational input the checked stock support quotient supplies the actual evaluated power identity. The original denominator row is converted into its normalized Horner coefficient packet, which the interval verifier consumes directly. It still needs a uniform margin for the support and a bound for the quotient; no extra factor identity is assumed.
+- `GeneratedGridSigns1915.lean`: every point in a typed rational window is close to a generated left-endpoint sample, even at the last endpoint. Two off-grid signs separated by a certified reserve transfer to two genuine opposite signs in the generated grid. This is a positive detection statement, not an inference of a root from a failed magnitude check.
+- `BracketRootInterface1915.lean`: a supplied nested rational interval packet with arbitrarily small width and weak opposite endpoint signs yields a supplied Cauchy name. With the stated uniform continuity the resulting evaluation agrees with zero at its cut. This does not yet generate the entire narrowing packet from one sign bracket.
+- `GuardScaleThreshold1915.lean`: a whole-window guard forces every grid to accept at all larger scales; a rejection at a larger scale refutes any smaller positive margin scale. For any Horner polynomial, existence of a successful generated-grid scale is equivalent to existence of a checked reciprocal. This gives the accepting side of a search, not termination on the rejected side.
+
+Independently replayed with Lean 4.19.0. These components separate exact algebraic transfer, quantitative sign detection, explicit shrinking data, and the unresolved construction of a full root-or-margin decision procedure.
