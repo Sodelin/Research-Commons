@@ -38,6 +38,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:15: [Terminal repair for dense prefixes, unique divisor ownership, and finite congruence inventories](TAIL-REPAIR-AND-FINITE-RESIDUE-INVENTORIES.md)
 
+- 11:20: [Exact endpoint-neighborhood criterion, native pad support, and constructive ownership certificates](TERMINAL-BOUNDEDNESS-AND-CERTIFIED-OWNERSHIP.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
