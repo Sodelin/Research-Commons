@@ -1,0 +1,9 @@
+# Certified nonlinear radical and monotone sweep checker
+
+- [MasonStockWronskianLive1255.lean](MasonStockWronskianLive1255.lean) derives a nonzero Wronskian from a nonconstant left polynomial and the supplied scalar Bézout identity of the source pair. A zero Wronskian would make the source divide a nonzero scalar times its derivative, contradicting the checked degree drop.
+- [MasonCertifiedRadical1255.lean](MasonCertifiedRadical1255.lean) and [MasonActualInventory1255.lean](MasonActualInventory1255.lean) verify all three degree bounds for a finite nonlinear factor inventory. Exact ownership at any of A, B, C, finite stock Bézout lines in the factor tree, factor degrees, and exhaustion accounting are given; the local powers, packed Wronskian divisor and nonzero witness are derived. This does not find factors or prove an arbitrary supplied inventory is complete.
+- [MasonRationalLinearBezout.lean](MasonRationalLinearBezout.lean) computes the Bézout stock from the determinant of two distinct rational linear factors. A finite product combinator lifts this to their arbitrary nonnegative powers.
+- [PracticalTagRate.lean](PracticalTagRate.lean) derives the represented width rate from a much more local condition: each actual ordinate of one graph may be matched at the same physical tag with an ordinate of the other graph differing by at most the stated height rate. Existing individual integrability is assumed.
+- [LedgerOverlapSweepClean.lean](LedgerOverlapSweepClean.lean) is the axiom-free enumeration kernel. [LedgerSweepCompatibility.lean](LedgerSweepCompatibility.lean) uses it to check actual pointwise compatibility and find a real mismatch, agreeing with the nested checker without testing all cross pairs. The bound is on sweep steps and visited intersections, not measured bit complexity.
+
+Lean 4.19.0 independently replayed seven files: 26 named probes with no axiom dependencies.
