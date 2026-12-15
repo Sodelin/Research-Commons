@@ -371,3 +371,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Side witnesses, geometric exceptions, and exact saturation](SIDE-WITNESS-COST-AND-GEOMETRIC-EXCEPTIONS.md): exact logical cost for step derivatives, small-cover recovery without fading amplitudes, and necessary structure at the adaptive-query cap. [Independent replay](SIDE-WITNESS-COST-AND-GEOMETRIC-EXCEPTIONS-REPLAY.txt).
 
 - [Closed bands, exact side costs, and query deficit](CLOSED-BANDS-EXACT-SIDE-COST-AND-QUERY-DEFICIT.md): derived buffers, strict non-fading example, computational derivative equivalence, and exact near-saturation accounting. [Independent replay](CLOSED-BANDS-EXACT-SIDE-COST-AND-QUERY-DEFICIT-REPLAY.txt).
+
+- [Cofinal feeds, clustered exceptions, and exact divisibility reads](COFINAL-READS-CHEAP-COVERS-AND-EXACT-DIVISIBILITY.md): derive regular approximants without a schedule, transfer cheap closed covers to clustered block unions, and compute the exact bit-query optimum for divisibility. [Independent replay](COFINAL-READS-CHEAP-COVERS-AND-EXACT-DIVISIBILITY-REPLAY.txt).

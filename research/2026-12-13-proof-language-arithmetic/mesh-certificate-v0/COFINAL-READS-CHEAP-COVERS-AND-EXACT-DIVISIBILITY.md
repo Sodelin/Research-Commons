@@ -1,0 +1,9 @@
+# Cofinal reads, cheap covers, and exact divisibility
+
+Lean 4.19.0 checkpoint, 2026-12-15 02:30 UTC. Four source modules independently replayed, with 34 printed declarations that report no axiom dependencies.
+
+- [Cofinal feeds](SpikeFeed.lean): verified rational approximants may arrive out of order, with no supplied convergence schedule. Executable search constructs a regular approximation tape from a feed whose computable precision labels are unbounded. The binary-step left-derivative criterion is still equivalent to computational LPO in this class. The labels and error witnesses are present; the proof does not extract a feed from an arbitrary existence statement.
+- [Cheap sets](SpikeDust.lean) and [reverse recovery](SpikeDustFTC.lean): singleton and finite unions admit arbitrarily cheap closed covers at a common positive height cap. Indexed unions inherit this when, at every requested accuracy, a finite set of early blocks absorbs all exceptions to one short tail interval. This covers sequences and two levels of clustering with actual neighborhood receipts. With shared local primitive secant certificates and rich tags, the condition gives ordinary integrability and exact endpoint change on positive subintervals. Arbitrary countable unions without the tail condition are not claimed.
+- [Exact divisibility queries](PowerModular.lean): for any finite list of nonnegative weights with independently selectable bits, the exact worst-case reads for testing divisibility of the selected total are the number of weights that are not themselves divisible by the divisor. The all-zero path must read each such bit since its single flip changes the answer. A fixed order achieves the lower bound, so adaptation adds no saving in this model. Divisor zero is interpreted by the ordinary existential divisibility relation; no machine runtime claim is made.
+
+[Independent replay](COFINAL-READS-CHEAP-COVERS-AND-EXACT-DIVISIBILITY-REPLAY.txt).
