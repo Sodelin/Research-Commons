@@ -100,3 +100,30 @@ def compute (p : List Int) : Option (Basis p) :=
 #print axioms basis
 #print axioms compute
 end CoefficientPole.MasonRawMultiplicityBasis
+
+namespace CoefficientPole.MasonRawMultiplicityBasis
+open MasonActualLayers (Witness fromTrace)
+open StockDerivativeStrip (Trace orderedProduct)
+open StockSquarefree (Squarefree)
+open ListDegree (coefficients)
+open IntegerRowArithmetic (scale)
+
+/-- The structural row projection lets downstream proofs compare computed
+basis rows without unfolding the private arithmetic packaging. -/
+def factorRows {p : List Int} {rs : List (List Int)} (W : Witness p rs) : List (List Int) :=
+  match W with
+  | .empty => []
+  | .head _ C => factors C
+
+private theorem build_rows {p : List Int} {rows : List (List Int)} (W : Witness p rows)
+    {a b : Int} (al : a≠0) (bl : b≠0) (S : ∀ q,q∈rows → Squarefree q)
+    (H : ∀ k,coefficients (scale a p) k=coefficients (scale b (orderedProduct rows)) k) :
+    (build W al bl S H).rows = factorRows W := by
+  cases W <;> rfl
+
+theorem basis_rows {p z : List Int} {n h : Nat} (T : Trace p n z h) :
+    (basis T).rows=factorRows (fromTrace T) :=
+  build_rows _ _ _ _ _
+
+#print axioms basis_rows
+end CoefficientPole.MasonRawMultiplicityBasis
