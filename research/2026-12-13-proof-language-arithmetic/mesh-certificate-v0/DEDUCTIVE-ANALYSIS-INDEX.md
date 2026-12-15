@@ -48,6 +48,8 @@ The documents below link to precise declarations and hypotheses in this director
 
 - 11:40: [First Wronskian disagreements, ordinary integer derivatives, and the endpoint-spoke obstruction](LOCAL-WRONSKIANS-AND-SPOKE-OBSTRUCTION.md)
 
+- 11:45: [Mixed dense anchor recovery and the polynomial Wronskian degree budget](MIXED-ANCHORS-AND-WRONSKIAN-DEGREE-BUDGET.md)
+
 ## Where the assumptions sit
 
 - **Rational exactness:** a supplied or independently derived strict cut readout. Ordinary integrability and exact rational values can force represented convergence without an additional endpoint law.
