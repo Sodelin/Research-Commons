@@ -1,6 +1,6 @@
 # Proof-language atlas: exact structure before generators
 
-**Latest checkpoint:** 2026-12-15 05:10 UTC. This is the public entry point
+**Latest checkpoint:** 2026-12-15 05:15 UTC. This is the public entry point
 for the derivation-language family. Open a row in dependency order when
 restarting work. **Checked** means the named statement was checked
 in Lean; it does not certify an analytic conclusion mentioned in the
@@ -431,3 +431,5 @@ Latest source receipt for InventoryMeaning.lean: Lean 4.19.0
 - [Unique peak ladders and replayable sparse proofs](UNIQUE-PEAK-LADDERS-AND-REPLAYABLE-SPARSE-PROOFS.md): full position uniqueness, transferable marginal law, seam limit obstruction, and independent sparse receipt replay. [Independent replay](UNIQUE-PEAK-LADDERS-AND-REPLAYABLE-SPARSE-PROOFS-REPLAY.txt).
 
 - [Partition budget gaps, seam slopes, and first contradictions](PARTITION-BUDGET-GAPS-AND-FIRST-CONFLICT.md): strict stability, exact extra-cut credits, the seam derivative obstruction, and shortest incremental contradiction witnesses. [Independent replay](PARTITION-BUDGET-GAPS-AND-FIRST-CONFLICT-REPLAY.txt).
+
+- [Untagged endpoints, unequal peak ratios, and earliest contradictions](UNTAGGED-ENDPOINTS-AND-EARLIEST-CONTRADICTIONS.md): endpoint derivative without a tag, actual fixed-center failure at internal seams, clipped nongeometric peak ladder, and earliest-conflict replay. [Independent replay](UNTAGGED-ENDPOINTS-AND-EARLIEST-CONTRADICTIONS-REPLAY.txt).
