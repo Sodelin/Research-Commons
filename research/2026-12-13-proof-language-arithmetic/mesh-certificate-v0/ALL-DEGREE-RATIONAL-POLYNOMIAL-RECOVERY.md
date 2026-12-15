@@ -1,0 +1,11 @@
+# All-degree rational polynomial reverse recovery
+
+This checkpoint closes the arbitrary-degree rational polynomial case identified in [general cubic recovery and panel rank](GENERAL-CUBIC-RECOVERY-AND-PANEL-RANK.md).
+
+- [HornerPacket.lean](HornerPacket.lean) constructs a representation-respecting exact secant, a joint two-endpoint modulus, and the finite cover for **every finite list of rational coefficients**. The construction gives ordinary reverse recovery for every ordered rational interval, including zero width. No separately supplied atlas, general bar induction, locator, uniform oscillation assumption, or fixed upper degree is required.
+- [FiniteHornerDerivative.lean](FiniteHornerDerivative.lean) proves that the diagonal secant equals the ordinary coefficient-by-coefficient formal derivative: discard the constant term and scale each later coefficient by its original index. [FiniteHornerRecovery.lean](FiniteHornerRecovery.lean) transports every ordinary mesh reading to this actual coefficient derivative graph. The recovered ordinary integral is therefore the exact endpoint change of the original polynomial. The transport does not rely on function extensionality.
+- [SpikeLadderCrop.lean](SpikeLadderCrop.lean) broadens the two-candidate division bound from the concrete dyadic wave to a crop within any shell of any qualifying peak ladder. It covers all finite cut counts within budget and both signs without a geometric decay requirement. The generalized numerical switch and uniqueness remain open in this packet.
+
+- [PowerPanelProject.lean](PowerPanelProject.lean) projects every binary claim in a panel-determined system to the effective independent coordinates. For every selected positional sublist, consistency and contradiction are preserved in both directions. Hence the exact minimum support budget is preserved, even though the literal result of the mask checker on every redundant, nonminimal mask is not asserted.
+
+[Independent replay](ALL-DEGREE-RATIONAL-POLYNOMIAL-RECOVERY-REPLAY.txt) records exact source hashes, compiler and 24 axiom-free theorem probes. The new calculus theorem is for rational polynomial coefficients and rational ordered interval endpoints, not general real-variable FTC.
