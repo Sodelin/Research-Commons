@@ -370,3 +370,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 03:50 UTC, Dec 16: [Constructive exponential at every rational height](DEDUCTIVE-EXPONENTIAL-AT-RATIONAL-HEIGHTS.md)
 
 - 04:00 UTC, Dec 16: [Exponential on completed heights](EXPONENTIAL-ON-COMPLETED-HEIGHTS.md)
+
+- 04:05 UTC, Dec 16: [Completed logarithm and exponential product laws](LOG-AND-EXP-PRODUCT-LAWS.md)
