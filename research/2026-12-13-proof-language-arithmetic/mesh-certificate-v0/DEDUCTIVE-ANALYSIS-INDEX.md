@@ -406,3 +406,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 05:40 UTC, Dec 16: [General lifted graph sections and clean core integration](LIFTED-GRAPH-SECTIONS-AND-CLEAN-CORE-RECEIPT.md)
 
 - 05:45 UTC, Dec 16: [One excluded report, finite premises, and intended models](SINGLE-EXCLUSION-FINITE-PREMISES-AND-INTENDED-MODELS.md)
+
+- 05:50 UTC, Dec 16: [Equivalent foundations and exact closure transport](EQUIVALENT-FOUNDATIONS-AND-CLOSURE-TRANSPORT.md)
