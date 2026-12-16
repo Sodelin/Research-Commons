@@ -372,3 +372,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 04:00 UTC, Dec 16: [Exponential on completed heights](EXPONENTIAL-ON-COMPLETED-HEIGHTS.md)
 
 - 04:05 UTC, Dec 16: [Completed logarithm and exponential product laws](LOG-AND-EXP-PRODUCT-LAWS.md)
+
+- 04:10 UTC, Dec 16: [Three constructions of Euler’s number and the actual logarithm derivative](THREE-CONSTRUCTIONS-OF-E-AND-LOG-DERIVATIVE.md)
