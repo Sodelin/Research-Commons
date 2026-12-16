@@ -284,3 +284,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:00 UTC, Dec 16: [Finite shift and an exact leading-error bound at rational poles](FINITE-SHIFT-LEADING-ERROR-AT-RATIONAL-POLES.md)
 
 - 00:05 UTC, Dec 16: [Two-sided rational and symbolic pole bridges](TWO-SIDED-RATIONAL-AND-SYMBOLIC-POLE-BRIDGES.md)
+
+- 00:10 UTC, Dec 16: [Signed rational poles and algebraic tail guards](SIGNED-RATIONAL-POLES-AND-ALGEBRAIC-TAIL-GUARDS.md)
