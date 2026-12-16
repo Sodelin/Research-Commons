@@ -420,3 +420,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:12 UTC, Dec 16: [Flat imports and joint boundary checks](FLAT-IMPORTS-AND-COUNTERPOINT-CHECKS.md)
 
 - 06:15 UTC, Dec 16: [Recovering counts without singleton tests](RECOVERING-COUNTS-WITHOUT-SINGLETON-TESTS.md)
+
+- 06:18 UTC, Dec 16: [Reduce proof assumptions and test real clients](REDUCE-PROOF-ASSUMPTIONS-AND-TEST-REAL-CLIENTS.md)
