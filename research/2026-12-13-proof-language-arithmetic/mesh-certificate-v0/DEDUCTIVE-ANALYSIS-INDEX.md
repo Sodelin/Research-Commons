@@ -290,3 +290,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:15 UTC, Dec 16: [Punctured named leading completion](PUNCTURED-NAMED-LEADING-COMPLETION.md)
 
 - 00:20 UTC, Dec 16: [Synchronized normalized limits at completed algebraic poles](SYNCHRONIZED-NORMALIZED-LIMIT-AT-ALGEBRAIC-POLES.md)
+
+- 00:25 UTC, Dec 16: [Exact centered outer limit at algebraic poles](EXACT-CENTERED-OUTER-LIMIT-AT-ALGEBRAIC-POLES.md)
