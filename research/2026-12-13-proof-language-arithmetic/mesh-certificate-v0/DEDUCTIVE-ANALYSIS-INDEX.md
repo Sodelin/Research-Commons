@@ -428,3 +428,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:27 UTC, Dec 16: [Hidden-model elimination and canonical replay](HIDDEN-MODEL-ELIMINATION-AND-CANONICAL-REPLAY.md)
 
 - 06:35 UTC, Dec 16: [When finite answers certify a whole truth](WHEN-FINITE-ANSWERS-CERTIFY-A-WHOLE-TRUTH.md)
+
+- 06:46 UTC, Dec 16: [Transitions through compression and marginal bounds](TRANSITIONS-THROUGH-COMPRESSION-AND-MARGINAL-BOUNDS.md)

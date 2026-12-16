@@ -1,0 +1,3 @@
+import BinaryMarginalFlatIntegration0645
+import TransitionDescent0646
+#print axioms TransitionDescent0646.compatIffUniqueImageStep
