@@ -460,3 +460,5 @@ The documents below link to precise declarations and hypotheses in this director
 - Dec 16: [Cold Lake build receipt, all 1,633 local modules](COLD-LAKE-ACTIVE-PROJECT-BUILD.md)
 
 - Dec 16: [Proof-family and distinction index pilot](LEAN-FAMILY-DISTINCTION-INDEX-PILOT.md)
+
+- Dec 16: [Matched comparison of family routes and ordinary Lean proof search](FAMILY-INDEX-MATCHED-SEARCH-CHECK.md)
