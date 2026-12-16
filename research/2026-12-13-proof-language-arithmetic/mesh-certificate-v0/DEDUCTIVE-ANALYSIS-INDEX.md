@@ -362,3 +362,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 03:30 UTC, Dec 16: [Guarded rational coordinate substitution](GUARDED-RATIONAL-COORDINATE-SUBSTITUTION.md)
 
 - 03:35 UTC, Dec 16: [Logarithm from exact reciprocal meshes](LOGARITHM-FROM-RECIPROCAL-MESHES.md)
+
+- 03:40 UTC, Dec 16: [Euler’s number as an inverse cut](EULERS-NUMBER-AS-AN-INVERSE-CUT.md)
