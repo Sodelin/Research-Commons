@@ -1,0 +1,16 @@
+import ProofCommonsGraphCore0543
+import RelationalGeneration0500
+import ObservableCompression0450
+import Tensor2Universal0425
+import AbstractDoubling0425
+import SignedBasis0425
+import SignedBasisTwist0425
+import SwapFromProductSquareCore0428
+import SignedCommutingBlocks0430
+import CertificateBridge0505
+import FinitePremiseRoster0505
+import DecidableGaugeBar0505
+import IntendedSeparators0546
+import SingleExcludedReport0547
+#print axioms IntendedSeparators0546.completeIffClosed
+#print axioms SingleExcludedReport0547.finiteBlocked

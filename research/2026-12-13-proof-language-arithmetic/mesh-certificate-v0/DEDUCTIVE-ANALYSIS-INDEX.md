@@ -404,3 +404,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 05:35 UTC, Dec 16: [Canonical CRT and the shared import checkpoint](ACTIVE-CRT-AND-SHARED-IMPORT-CHECKPOINT.md)
 
 - 05:40 UTC, Dec 16: [General lifted graph sections and clean core integration](LIFTED-GRAPH-SECTIONS-AND-CLEAN-CORE-RECEIPT.md)
+
+- 05:45 UTC, Dec 16: [One excluded report, finite premises, and intended models](SINGLE-EXCLUSION-FINITE-PREMISES-AND-INTENDED-MODELS.md)
