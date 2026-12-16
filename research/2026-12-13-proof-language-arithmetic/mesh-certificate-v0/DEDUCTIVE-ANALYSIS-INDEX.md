@@ -326,3 +326,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 01:50 UTC, Dec 16: [Finite differentiated Taylor jets](FINITE-DIFFERENTIATED-TAYLOR-JETS.md)
 
 - 01:55 UTC, Dec 16: [Completed convergence of differentiated jets](COMPLETED-CONVERGENCE-OF-DIFFERENTIATED-JETS.md)
+
+- 02:00 UTC, Dec 16: [Exact off-center quotient derivative certificates](EXACT-OFF-CENTER-QUOTIENT-DERIVATIVE-CERTIFICATES.md)
