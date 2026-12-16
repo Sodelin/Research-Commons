@@ -286,3 +286,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:05 UTC, Dec 16: [Two-sided rational and symbolic pole bridges](TWO-SIDED-RATIONAL-AND-SYMBOLIC-POLE-BRIDGES.md)
 
 - 00:10 UTC, Dec 16: [Signed rational poles and algebraic tail guards](SIGNED-RATIONAL-POLES-AND-ALGEBRAIC-TAIL-GUARDS.md)
+
+- 00:15 UTC, Dec 16: [Punctured named leading completion](PUNCTURED-NAMED-LEADING-COMPLETION.md)
