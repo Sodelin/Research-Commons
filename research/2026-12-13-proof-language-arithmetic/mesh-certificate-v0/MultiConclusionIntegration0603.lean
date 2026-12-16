@@ -1,0 +1,5 @@
+import AnswerPreservationIntegration0555
+import MultiConclusionProfiles0603
+
+#print axioms MultiConclusionProfiles0603.exact_profile_transport_iff_same_sequents
+#print axioms MultiConclusionProfiles0603.stable_absence_implies_double_negated_excess
