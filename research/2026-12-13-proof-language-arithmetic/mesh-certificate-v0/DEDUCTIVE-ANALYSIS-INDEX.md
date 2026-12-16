@@ -394,3 +394,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 05:00 UTC, Dec 16: [Relational generation, reconstruction, and the ordinary pointwise scalar ODE](RELATIONAL-GENERATION-READOUT-AND-ANCHORED-SCALAR-ODE.md)
 
 - 05:05 UTC, Dec 16: [Finite relational certificates and Choice-free ordinary pointwise scalar ODE](FINITE-CERTIFICATES-AND-CHOICE-FREE-ANCHORED-ODE.md)
+
+- 05:10 UTC, Dec 16: [Refutation, finite-fit diagnostics, and bar-free anchored flow](REFUTATION-CERTIFICATES-AND-BAR-FREE-ANCHORED-FLOW.md)
