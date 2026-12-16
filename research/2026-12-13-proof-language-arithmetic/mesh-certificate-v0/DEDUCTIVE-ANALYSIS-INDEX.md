@@ -418,3 +418,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:08 UTC, Dec 16: [Effects, mechanisms, and needed information](EFFECTS-MECHANISMS-AND-NEEDED-INFORMATION.md)
 
 - 06:12 UTC, Dec 16: [Flat imports and joint boundary checks](FLAT-IMPORTS-AND-COUNTERPOINT-CHECKS.md)
+
+- 06:15 UTC, Dec 16: [Recovering counts without singleton tests](RECOVERING-COUNTS-WITHOUT-SINGLETON-TESTS.md)
