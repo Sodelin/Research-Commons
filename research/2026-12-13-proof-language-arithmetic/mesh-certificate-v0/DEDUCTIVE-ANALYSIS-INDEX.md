@@ -346,3 +346,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:45 UTC, Dec 16: [Integrating the quotient Taylor value series](INTEGRATING-THE-QUOTIENT-TAYLOR-VALUE-SERIES.md)
 
 - 02:50 UTC, Dec 16: [Differentiating the completed quotient integral](DIFFERENTIATING-THE-COMPLETED-QUOTIENT-INTEGRAL.md)
+
+- 02:55 UTC, Dec 16: [Order-free quotient integral and derivative](ORDER-FREE-QUOTIENT-INTEGRAL-AND-DERIVATIVE.md)
