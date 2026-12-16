@@ -314,3 +314,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 01:15 UTC, Dec 16: [Local Laurent convergence at completed isolated poles](LOCAL-LAURENT-CONVERGENCE-AT-COMPLETED-ISOLATED-POLES.md)
 
 - 01:20 UTC, Dec 16: [Laurent regular extension through an isolated pole](LAURENT-REGULAR-EXTENSION-THROUGH-POLES.md)
+
+- 01:25 UTC, Dec 16: [Laurent isolation derived from exact root order](LAURENT-ISOLATION-DERIVED-FROM-ROOT-ORDER.md)
