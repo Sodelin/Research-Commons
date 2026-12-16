@@ -141,10 +141,57 @@ theorem uniqueChart (q : Row) (k : Nat) (Q : IntegerPseudoEuclid.Live q.num)
     (fun H => incompatible q (SignedOrderCore.weak B) Z (F Y Z.1 H)),
     fun Y HY => ⟨F Y HY,apartOfAway q (SignedOrderCore.weak B) R' HY⟩⟩
 
+
+/-- Recoding a completed argument preserves polynomial readout. -/
+theorem recodeRoot (q : Row) {a b : Value} {X Y : Family} (O : WindowSlope.le a b)
+    (R : RootAt q a b X) (C : Center a b Y) (H : NamedGraph.Agree X Y) :
+    RootAt q a b Y := by
+  have A : NamedGraph.Agree (namedImage q a b Y) (namedImage q a b X) := by
+    have near (j : Int) (J : 0<j) : Close j (namedImage q a b X) (namedImage q a b Y) := by
+      obtain ⟨m,M,V⟩ := (readControl q a b).near j J
+      have M2 := Int.mul_pos (positive 1) M
+      have M4 := Int.mul_pos (positive 1) M2
+      obtain ⟨i,I⟩ := oneRep M4
+      change 2*(2*m)=Int.ofNat i+1 at I
+      refine ⟨i,?_⟩
+      rintro _ _ ⟨s,S,x,WX,CX,rfl⟩ ⟨t,T,y,WY,CY,rfl⟩
+      have as : 2*(2*m)≤Int.ofNat s+1 := I ▸ Int.add_le_add_right (Int.ofNat_le.mpr S) 1
+      have at' : 2*(2*m)≤Int.ofNat t+1 := I ▸ Int.add_le_add_right (Int.ofNat_le.mpr T) 1
+      have CX' := NamedContinuity.reverse (clip M2
+        (Int.le_trans (by change 2*m≤2*(2*m); omega) as) CX)
+      have CY' := clip M4 at' CY
+      have B := NamedContinuity.join C.1 (NamedContinuity.close_of_agree H M4) CY'
+      obtain ⟨d,D⟩ := NamedContinuity.join R.1.1 CX' B
+      have Z := D x y ⟨d,Nat.le_refl _,rfl⟩ ⟨d,Nat.le_refl _,rfl⟩
+      exact V x x y y WX WX WY WY Z Z
+    constructor
+    · intro j J
+      obtain ⟨i,I⟩ := near j J
+      exact ⟨i,fun y x Y X => (I x y X Y).1⟩
+    · intro j J
+      obtain ⟨i,I⟩ := near j J
+      exact ⟨i,fun x y X Y => (I x y X Y).2⟩
+  exact ⟨C,NamedGraph.trans (BernsteinLocalMargin2140.namedSupply O R.1) A R.2⟩
+
+/-- The local dichotomy is expressed as equivalences, not as a claimed
+    decision procedure for arbitrary completed names. -/
+theorem chartEquivalences (q : Row) (k : Nat) (Q : IntegerPseudoEuclid.Live q.num)
+    {a b : Value} (AB : CutAudit.lt a b) {X : Family}
+    (R : RootAt q a b X) (K : IntrinsicRootOrder2320.OrderAt q a b X k) :
+    ∃ u v, WindowSlope.le a u ∧ CutAudit.lt u v ∧ WindowSlope.le v b ∧
+      RootAt q u v X ∧ ∀ Y, Center u v Y →
+        (RootAt q u v Y ↔ ¬Apart X Y) ∧ (Apart X Y ↔ TailAway q u v Y) := by
+  obtain ⟨u,v,A,B,C,R',U,F⟩ := uniqueChart q k Q AB R K
+  refine ⟨u,v,A,B,C,R',fun Y HY => ⟨⟨?_,?_⟩,F Y HY⟩⟩
+  · exact fun H AP => incompatible q (SignedOrderCore.weak B) H ((F Y HY).mp AP)
+  · exact fun H => recodeRoot q (SignedOrderCore.weak B) R' HY (agreeOfNotApart R'.1.2.1 HY.2.1 H)
+
 #print axioms rootTail
 #print axioms incompatible
 #print axioms separatesReadings
 #print axioms apartOfAway
 #print axioms agreeOfNotApart
 #print axioms uniqueChart
+#print axioms recodeRoot
+#print axioms chartEquivalences
 end CoefficientPole.LaurentRootGuardRecalibration0125
