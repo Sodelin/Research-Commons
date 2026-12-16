@@ -416,3 +416,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:05 UTC, Dec 16: [When witness recovery fails to compose](WHEN-WITNESS-RECOVERY-FAILS-TO-COMPOSE.md)
 
 - 06:08 UTC, Dec 16: [Effects, mechanisms, and needed information](EFFECTS-MECHANISMS-AND-NEEDED-INFORMATION.md)
+
+- 06:12 UTC, Dec 16: [Flat imports and joint boundary checks](FLAT-IMPORTS-AND-COUNTERPOINT-CHECKS.md)

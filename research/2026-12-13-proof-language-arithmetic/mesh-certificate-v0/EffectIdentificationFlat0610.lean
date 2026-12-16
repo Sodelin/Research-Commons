@@ -1,0 +1,93 @@
+import FitRefutation0510
+import CutFit0510
+import FiniteCheckerDiagnostics0510
+import FiniteCounterexample0510
+import FiniteAnchoredGauge0510
+import UniformAnchoredScalar0510
+import DirectFibreReadout0516
+import DirectReadout0516
+import TurnReadout0512
+import TurnAlias0512
+import PairwiseGauge0510
+import StarGaugeReadout0515
+import SparseGaugeLedger0515
+import QuadraticLine0512
+import QuadraticStencil0515
+import TurnTensor0511
+import TensorOrderedWitness0511
+import ScalarShiftExemplar0512
+import ScalarJetSeparation0516
+import CostedCuts0515
+import ContextualReduction0530
+import ContextBasis0530
+import ObservationPatchGluing0530
+import CertifiedCoOwnerClean
+import ContextualJoinResidual0537
+import ObservationAction0541
+import FreeGraphTransport0543
+import RelationalGeneration0500
+import ObservableCompression0450
+import Tensor2Universal0425
+import AbstractDoubling0425
+import SignedBasis0425
+import SignedBasisTwist0425
+import SwapFromProductSquareCore0428
+import SignedCommutingBlocks0430
+import CertificateBridge0505
+import FinitePremiseRoster0505
+import DecidableGaugeBar0505
+import IntendedSeparators0546
+import SingleExcludedReport0547
+import RelationalPrimitive0430
+import RelationalOutputUnique0430
+import CompletedIntegralSplice0430
+import GenericDerivativeUnique0430
+import ExpFTCPoint0425
+import RealConstantQuadrature0420
+import RealTagAudit0420
+import PointLocalRealConstant0450
+import ProfileEquivalence0550
+import ClosureTransport0550
+import FiniteBasisClosure0551
+import AnswerTransportEquivalence0552
+import ExpressivePreservation0555
+import MultiConclusionProfiles0603
+import PointwiseVsCoherentWitness0605
+import EffectIdentification0608
+#print axioms AnswerTransportEquivalence0552.exactAgreement
+#print axioms ExpressivePreservation0555.characterize
+#print axioms PointwiseVsCoherentWitness0605.noCoherentLift
+#check ContextualMarks0528.meetExchange
+#check ContextBasis0530.positiveBasis
+#check FreeProofAction.CertifiedCRT.exact_glue
+#check FreeProofAction.CertifiedCRT.pairwise_extend
+#check FreeProofAction.CertifiedCRT.same_conditions
+#check FreeProofAction.CertifiedCRT.FiniteOwner.exactly_one_address
+#check FreeProofAction.CertifiedCRT.CoOwner.shared_location
+#check FreeProofAction.CertifiedCRT.CoOwner.coowner_exact
+#check FreeProofAction.CertifiedCRT.CoOwner.distinct_composite_incomplete
+#print axioms FreeProofAction.CertifiedCRT.exact_glue
+#print axioms FreeProofAction.CertifiedCRT.CoOwner.shared_location
+#print axioms FreeProofAction.CertifiedCRT.CoOwner.coowner_exact
+#print axioms FreeProofAction.CertifiedCRT.CoOwner.distinct_composite_incomplete
+#check DirectReadout0516.compose
+#check CoefficientPole.QuadraticLine0512.sampledQuadraticsDetermineLift
+#check CoefficientPole.UniformAnchoredScalar0510.recoverTwoEndpoints
+#check CoefficientPole.FiniteAnchoredGauge0510.constantOn
+#check CoefficientPole.StarGaugeReadout0515.readout
+#print axioms EffectIdentification0608.weakest_positive_guarantee
+#print axioms EffectIdentification0608.passiveSummaryFailsToDetermineIntervention
+#print axioms IntendedSeparators0546.completeIffClosed
+#print axioms SingleExcludedReport0547.finiteBlocked
+#print axioms FiniteBasisClosure0551.agreesIff
+#print axioms MultiConclusionProfiles0603.exact_profile_transport_iff_same_sequents
+#print axioms MultiConclusionProfiles0603.stable_absence_implies_double_negated_excess
+#print axioms ContextualJoinResidual0537.totalRightResidualCollapses
+#print axioms ObservationAction0541.principalTests
+#print axioms ObservationPatchGluing0530.Counterexample.noAdmissibleGluing
+#print axioms LiftedGraphSections0543.existsIff
+#print axioms LiftedGraphSections0543.allIndependentIff
+#print axioms FreeGraphTransport0543.pathBased
+#print axioms ContextualMarks0528.meetExchange
+#print axioms DirectReadout0516.compose
+#print axioms FreeProofAction.CertifiedCRT.pairwise_extend
