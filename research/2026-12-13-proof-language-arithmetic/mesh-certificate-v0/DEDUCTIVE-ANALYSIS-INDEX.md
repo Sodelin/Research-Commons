@@ -430,3 +430,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:35 UTC, Dec 16: [When finite answers certify a whole truth](WHEN-FINITE-ANSWERS-CERTIFY-A-WHOLE-TRUTH.md)
 
 - 06:46 UTC, Dec 16: [Transitions through compression and marginal bounds](TRANSITIONS-THROUGH-COMPRESSION-AND-MARGINAL-BOUNDS.md)
+
+- 06:56 UTC, Dec 16: [Adjacent differences need an anchor](ADJACENT-DIFFERENCES-NEED-AN-ANCHOR.md)
