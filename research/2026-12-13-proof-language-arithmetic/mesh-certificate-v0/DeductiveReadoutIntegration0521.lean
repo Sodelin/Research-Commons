@@ -1,0 +1,26 @@
+import FitRefutation0510
+import CutFit0510
+import FiniteCheckerDiagnostics0510
+import FiniteCounterexample0510
+import FiniteAnchoredGauge0510
+import UniformAnchoredScalar0510
+import DirectFibreReadout0516
+import DirectReadout0516
+import TurnReadout0512
+import TurnAlias0512
+import PairwiseGauge0510
+import StarGaugeReadout0515
+import SparseGaugeLedger0515
+import QuadraticLine0512
+import QuadraticStencil0515
+import TurnTensor0511
+import TensorOrderedWitness0511
+import ScalarShiftExemplar0512
+import ScalarJetSeparation0516
+import CostedCuts0515
+
+#check DirectReadout0516.compose
+#check CoefficientPole.QuadraticLine0512.sampledQuadraticsDetermineLift
+#check CoefficientPole.UniformAnchoredScalar0510.recoverTwoEndpoints
+#check CoefficientPole.FiniteAnchoredGauge0510.constantOn
+#check CoefficientPole.StarGaugeReadout0515.readout
