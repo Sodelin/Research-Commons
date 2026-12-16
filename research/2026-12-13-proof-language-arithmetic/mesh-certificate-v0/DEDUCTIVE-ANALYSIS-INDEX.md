@@ -400,3 +400,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 05:15 UTC, Dec 16: [Direct structural readouts, quadratic curvature, and reduction order](DIRECT-READOUT-QUADRATIC-CURVATURE-AND-REDUCTION-ORDER.md)
 
 - 05:30 UTC, Dec 16: [Contextual consequence, finite covers, and local-to-global observation](CONTEXTUAL-CONSEQUENCE-AND-LOCAL-TO-GLOBAL-OBSERVATION.md)
+
+- 05:35 UTC, Dec 16: [Canonical CRT and the shared import checkpoint](ACTIVE-CRT-AND-SHARED-IMPORT-CHECKPOINT.md)

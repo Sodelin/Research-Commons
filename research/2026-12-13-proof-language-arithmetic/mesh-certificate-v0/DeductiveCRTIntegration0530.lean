@@ -1,0 +1,13 @@
+import CertifiedCoOwnerClean
+
+#check FreeProofAction.CertifiedCRT.exact_glue
+#check FreeProofAction.CertifiedCRT.pairwise_extend
+#check FreeProofAction.CertifiedCRT.same_conditions
+#check FreeProofAction.CertifiedCRT.FiniteOwner.exactly_one_address
+#check FreeProofAction.CertifiedCRT.CoOwner.shared_location
+#check FreeProofAction.CertifiedCRT.CoOwner.coowner_exact
+#check FreeProofAction.CertifiedCRT.CoOwner.distinct_composite_incomplete
+#print axioms FreeProofAction.CertifiedCRT.exact_glue
+#print axioms FreeProofAction.CertifiedCRT.CoOwner.shared_location
+#print axioms FreeProofAction.CertifiedCRT.CoOwner.coowner_exact
+#print axioms FreeProofAction.CertifiedCRT.CoOwner.distinct_composite_incomplete
