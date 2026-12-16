@@ -446,3 +446,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:20 UTC, Dec 16: [Proof transport with a checked refusal](TRANSPORT-WITH-A-CHECKED-REFUSAL.md)
 
 - 07:25 UTC, Dec 16: [Two checked additive calculi and their exact interoperability boundary](ANONYMOUS-ADDITION-PROOF-INTERCHANGE.md)
+
+- 07:26 UTC, Dec 16: [When finite seeds cover a whole generated language](FINITE-GENERATORS-AND-LANGUAGE-WIDE-COVERAGE.md)
