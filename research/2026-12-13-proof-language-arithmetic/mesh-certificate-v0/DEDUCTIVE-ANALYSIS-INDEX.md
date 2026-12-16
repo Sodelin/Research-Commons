@@ -334,3 +334,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:15 UTC, Dec 16: [Completed two-point secants and derivative limit](COMPLETED-TWO-POINT-SECANTS-AND-DERIVATIVE-LIMIT.md)
 
 - 02:20 UTC, Dec 16: [Reverse FTC from two-point quotient secants](REVERSE-FTC-FROM-TWO-POINT-QUOTIENT-SECANTS.md)
+
+- 02:25 UTC, Dec 16: [Reverse FTC at arbitrary completed expansion centers](REVERSE-FTC-AT-ARBITRARY-COMPLETED-CENTERS.md)
