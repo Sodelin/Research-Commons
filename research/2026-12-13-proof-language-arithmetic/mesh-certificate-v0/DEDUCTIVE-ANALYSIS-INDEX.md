@@ -440,3 +440,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:05 UTC, Dec 16: [Constructive exact representation and unique factor](CONSTRUCTIVE-EXACT-REPRESENTATION.md)
 
 - 07:12 UTC, Dec 16: [Selected evidence and constructive stability](SELECTED-EVIDENCE-AND-STABILITY.md)
+
+- 07:18 UTC, Dec 16: [Finite probes for universally quantified additive equality](ADDITIVE-EQUALITY-FINITE-PROBES.md)
