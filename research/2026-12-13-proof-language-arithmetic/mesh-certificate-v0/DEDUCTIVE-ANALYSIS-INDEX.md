@@ -378,3 +378,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 04:15 UTC, Dec 16: [The completed exponential differentiates to itself](ACTUAL-EXPONENTIAL-DERIVATIVE-AND-E-BOUNDS.md)
 
 - 04:20 UTC, Dec 16: [Completed exponential: uniform tagged-mesh error](COMPLETED-EXP-UNIFORM-TAGGED-MESH.md)
+
+- 04:25 UTC, Dec 16: [Ordinary exponential integral and structural algebra](EXP-INTEGRAL-AND-STRUCTURAL-ALGEBRA.md)
