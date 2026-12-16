@@ -364,3 +364,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 03:35 UTC, Dec 16: [Logarithm from exact reciprocal meshes](LOGARITHM-FROM-RECIPROCAL-MESHES.md)
 
 - 03:40 UTC, Dec 16: [Euler’s number as an inverse cut](EULERS-NUMBER-AS-AN-INVERSE-CUT.md)
+
+- 03:45 UTC, Dec 16: [The reciprocal integral at Euler’s number equals one](EULER-RECIPROCAL-INTEGRAL-EXACTLY-ONE.md)
