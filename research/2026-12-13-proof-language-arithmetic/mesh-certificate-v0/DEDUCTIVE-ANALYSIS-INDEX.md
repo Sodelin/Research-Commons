@@ -468,3 +468,5 @@ The documents below link to precise declarations and hypotheses in this director
 - Dec 16: [Lean-native registered family routing prototype](NATIVE-LEAN-FAMILY-TACTIC.md)
 
 - Dec 16: [Native family routes with actual side premises](NATIVE-LEAN-SCOPED-ROUTE-PREMISES.md)
+
+- Dec 16: [Audit auxiliary local proof dependencies before reporting route success](NATIVE-ROUTE-LOCAL-PROOF-DEPENDENCY-AUDIT.md)
