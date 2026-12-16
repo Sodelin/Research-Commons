@@ -338,3 +338,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:25 UTC, Dec 16: [Reverse FTC at arbitrary completed expansion centers](REVERSE-FTC-AT-ARBITRARY-COMPLETED-CENTERS.md)
 
 - 02:30 UTC, Dec 16: [Termwise integration on completed quotient charts](TERMWISE-INTEGRATION-ON-COMPLETED-QUOTIENT-CHARTS.md)
+
+- 02:35 UTC, Dec 16: [Point-local forward FTC and completed means](POINT-LOCAL-FORWARD-FTC-AND-COMPLETED-MEANS.md)
