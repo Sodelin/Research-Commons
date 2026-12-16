@@ -454,3 +454,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:27 UTC, Dec 16: [Exact test for target representations of the additive language](ADDITION-LAB-FAITHFUL-TARGETS.md)
 
 - 07:31 UTC, Dec 16: [Exact rule replay and when a shared host cannot identify two judgments](LANGUAGE-FAMILY-RULE-REPLAY.md)
+
+- 07:38 UTC, Dec 16: [Common replayable fragment and typed proof certificates](COMMON-REPLAYABLE-PROOF-FRAGMENT.md)
