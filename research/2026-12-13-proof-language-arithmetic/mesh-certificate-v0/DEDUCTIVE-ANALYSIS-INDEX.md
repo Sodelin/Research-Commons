@@ -350,3 +350,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:55 UTC, Dec 16: [Order-free quotient integral and derivative](ORDER-FREE-QUOTIENT-INTEGRAL-AND-DERIVATIVE.md)
 
 - 03:00 UTC, Dec 16: [Actual quotient affine substitution](ACTUAL-QUOTIENT-AFFINE-SUBSTITUTION.md)
+
+- 03:05 UTC, Dec 16: [Quadratic substitution for completed quotients](QUADRATIC-SUBSTITUTION-FOR-COMPLETED-QUOTIENTS.md)
