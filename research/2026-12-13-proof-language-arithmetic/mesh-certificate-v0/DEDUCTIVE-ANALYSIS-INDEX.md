@@ -434,3 +434,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:56 UTC, Dec 16: [Adjacent differences need an anchor](ADJACENT-DIFFERENCES-NEED-AN-ANCHOR.md)
 
 - 06:58 UTC, Dec 16: [Pairwise tests versus single-run identification](PAIRWISE-DISTINGUISHABILITY-NEEDS-RESET-FOR-IDENTIFICATION.md)
+
+- 07:00 UTC, Dec 16: [Exact compression under every continuation](CONTEXT-LANGUAGE-EXACT-COMPRESSION.md)
