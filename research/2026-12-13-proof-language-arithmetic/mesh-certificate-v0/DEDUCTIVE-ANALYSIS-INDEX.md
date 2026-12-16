@@ -294,3 +294,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:25 UTC, Dec 16: [Exact centered outer limit at algebraic poles](EXACT-CENTERED-OUTER-LIMIT-AT-ALGEBRAIC-POLES.md)
 
 - 00:30 UTC, Dec 16: [Pole limits at completed punctured inputs](POLE-LIMITS-AT-COMPLETED-PUNCTURED-INPUTS.md)
+
+- 00:35 UTC, Dec 16: [Exact pole extension and canonical center](EXACT-POLE-EXTENSION-AND-CANONICAL-CENTER.md)
