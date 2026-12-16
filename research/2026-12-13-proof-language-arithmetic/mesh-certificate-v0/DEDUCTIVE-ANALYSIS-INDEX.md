@@ -304,3 +304,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:50 UTC, Dec 16: [All-order finite quotient jet compiler at completed poles](ALL-ORDER-QUOTIENT-JET-COMPILER-AT-COMPLETED-POLES.md)
 
 - 00:55 UTC, Dec 16: [Exact Taylor remainders on completed inputs](EXACT-TAYLOR-REMAINDERS-ON-COMPLETED-INPUTS.md)
+
+- 01:00 UTC, Dec 16: [Completed remainder limits and integer Taylor convergence](COMPLETED-REMAINDER-LIMITS-AND-INTEGER-TAYLOR-CONVERGENCE.md)
