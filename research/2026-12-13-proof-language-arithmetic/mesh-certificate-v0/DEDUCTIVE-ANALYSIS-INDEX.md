@@ -280,3 +280,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 23:50: [Intrinsic algebraic pole orders after cancellation](INTRINSIC-POLE-ORDERS-AFTER-CANCELLATION.md)
 
 - 23:55: [Automatic order addition under cancellation](AUTOMATIC-ORDER-ADDITION-UNDER-CANCELLATION.md)
+
+- 00:00 UTC, Dec 16: [Finite shift and an exact leading-error bound at rational poles](FINITE-SHIFT-LEADING-ERROR-AT-RATIONAL-POLES.md)
