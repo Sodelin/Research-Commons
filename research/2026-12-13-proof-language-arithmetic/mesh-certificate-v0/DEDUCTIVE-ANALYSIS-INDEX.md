@@ -376,3 +376,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 04:10 UTC, Dec 16: [Three constructions of Euler’s number and the actual logarithm derivative](THREE-CONSTRUCTIONS-OF-E-AND-LOG-DERIVATIVE.md)
 
 - 04:15 UTC, Dec 16: [The completed exponential differentiates to itself](ACTUAL-EXPONENTIAL-DERIVATIVE-AND-E-BOUNDS.md)
+
+- 04:20 UTC, Dec 16: [Completed exponential: uniform tagged-mesh error](COMPLETED-EXP-UNIFORM-TAGGED-MESH.md)
