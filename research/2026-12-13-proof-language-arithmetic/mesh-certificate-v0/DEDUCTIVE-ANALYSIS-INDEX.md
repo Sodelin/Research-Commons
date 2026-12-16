@@ -358,3 +358,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 03:20 UTC, Dec 16: [Arbitrary meshes across a quadratic turn](ARBITRARY-MESH-AT-QUADRATIC-TURN.md)
 
 - 03:25 UTC, Dec 16: [Polynomial and exact-secant substitution](ARBITRARY-DEGREE-POLYNOMIAL-SUBSTITUTION.md)
+
+- 03:30 UTC, Dec 16: [Guarded rational coordinate substitution](GUARDED-RATIONAL-COORDINATE-SUBSTITUTION.md)
