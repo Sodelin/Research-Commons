@@ -1,0 +1,10 @@
+# Local Laurent convergence at completed isolated poles
+
+Lean 4.19.0 (6caaee842e94), 01:15 UTC. Six Lean source files independently replayed with exit 0.
+
+- [LaurentCompleted0115.lean](LaurentCompleted0115.lean), atIsolatedRoot: on a local punctured neighborhood of a certified isolated denominator root, the Laurent partial sums converge to the original unnormalized quotient at every positively separated completed endpoint in the stated window and proximity. Both the original denominator guard and the fixed displacement-power guard are derived. The source assumptions are a live polynomial denominator, the named root's intrinsic order, and isolation on the starting window.
+- [CompletedLaurentSplit0115.lean](CompletedLaurentSplit0115.lean): at each finite truncation with at least k terms, there is an exact independently completed split. The first k Taylor slots divided by the kth displacement power give the finite principal part. Every remaining coefficient carries a nonnegative power.
+- [LaurentRegularLimit0115.lean](LaurentRegularLimit0115.lean), atIsolatedRoot: those nonnegative-power partial sums converge to the original quotient minus the principal part, with no sampling sequence. No behavior of that remaining series at the pole is claimed here.
+- [CompletedDisplacementMargin0115.lean](CompletedDisplacementMargin0115.lean) derives a positive denominator magnitude for the displacement from a separator; [LaurentPrincipalSplit0115.lean](LaurentPrincipalSplit0115.lean) verifies finite split and indexing; [MultiplyCompletedLimit0115.lean](MultiplyCompletedLimit0115.lean) transports convergence through multiplication, addition, and subtraction by fixed completed values.
+
+Main declarations use propext and Quot.sound, not classical choice. The result is local and real, with positively separated punctures. It is not complex analytic continuation. The nominal principal part can start with zero coefficients if the numerator also vanishes; this pass does not assert that its number of nonzero terms equals the supplied denominator order.

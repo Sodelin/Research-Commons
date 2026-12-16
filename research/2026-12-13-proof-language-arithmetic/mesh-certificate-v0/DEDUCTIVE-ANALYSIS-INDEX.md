@@ -310,3 +310,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 01:05 UTC, Dec 16: [Contracted charts and Taylor convergence transfer](CONTRACTED-CHARTS-AND-TAYLOR-CONVERGENCE-TRANSFER.md)
 
 - 01:10 UTC, Dec 16: [Taylor series convergence at completed algebraic centers](TAYLOR-SERIES-CONVERGENCE-AT-COMPLETED-ALGEBRAIC-CENTERS.md)
+
+- 01:15 UTC, Dec 16: [Local Laurent convergence at completed isolated poles](LOCAL-LAURENT-CONVERGENCE-AT-COMPLETED-ISOLATED-POLES.md)
