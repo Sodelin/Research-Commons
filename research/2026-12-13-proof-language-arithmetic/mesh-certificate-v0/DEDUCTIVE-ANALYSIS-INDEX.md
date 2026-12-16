@@ -450,3 +450,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:26 UTC, Dec 16: [When finite seeds cover a whole generated language](FINITE-GENERATORS-AND-LANGUAGE-WIDE-COVERAGE.md)
 
 - 07:26 UTC, Dec 16: [Common binary transport for both addition systems](ADDITION-LAB-BINARY-REPLAY.md)
+
+- 07:27 UTC, Dec 16: [Exact test for target representations of the additive language](ADDITION-LAB-FAITHFUL-TARGETS.md)
