@@ -452,3 +452,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:26 UTC, Dec 16: [Common binary transport for both addition systems](ADDITION-LAB-BINARY-REPLAY.md)
 
 - 07:27 UTC, Dec 16: [Exact test for target representations of the additive language](ADDITION-LAB-FAITHFUL-TARGETS.md)
+
+- 07:31 UTC, Dec 16: [Exact rule replay and when a shared host cannot identify two judgments](LANGUAGE-FAMILY-RULE-REPLAY.md)
