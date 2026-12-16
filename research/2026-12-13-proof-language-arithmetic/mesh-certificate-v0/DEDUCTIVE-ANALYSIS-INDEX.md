@@ -444,3 +444,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:18 UTC, Dec 16: [Finite probes for universally quantified additive equality](ADDITIVE-EQUALITY-FINITE-PROBES.md)
 
 - 07:20 UTC, Dec 16: [Proof transport with a checked refusal](TRANSPORT-WITH-A-CHECKED-REFUSAL.md)
+
+- 07:25 UTC, Dec 16: [Two checked additive calculi and their exact interoperability boundary](ANONYMOUS-ADDITION-PROOF-INTERCHANGE.md)
