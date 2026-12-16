@@ -324,3 +324,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 01:45 UTC, Dec 16: [Original quotient sign and two-sided rate](ORIGINAL-QUOTIENT-SIGN-AND-TWO-SIDED-RATE.md)
 
 - 01:50 UTC, Dec 16: [Finite differentiated Taylor jets](FINITE-DIFFERENTIATED-TAYLOR-JETS.md)
+
+- 01:55 UTC, Dec 16: [Completed convergence of differentiated jets](COMPLETED-CONVERGENCE-OF-DIFFERENTIATED-JETS.md)
