@@ -438,3 +438,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:00 UTC, Dec 16: [Exact compression under every continuation](CONTEXT-LANGUAGE-EXACT-COMPRESSION.md)
 
 - 07:05 UTC, Dec 16: [Constructive exact representation and unique factor](CONSTRUCTIVE-EXACT-REPRESENTATION.md)
+
+- 07:12 UTC, Dec 16: [Selected evidence and constructive stability](SELECTED-EVIDENCE-AND-STABILITY.md)
