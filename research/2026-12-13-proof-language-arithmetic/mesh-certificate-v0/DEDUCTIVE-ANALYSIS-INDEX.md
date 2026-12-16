@@ -466,3 +466,5 @@ The documents below link to precise declarations and hypotheses in this director
 - Dec 16: [Family rule deltas: reconstruction, replay, and checked revocation](FAMILY-DELTA-RECONSTRUCTION-PILOT.md)
 
 - Dec 16: [Lean-native registered family routing prototype](NATIVE-LEAN-FAMILY-TACTIC.md)
+
+- Dec 16: [Native family routes with actual side premises](NATIVE-LEAN-SCOPED-ROUTE-PREMISES.md)
