@@ -1,0 +1,8 @@
+import ProofCommonsCore0542
+import FreeGraphTransport0543
+
+#print axioms ContextualJoinResidual0537.totalRightResidualCollapses
+#print axioms ObservationAction0541.principalTests
+#print axioms LiftedGraphSections0543.existsIff
+#print axioms LiftedGraphSections0543.allIndependentIff
+#print axioms FreeGraphTransport0543.pathBased

@@ -1,0 +1,7 @@
+import ResearchCommonsIntegrated0535
+import ContextualJoinResidual0537
+import ObservationAction0541
+
+#print axioms ContextualJoinResidual0537.totalRightResidualCollapses
+#print axioms ObservationAction0541.principalTests
+#print axioms ObservationPatchGluing0530.Counterexample.noAdmissibleGluing
