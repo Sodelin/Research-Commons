@@ -320,3 +320,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 01:30 UTC, Dec 16: [First Laurent exponent after cancellation](FIRST-LAURENT-EXPONENT-AFTER-CANCELLATION.md)
 
 - 01:35 UTC, Dec 16: [Exact leading scale of the original quotient](EXACT-LEADING-SCALE-OF-THE-ORIGINAL-QUOTIENT.md)
+
+- 01:45 UTC, Dec 16: [Original quotient sign and two-sided rate](ORIGINAL-QUOTIENT-SIGN-AND-TWO-SIDED-RATE.md)
