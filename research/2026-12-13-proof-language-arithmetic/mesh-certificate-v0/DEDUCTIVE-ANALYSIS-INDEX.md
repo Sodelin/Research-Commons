@@ -458,3 +458,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 07:38 UTC, Dec 16: [Common replayable fragment and typed proof certificates](COMMON-REPLAYABLE-PROOF-FRAGMENT.md)
 
 - Dec 16: [Cold Lake build receipt, all 1,633 local modules](COLD-LAKE-ACTIVE-PROJECT-BUILD.md)
+
+- Dec 16: [Proof-family and distinction index pilot](LEAN-FAMILY-DISTINCTION-INDEX-PILOT.md)
