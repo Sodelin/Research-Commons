@@ -336,3 +336,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:20 UTC, Dec 16: [Reverse FTC from two-point quotient secants](REVERSE-FTC-FROM-TWO-POINT-QUOTIENT-SECANTS.md)
 
 - 02:25 UTC, Dec 16: [Reverse FTC at arbitrary completed expansion centers](REVERSE-FTC-AT-ARBITRARY-COMPLETED-CENTERS.md)
+
+- 02:30 UTC, Dec 16: [Termwise integration on completed quotient charts](TERMWISE-INTEGRATION-ON-COMPLETED-QUOTIENT-CHARTS.md)
