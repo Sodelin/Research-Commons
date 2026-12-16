@@ -296,3 +296,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:30 UTC, Dec 16: [Pole limits at completed punctured inputs](POLE-LIMITS-AT-COMPLETED-PUNCTURED-INPUTS.md)
 
 - 00:35 UTC, Dec 16: [Exact pole extension and canonical center](EXACT-POLE-EXTENSION-AND-CANONICAL-CENTER.md)
+
+- 00:40 UTC, Dec 16: [Pole growth, sign and next coefficient](POLE-GROWTH-SIGN-AND-NEXT-COEFFICIENT.md)
