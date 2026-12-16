@@ -15,9 +15,14 @@ open PolynomialAffineCompiler (affine)
 open AdjacentSplice (Same)
 open GaugeReplay (carryLe)
 open AffineBlockTransport0255 (onto preimage)
-open AffineBlockPullback0255 (MatchesBack orderReflect)
+open AffineBlockPullback0255 (MatchesBack)
 open JointAffineMesh0300 (readings mapped precLe)
 open SignedOrderCore (positive oneRep)
+
+private theorem orderReflect {r s x y : Value} (S : 0<s.v)
+    (H : le (affine r s x) (affine r s y)) : le x y :=
+  Int.le_of_not_gt (fun Q => Int.not_le_of_gt
+    (PolynomialPointSubstitution.rational_pos (r:=r) Q S) H)
 
 private theorem inBack {r s a b x z : Value} (S : 0<s.v)
     (E : Same (affine r s x) z) (W : InWindow z (affine r s a) (affine r s b)) :

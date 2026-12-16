@@ -1,0 +1,3 @@
+import SixViewFlatIntegration0624
+import HiddenModelElimination0627
+#print axioms HiddenModelElimination0627.exactAgreementOnAllVisibleClaims

@@ -424,3 +424,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:18 UTC, Dec 16: [Reduce proof assumptions and test real clients](REDUCE-PROOF-ASSUMPTIONS-AND-TEST-REAL-CLIENTS.md)
 
 - 06:24 UTC, Dec 16: [Six views can refute an additive explanation](SIX-VIEWS-CAN-REFUTE-AN-ADDITIVE-EXPLANATION.md)
+
+- 06:27 UTC, Dec 16: [Hidden-model elimination and canonical replay](HIDDEN-MODEL-ELIMINATION-AND-CANONICAL-REPLAY.md)
