@@ -388,3 +388,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 04:40 UTC, Dec 16: [Exponential ODE: uniform uniqueness](EXPONENTIAL-ODE-UNIFORM-UNIQUENESS.md)
 
 - 04:45 UTC, Dec 16: [Stock-free ODE flow and point-local gauge](ODE-FLOW-WITHOUT-STOCK-AND-POINT-LOCAL-GAUGE.md)
+
+- 04:50 UTC, Dec 16: [Ordinary anchored ODE and exact observable compression](POINTWISE-ODE-AND-OBSERVABLE-COMPRESSION.md)
