@@ -302,3 +302,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:45 UTC, Dec 16: [Completed derivative at regularized poles](COMPLETED-DERIVATIVE-AT-REGULARIZED-POLES.md)
 
 - 00:50 UTC, Dec 16: [All-order finite quotient jet compiler at completed poles](ALL-ORDER-QUOTIENT-JET-COMPILER-AT-COMPLETED-POLES.md)
+
+- 00:55 UTC, Dec 16: [Exact Taylor remainders on completed inputs](EXACT-TAYLOR-REMAINDERS-ON-COMPLETED-INPUTS.md)
