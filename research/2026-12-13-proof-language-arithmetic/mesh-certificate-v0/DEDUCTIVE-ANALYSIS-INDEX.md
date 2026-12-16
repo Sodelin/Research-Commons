@@ -318,3 +318,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 01:25 UTC, Dec 16: [Laurent isolation derived from exact root order](LAURENT-ISOLATION-DERIVED-FROM-ROOT-ORDER.md)
 
 - 01:30 UTC, Dec 16: [First Laurent exponent after cancellation](FIRST-LAURENT-EXPONENT-AFTER-CANCELLATION.md)
+
+- 01:35 UTC, Dec 16: [Exact leading scale of the original quotient](EXACT-LEADING-SCALE-OF-THE-ORIGINAL-QUOTIENT.md)
