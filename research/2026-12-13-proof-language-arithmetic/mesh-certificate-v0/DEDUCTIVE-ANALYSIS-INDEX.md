@@ -356,3 +356,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 03:15 UTC, Dec 16: [Quadratic folds and descending substitution](QUADRATIC-FOLDS-AND-DESCENDING-SUBSTITUTION.md)
 
 - 03:20 UTC, Dec 16: [Arbitrary meshes across a quadratic turn](ARBITRARY-MESH-AT-QUADRATIC-TURN.md)
+
+- 03:25 UTC, Dec 16: [Polynomial and exact-secant substitution](ARBITRARY-DEGREE-POLYNOMIAL-SUBSTITUTION.md)
