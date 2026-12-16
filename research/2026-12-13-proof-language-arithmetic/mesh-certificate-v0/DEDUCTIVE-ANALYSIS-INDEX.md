@@ -414,3 +414,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:03 UTC, Dec 16: [Which tests recover exact profiles](WHICH-TESTS-RECOVER-EXACT-PROFILES.md)
 
 - 06:05 UTC, Dec 16: [When witness recovery fails to compose](WHEN-WITNESS-RECOVERY-FAILS-TO-COMPOSE.md)
+
+- 06:08 UTC, Dec 16: [Effects, mechanisms, and needed information](EFFECTS-MECHANISMS-AND-NEEDED-INFORMATION.md)
