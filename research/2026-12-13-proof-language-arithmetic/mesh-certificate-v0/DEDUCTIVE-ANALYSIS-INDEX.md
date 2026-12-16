@@ -342,3 +342,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:35 UTC, Dec 16: [Point-local forward FTC and completed means](POINT-LOCAL-FORWARD-FTC-AND-COMPLETED-MEANS.md)
 
 - 02:40 UTC, Dec 16: [Buffered local oscillation constructs integrals](BUFFERED-LOCAL-OSCILLATION-CONSTRUCTS-INTEGRALS.md)
+
+- 02:45 UTC, Dec 16: [Integrating the quotient Taylor value series](INTEGRATING-THE-QUOTIENT-TAYLOR-VALUE-SERIES.md)
