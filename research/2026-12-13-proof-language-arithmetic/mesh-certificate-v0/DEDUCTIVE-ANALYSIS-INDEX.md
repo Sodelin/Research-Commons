@@ -348,3 +348,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:50 UTC, Dec 16: [Differentiating the completed quotient integral](DIFFERENTIATING-THE-COMPLETED-QUOTIENT-INTEGRAL.md)
 
 - 02:55 UTC, Dec 16: [Order-free quotient integral and derivative](ORDER-FREE-QUOTIENT-INTEGRAL-AND-DERIVATIVE.md)
+
+- 03:00 UTC, Dec 16: [Actual quotient affine substitution](ACTUAL-QUOTIENT-AFFINE-SUBSTITUTION.md)
