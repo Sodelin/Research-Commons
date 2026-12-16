@@ -308,3 +308,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 01:00 UTC, Dec 16: [Completed remainder limits and integer Taylor convergence](COMPLETED-REMAINDER-LIMITS-AND-INTEGER-TAYLOR-CONVERGENCE.md)
 
 - 01:05 UTC, Dec 16: [Contracted charts and Taylor convergence transfer](CONTRACTED-CHARTS-AND-TAYLOR-CONVERGENCE-TRANSFER.md)
+
+- 01:10 UTC, Dec 16: [Taylor series convergence at completed algebraic centers](TAYLOR-SERIES-CONVERGENCE-AT-COMPLETED-ALGEBRAIC-CENTERS.md)

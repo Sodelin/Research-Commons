@@ -23,14 +23,16 @@ theorem automatic (B : List Int) (h : Value) (B0 : head B≠0) (H : inside B h) 
     have X := small 1 (by have I : 0 ≤ Int.ofNat (norm B) := Int.ofNat_zero_le _; omega)
     apply RationalProgram.box.mpr
     simp only [Int.one_mul, mag] at X ⊢
-    change (h.v.natAbs : Int) ≤ h.d at X
-    omega
+    have N := Int.le_natAbs (a := -h.v)
+    rw [Int.natAbs_neg] at N
+    have Q : -h.v ≤ h.d := Int.le_trans N X
+    exact ⟨by omega, Int.le_trans Int.le_natAbs X⟩
   refine ⟨?_, U, small _ (by omega)⟩
   cases B with
   | nil => exact False.elim (B0 rfl)
   | cons c cs =>
     change c ≠ 0 at B0
-    have S := small (2*Int.ofNat (norm cs)) (by simp only [norm, Int.ofNat_eq_coe]; omega)
+    have S := small (2*Int.ofNat (norm cs)) (by rw [norm, Int.ofNat_eq_coe, Int.ofNat_eq_coe, Int.natCast_add]; omega)
     let t := E h cs
     have T : mag t.v ≤ Int.ofNat (norm cs)*t.d :=
       BoundedPoleError0000.boundMag (IntegerResidualGrowth0100.onUnit cs h U)
@@ -39,7 +41,10 @@ theorem automatic (B : List Int) (h : Value) (B0 : head B≠0) (H : inside B h) 
       apply Int.le_trans (Int.mul_le_mul_of_nonneg_left T (Int.mul_nonneg (by decide) (Int.ofNat_zero_le _)))
       simpa only [mag,Int.ofNat_eq_coe,Int.mul_assoc,Int.mul_comm,Int.mul_left_comm] using
         Int.mul_le_mul_of_nonneg_right S (Int.le_of_lt t.pos)
-    change 2*((h.v*t.v).natAbs : Int) ≤ h.d*t.d at W
+    have V : h.v*t.v≤mag (h.v*t.v) := Int.le_natAbs
+    have Z := Int.le_natAbs (a := -(h.v*t.v))
+    rw [Int.natAbs_neg] at Z
+    change -(h.v*t.v) ≤ mag (h.v*t.v) at Z
     change h.d*t.d*1 ≤ 2*(h.v*t.v*1+c*(h.d*t.d)) ∨ h.d*t.d*1 ≤ 2*(-(h.v*t.v*1+c*(h.d*t.d)))
     simp only [Int.mul_one]
     have P := Int.le_of_lt (Int.mul_pos h.pos t.pos)
