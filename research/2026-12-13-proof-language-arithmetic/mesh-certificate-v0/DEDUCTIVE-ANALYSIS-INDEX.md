@@ -288,3 +288,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:10 UTC, Dec 16: [Signed rational poles and algebraic tail guards](SIGNED-RATIONAL-POLES-AND-ALGEBRAIC-TAIL-GUARDS.md)
 
 - 00:15 UTC, Dec 16: [Punctured named leading completion](PUNCTURED-NAMED-LEADING-COMPLETION.md)
+
+- 00:20 UTC, Dec 16: [Synchronized normalized limits at completed algebraic poles](SYNCHRONIZED-NORMALIZED-LIMIT-AT-ALGEBRAIC-POLES.md)
