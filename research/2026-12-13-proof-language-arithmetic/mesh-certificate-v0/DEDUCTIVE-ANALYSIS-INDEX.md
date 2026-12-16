@@ -426,3 +426,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:24 UTC, Dec 16: [Six views can refute an additive explanation](SIX-VIEWS-CAN-REFUTE-AN-ADDITIVE-EXPLANATION.md)
 
 - 06:27 UTC, Dec 16: [Hidden-model elimination and canonical replay](HIDDEN-MODEL-ELIMINATION-AND-CANONICAL-REPLAY.md)
+
+- 06:35 UTC, Dec 16: [When finite answers certify a whole truth](WHEN-FINITE-ANSWERS-CERTIFY-A-WHOLE-TRUTH.md)
