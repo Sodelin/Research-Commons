@@ -384,3 +384,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 04:30 UTC, Dec 16: [Relational completed FTC and signed blocks](RELATIONAL-FTC-AND-SIGNED-BLOCKS.md)
 
 - 04:35 UTC, Dec 16: [Reflected exponential and the integrating-factor reduction](REFLECTED-EXP-AND-INTEGRATING-FACTOR.md)
+
+- 04:40 UTC, Dec 16: [Exponential ODE: uniform uniqueness](EXPONENTIAL-ODE-UNIFORM-UNIQUENESS.md)
