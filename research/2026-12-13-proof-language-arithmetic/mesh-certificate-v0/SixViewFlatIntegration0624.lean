@@ -1,0 +1,3 @@
+import CompressionBehaviorFlatIntegration0618
+import SixViewAdditiveObstruction0624
+#print axioms SixViewAdditiveObstruction0624.exactSixCycle

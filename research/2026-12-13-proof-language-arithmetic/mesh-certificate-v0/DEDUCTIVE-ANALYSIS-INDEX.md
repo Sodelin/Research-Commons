@@ -422,3 +422,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 06:15 UTC, Dec 16: [Recovering counts without singleton tests](RECOVERING-COUNTS-WITHOUT-SINGLETON-TESTS.md)
 
 - 06:18 UTC, Dec 16: [Reduce proof assumptions and test real clients](REDUCE-PROOF-ASSUMPTIONS-AND-TEST-REAL-CLIENTS.md)
+
+- 06:24 UTC, Dec 16: [Six views can refute an additive explanation](SIX-VIEWS-CAN-REFUTE-AN-ADDITIVE-EXPLANATION.md)
