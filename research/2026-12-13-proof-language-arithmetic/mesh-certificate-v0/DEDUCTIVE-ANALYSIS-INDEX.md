@@ -300,3 +300,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 00:40 UTC, Dec 16: [Pole growth, sign and next coefficient](POLE-GROWTH-SIGN-AND-NEXT-COEFFICIENT.md)
 
 - 00:45 UTC, Dec 16: [Completed derivative at regularized poles](COMPLETED-DERIVATIVE-AT-REGULARIZED-POLES.md)
+
+- 00:50 UTC, Dec 16: [All-order finite quotient jet compiler at completed poles](ALL-ORDER-QUOTIENT-JET-COMPILER-AT-COMPLETED-POLES.md)
