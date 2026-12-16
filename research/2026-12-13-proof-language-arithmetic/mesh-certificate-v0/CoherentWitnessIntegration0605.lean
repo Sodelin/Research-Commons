@@ -1,0 +1,3 @@
+import MultiConclusionIntegration0603
+import PointwiseVsCoherentWitness0605
+#print axioms PointwiseVsCoherentWitness0605.noCoherentLift
