@@ -340,3 +340,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:30 UTC, Dec 16: [Termwise integration on completed quotient charts](TERMWISE-INTEGRATION-ON-COMPLETED-QUOTIENT-CHARTS.md)
 
 - 02:35 UTC, Dec 16: [Point-local forward FTC and completed means](POINT-LOCAL-FORWARD-FTC-AND-COMPLETED-MEANS.md)
+
+- 02:40 UTC, Dec 16: [Buffered local oscillation constructs integrals](BUFFERED-LOCAL-OSCILLATION-CONSTRUCTS-INTEGRALS.md)
