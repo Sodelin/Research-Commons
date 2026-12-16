@@ -330,3 +330,5 @@ The documents below link to precise declarations and hypotheses in this director
 - 02:00 UTC, Dec 16: [Exact off-center quotient derivative certificates](EXACT-OFF-CENTER-QUOTIENT-DERIVATIVE-CERTIFICATES.md)
 
 - 02:10 UTC, Dec 16: [Off-center identification of differentiated Taylor series](OFF-CENTER-IDENTIFICATION-OF-DERIVATIVE-SERIES.md)
+
+- 02:15 UTC, Dec 16: [Completed two-point secants and derivative limit](COMPLETED-TWO-POINT-SECANTS-AND-DERIVATIVE-LIMIT.md)
