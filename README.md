@@ -1,5 +1,9 @@
 # Research Commons
 
+## Research portfolio
+
+**[Start with the research portfolio](PORTFOLIO.md)** — completed Lean results, ranked evidence, proof and verification links, active projects, and routes into the searchable archive. For a recruiter or new researcher, begin here; the full historical navigation is preserved below.
+
 ## Find an answer first
 
 - [Start Here](START-HERE.md) · [Find an Answer](docs/FIND-AN-ANSWER.md): source-attributed results, exact boundaries and evidence. Find an Answer is a selected October snapshot, not the full corpus.
